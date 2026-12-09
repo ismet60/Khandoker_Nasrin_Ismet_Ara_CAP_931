@@ -358,6 +358,31 @@ class LiveWorkflowIntegrationTests(unittest.TestCase):
         self.assertEqual(len(out.claims), 1)
         self.assertIn("does not exist", warnings[0])
 
+    @patch("nasrin_ismet_capstone.workflow.time.sleep")
+    @patch("nasrin_ismet_capstone.tools.fetch_document")
+    def test_writer_rate_limit_falls_back_to_verified_brief(self, fetch, _sleep):
+        from nasrin_ismet_capstone.agents import create_specialist
+        fetch.return_value = (PROSPECT + "/news", *extract_text(PAGE_HTML))
+        scripts = {name: self._specialist_messages(name, [
+            {"section": "strategy", "text": "Acme Retail plans to migrate analytics to a cloud data platform.",
+             "source_ids": ["S01"], "status": "confirmed"}] if name == "strategy_agent" else [])
+            for name in ("strategy_agent", "competitor_agent", "leadership_agent")}
+
+        class RateLimitError(Exception):
+            pass
+
+        class LimitedWriter:
+            def invoke(self, payload, config=None):
+                raise RateLimitError("Error code: 429 tokens per day (TPD). Please try again in 9m12s.")
+
+        result = run_sales_workflow(valid_form(), mode="live", model=SimpleNamespace(model_name="fake"),
+                                    agent_factory=lambda n, m, s: create_specialist(n, _script(*scripts[n]), s),
+                                    writer_factory=lambda _m: LimitedWriter())
+        self.assertIn("assembled directly from verified claims", result.report)
+        self.assertIn("migrate analytics to a cloud data platform. [S01]", result.report)
+        self.assertIn("| S01 |", result.report)
+        self.assertTrue(any("Writer unavailable" in w for w in result.warnings))
+
     def test_specialist_without_tool_call_fails_and_no_fake_report(self):
         from nasrin_ismet_capstone.agents import create_specialist
 

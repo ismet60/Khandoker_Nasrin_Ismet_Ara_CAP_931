@@ -85,3 +85,43 @@ def to_docx(markdown: str) -> bytes:
     buffer = BytesIO()
     doc.save(buffer)
     return buffer.getvalue()
+
+
+def fallback_brief(inputs: SalesInputs, verified: dict, competitor_check: list[str]) -> str:
+    """Deterministic brief built ONLY from verified claims, used when the writer model is
+    unavailable (for example a Groq daily token limit). No model call, no new facts."""
+    from urllib.parse import urlsplit
+
+    def cite(claim) -> str:
+        return f" [{', '.join(claim.source_ids)}]" if claim.source_ids else ""
+
+    def label(claim) -> str:
+        return "" if claim.status == "confirmed" else "Signal: "
+
+    claims = verified["accepted"] + verified["needs_review"]
+    by_section = {s: [c for c in claims if c.section in s] for s in
+                  [("strategy", "financials"), ("signals",), ("competitors",), ("leadership",)]}
+    host = (urlsplit(inputs.company_url).hostname or inputs.company_url).removeprefix("www.")
+    lines = [f"# Account Brief: {host}",
+             f"**Prepared for:** {inputs.target_customer} meeting \u00b7 **Product:** {inputs.product_name} "
+             f"({inputs.product_category})", "",
+             "> The writer model was unavailable, so this brief was assembled directly from verified claims.", "",
+             "## 1. Company strategy"]
+    strategy = by_section[("strategy", "financials")] + by_section[("signals",)]
+    lines += [f"- {label(c)}{c.text}{cite(c)}" for c in strategy] or ["- Not found in reviewed sources."]
+    lines += ["", "## 2. Competitor mentions"]
+    lines += [f"- {label(c)}{c.text}{cite(c)}" for c in by_section[("competitors",)]]
+    lines += [f"- {line}" for line in competitor_check]
+    lines += ["", "## 3. Leadership information"]
+    leaders = [f"- {l.name}, {l.role} [{', '.join(l.source_ids)}]" for l in verified["leaders"]]
+    leaders += [f"- {label(c)}{c.text}{cite(c)}" for c in by_section[("leadership",)]]
+    lines += leaders or ["- Not found in reviewed sources."]
+    lines += ["", "## 4. Product alignment and strategy",
+              f"- Hypothesis: \u201c{inputs.value_proposition}\u201d may support the priorities above; "
+              "confirm in discovery."]
+    lines += ["", "## 5. Suggested discovery questions"]
+    lines += [f"- {q}" for q in verified["discovery_questions"]] or ["- What are your current data-platform priorities?"]
+    lines += ["", "## 6. Gaps and limitations"]
+    lines += [f"- {n}" for n in verified["not_found"][:8]] or ["- None recorded."]
+    lines.append("- Claims marked needs_review in the Claims tab should be checked before use.")
+    return "\n".join(lines)

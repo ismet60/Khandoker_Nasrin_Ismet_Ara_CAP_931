@@ -21,7 +21,7 @@ from dataclasses import dataclass, field
 from typing import Callable
 
 from .models import Claim, Evidence, SalesInputs, SpecialistOutput
-from .report import cited_ids, ensure_sections, header_block, sources_section
+from .report import cited_ids, ensure_sections, fallback_brief, header_block, sources_section
 from .tools import EvidenceStore
 from .verify import (check_report_citations, find_competitor_mentions,
                      parse_specialist_json, verify_outputs)
@@ -246,10 +246,18 @@ def _live_workflow(inputs, progress, agent_factory, writer_factory, model) -> Wo
         "discovery_questions": verified["discovery_questions"],
     }
     writer = (writer_factory or create_writer_agent)(model)
-    result = invoke_with_retry(writer, {"messages": [{"role": "user", "content": json.dumps(payload, indent=1)}]},
-                               {"recursion_limit": 6}, progress)
-    _add_usage(tokens, result["messages"])
-    draft = message_text(result["messages"][-1]).strip()
+    try:
+        result = invoke_with_retry(writer, {"messages": [{"role": "user", "content": json.dumps(payload, indent=1)}]},
+                                   {"recursion_limit": 6}, progress)
+        _add_usage(tokens, result["messages"])
+        draft = message_text(result["messages"][-1]).strip()
+    except Exception as exc:
+        # The research is already done and verified; do not throw it away because only the
+        # writer hit a provider limit. Build the brief from verified claims with Python.
+        if not _is_rate_limit(exc):
+            raise
+        warnings.append(f"Writer unavailable ({friendly_error(exc)}); brief assembled from verified claims.")
+        draft = fallback_brief(inputs, verified, competitor_check)
     timings["writer"] = round(time.perf_counter() - started, 1)
     if len(draft) < 200 or "#" not in draft:
         raise RuntimeError("The writer returned an incomplete report, so no report is shown.")
