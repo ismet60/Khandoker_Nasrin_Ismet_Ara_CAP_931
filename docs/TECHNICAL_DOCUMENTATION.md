@@ -1,7 +1,7 @@
 # Technical Documentation — AI Sales Research Assistant (CAP 931)
 
 **Author:** Nasrin Ismet · **Course:** AI Prompt Engineering 2026-CAX-255 · **Instructor:** Alexandros Karales
-**Repository:** https://github.com/ismet60/nasrin_ismet_capstone *(update if different)*
+**Repository:** https://github.com/ismet60/cap-931-multi-agent-sales-research-assistant
 
 > Draft for transfer into the official Per Scholas documentation template in Canvas.
 > Items marked **[FILL IN]** need your own measured results after running live mode.
@@ -124,7 +124,7 @@ e.g. adding the "quote" field raised the accepted-claim rate from X to Y.]**
 
 | Test | How | Result |
 |---|---|---|
-| Unit + integration suite (32 tests) | `uv run python -m unittest discover -s tests -v` | Passing (no network, no paid calls) |
+| Unit + integration suite (35 tests) | `uv run python -m unittest discover -s tests -v` | Passing (no network, no paid calls) |
 | Normal account | `eval/account_1.json` (Target) | [FILL IN] |
 | Second account | `eval/account_2.json` (Capital One) | [FILL IN] |
 | Missing-data case | `eval/account_3_missing_data.json` (small private company) | [FILL IN: gaps reported, nothing invented?] |

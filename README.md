@@ -14,10 +14,11 @@ It separates **confirmed facts** from **signals and hypotheses**, and reports mi
 cd nasrin_ismet_capstone
 code .
 uv sync
-uv run streamlit run app.py
+uv run python -m streamlit run app.py
 ```
 
-Open <http://localhost:8501>. Choose **Offline demo** and click **Generate sales report** to see the
+Open <http://localhost:8501>. (`python -m streamlit` also works when Windows Smart App
+Control blocks the `streamlit.exe` launcher.) Choose **Offline demo** and click **Generate sales report** to see the
 full pipeline with fictional data (no API key, no network).
 
 ## 2. Live mode setup
@@ -37,7 +38,7 @@ SEC_USER_AGENT=Your Name your.email@example.com
 
 ```shell
 uv run python test_connection.py      # checks chat + tool calling
-uv run streamlit run app.py           # choose "Live research"
+uv run python -m streamlit run app.py  # choose "Live research"
 ```
 
 Command-line run without the UI (saves the report and an evidence pack in `outputs/`):
@@ -108,7 +109,7 @@ warning, but if all fail, or no source can be retrieved, the app shows an error 
 uv run python -m unittest discover -s tests -v
 ```
 
-32 tests, no paid calls and no network: input validation, SSRF blocking, HTML extraction, stable
+35 tests, no paid calls and no network: input validation, SSRF blocking, HTML extraction, stable
 source IDs, tool failures, budgets, verifier accept/review/reject, invented sources and leaders,
 citation clean-up, report sections, .docx export, and a **full live-pipeline integration test** that
 runs the real LangChain agent graphs with a scripted model and mocked web pages.
@@ -158,7 +159,7 @@ git check-ignore .env          # must print .env
 git add .
 git diff --cached --name-only  # confirm .env is NOT listed
 git commit -m "CAP 931 capstone: multi-agent sales research assistant"
-git remote add origin https://github.com/ismet60/nasrin_ismet_capstone.git
+git remote add origin https://github.com/ismet60/cap-931-multi-agent-sales-research-assistant.git
 git push -u origin main
 ```
 
