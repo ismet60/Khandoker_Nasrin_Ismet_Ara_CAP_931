@@ -1,0 +1,8 @@
+{
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.extraPaths": ["${workspaceFolder}/src"],
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "python.terminal.useEnvFile": true
+}

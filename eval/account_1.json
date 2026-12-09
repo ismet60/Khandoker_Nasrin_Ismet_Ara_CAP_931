@@ -1,0 +1,9 @@
+{
+  "label": "Normal account: large US public retailer (SEC filer)",
+  "product_name": "DataNova Cloud Data Platform",
+  "company_url": "https://corporate.target.com",
+  "product_category": "Cloud data platform for analytics and AI",
+  "competitors": ["https://www.snowflake.com", "https://www.databricks.com"],
+  "value_proposition": "Unify store, supply-chain and digital data in one governed cloud platform so analysts get trusted reports in minutes instead of days.",
+  "target_customer": "Chief Data Officer / VP of Data and Analytics"
+}

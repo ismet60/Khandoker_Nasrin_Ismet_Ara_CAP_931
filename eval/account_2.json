@@ -1,0 +1,9 @@
+{
+  "label": "Second account: different industry (US bank, SEC filer)",
+  "product_name": "DataNova Cloud Data Platform",
+  "company_url": "https://www.capitalone.com",
+  "product_category": "Cloud data platform for analytics and AI",
+  "competitors": ["https://www.snowflake.com", "https://www.databricks.com"],
+  "value_proposition": "Governed, auditable cloud analytics that helps regulated teams move faster without losing control of sensitive data.",
+  "target_customer": "Chief Data Officer"
+}

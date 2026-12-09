@@ -1,0 +1,9 @@
+{
+  "label": "Missing-data case: small private company (not an SEC filer). Replace the URL with a small private business website you choose.",
+  "product_name": "DataNova Cloud Data Platform",
+  "company_url": "https://www.example.com",
+  "product_category": "Cloud data platform for analytics and AI",
+  "competitors": ["https://www.snowflake.com"],
+  "value_proposition": "Simple cloud reporting for growing teams without a data engineering department.",
+  "target_customer": "Owner / Operations Manager"
+}
