@@ -1,5 +1,7 @@
 # CAP 931 | AI Sales Research Assistant (Multi-Agent)
 
+**Live demo:** https://nasrin-sales-research.streamlit.app
+
 
 A Streamlit prototype that helps a new sales representative prepare for a meeting. It takes six
 inputs about the product being sold and the prospect, researches **real public sources** (company
