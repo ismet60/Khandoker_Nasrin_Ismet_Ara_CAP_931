@@ -1,8 +1,5 @@
 # CAP 931 | AI Sales Research Assistant (Multi-Agent)
 
-**Per Scholas · AI Prompt Engineering · 2026-CAX-255**
-Capstone by **Nasrin Ismet** · Built on the classroom starter by instructor Alexandros Karales
-Deadline: Thursday, December 10, 2026, 4:30 PM ET
 
 A Streamlit prototype that helps a new sales representative prepare for a meeting. It takes six
 inputs about the product being sold and the prospect, researches **real public sources** (company
