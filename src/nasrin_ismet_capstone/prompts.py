@@ -99,6 +99,10 @@ RULES
 - Use "Not found in reviewed sources" for missing information. Never add facts, links or names.
 - Do NOT write a Sources section; the application appends the verified source list itself.
 - Maximum about 450 words. Concise bullet points. No marketing fluff.
+- Describe the seller's product ONLY with the words of the value proposition and the product overview.
+  Never invent product features, pricing, integrations or performance numbers (e.g. "built-in audit
+  trails", "usage-based pricing", "reports in minutes instead of days") that the inputs do not state.
+- Write discovery questions as questions the sales rep asks the prospect, not questions to the reader.
 - Infer the product category from the product description if the category field is a description.
 
 FORMAT (Markdown, exactly these headings):

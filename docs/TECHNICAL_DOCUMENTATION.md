@@ -114,6 +114,13 @@ Raw outputs: `outputs/report_*_20261210_*.md` and `outputs/evidence_*_20261210_*
 |---|---|---|---|---|---|---|
 | Target (`corporate.target.com`) | gpt-oss-120b | 72 | 6: 4 accepted, 2 needs review | 96,005 | 148 / 218 / 206 / 12.6 | none |
 | Capital One (`capitalone.com`) | gpt-oss-20b | 65 | 9: 9 accepted | 85,146 | 200 / 69 / 224 / 14.1 | leadership agent returned no JSON |
+| Target, **live cloud app** | gpt-oss-120b | 60 | 4: 3 accepted, 1 rejected | 35,157 | 165 / 136 / 26 / 12.7 | competitor agent's invalid tool call salvaged; leadership agent "Parsing failed" (400) |
+| Capital One, **live cloud app** | gpt-oss-120b | 60 | 8: 8 accepted | 72,581 | 134 / 76 / 208 / 2.1 | none |
+
+The two cloud runs were made on https://nasrin-sales-research.streamlit.app (screenshots in
+`docs/screenshots/`). They confirm that the deployed app works end to end, that the salvage step
+recovers an agent's evidence after an invalid tool call, and that the verifier rejects an
+unsupported claim in production (a "2025 10-K" claim in the Target run).
 
 **Observations:** both models completed the full workflow on real companies. The two runs used
 different accounts, so they are not a controlled model comparison (the same-evidence experiment
@@ -152,8 +159,9 @@ data) → strict JSON output. **Change made after a real run:** in the gpt-oss-1
 
 | Test | How | Result |
 |---|---|---|
-| Unit + integration suite (40 tests) | `uv run python -m unittest discover -s tests -v` | Passing (no network, no paid calls) |
+| Unit + integration suite (41 tests) | `uv run python -m unittest discover -s tests -v` | Passing (no network, no paid calls) |
 | Normal account | `eval/account_1.json` (Target) | 3 live runs; 53–64 sources each; verified claims with sources (`outputs/target_120b.*`) |
+| Deployed app (Dec 10) | Target and Capital One on the Streamlit Cloud app | Both reports generated; Capital One: 8 of 8 claims verified, Snowflake and Databricks evidence, CDO Amy Lenander from Capital One's site; screenshots `docs/screenshots/01–13` |
 | Second account | `eval/account_2.json` (Capital One, gpt-oss-20b) | 65 sources, 9 of 9 claims verified; competitor evidence found (Snowflake and Databricks customer pages, Capital One Software Databricks partnership); leadership agent failed (fixed afterwards) |
 | Missing-data case | Daily token limit reached (Dec 8) | App showed an error and produced no report, instead of inventing one |
 | Invalid input | empty field, `htp://bad`, same domain twice | Clear error, no API call |
@@ -199,6 +207,9 @@ data) → strict JSON output. **Change made after a real run:** in the gpt-oss-1
 | Capital One leadership agent returned no JSON, even after a retry | Salvage step uses Groq JSON mode, then plain text | Test `test_bad_json_is_salvaged_with_json_mode` |
 | Strategy claims came from third-party blogs (e.g. a "$500M AI" figure) | Human review labels them as third-party and unverified | `outputs/report_www_capitalone_com_20261210_1411_reviewed.md` |
 | Long commands broke when pasted into Git Bash | Saved file names in short variables (`R=...`, `P=...`) | `rebuild` ran successfully |
+| Cloud run: leadership agent failed with a new Groq wording, "Parsing failed … failed_generation" | Salvage step now recognises all Groq invalid-tool-output messages | Test `test_groq_parsing_failed_is_recognised` (41 tests) |
+| Writer invented product features ("built-in audit trails", "usage-based pricing") in both cloud reports | Writer prompt: describe the product only with the value proposition's words | Prompt rule in `prompts.py`; to re-check on the next run |
+| SEC lookup found no filer for "Target Corporation" but 8 filings for "Target" (Agent trace) | Noted as a name-matching limitation; the agent recovered by retrying with the short name | Screenshot `07_target_agent_trace.jpg` |
 
 ## 10. Optional enhancements
 
@@ -241,6 +252,7 @@ claims; multilingual sources.
 * **Evidence packs:** `outputs/evidence_corporate_target_com_20261210_1346.json`,
   `outputs/evidence_www_capitalone_com_20261210_1411.json`; earlier Dec 8 run: `outputs/target_120b.json`.
 * **Experiments:** `outputs/experiments_20261210_1323.md` and `outputs/experiment_20261210_1323_*.md`.
+* **Screenshots of the live cloud app (Dec 10):** `docs/screenshots/01_target_form.jpg` … `13_capitalone_claims_tab.jpg`.
 
 ---
 

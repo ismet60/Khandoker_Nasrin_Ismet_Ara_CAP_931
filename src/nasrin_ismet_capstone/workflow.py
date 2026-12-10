@@ -89,8 +89,10 @@ def _retry_after(exc: Exception) -> float:
 
 
 def _is_invalid_tool_call(exc: Exception) -> bool:
-    text = str(exc)[:500].lower()
-    return "tool call validation failed" in text or "tool_use_failed" in text
+    text = str(exc).lower()
+    # Groq reports invalid tool calls and unparseable tool output with HTTP 400 in several wordings.
+    return any(marker in text for marker in ("tool call validation failed", "tool_use_failed",
+                                             "failed_generation", "parsing failed"))
 
 
 def friendly_error(exc: Exception) -> str:
@@ -187,7 +189,7 @@ def run_specialist(name: str, model, store: EvidenceStore, inputs: SalesInputs,
         if not _is_invalid_tool_call(exc):
             raise
         if warnings is not None:
-            warnings.append(f"{name} tried to call a tool that does not exist; its retrieved sources "
+            warnings.append(f"{name} produced an invalid tool call (Groq 400); its retrieved sources "
                             "were summarised without tools.")
         return _salvage_specialist(name, model, store, inputs, tokens)
     _add_usage(tokens, result["messages"])

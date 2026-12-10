@@ -392,7 +392,15 @@ class LiveWorkflowIntegrationTests(unittest.TestCase):
         out = run_specialist("strategy_agent", _script(AIMessage(content=salvage_json)), store, valid_form(), {},
                              agent_factory=lambda n, m, s: FailingAgent(s), warnings=warnings)
         self.assertEqual(len(out.claims), 1)
-        self.assertIn("does not exist", warnings[0])
+        self.assertIn("invalid tool call", warnings[0])
+
+    def test_groq_parsing_failed_is_recognised(self):
+        """Dec 10 cloud run: 'Parsing failed ... See failed_generation' (HTTP 400) must trigger the salvage step."""
+        from nasrin_ismet_capstone.workflow import _is_invalid_tool_call
+        msg = ("Error code: 400 - {'error': {'message': \"Parsing failed. The model generated output that could "
+               "not be parsed. Please adjust your prompt. See 'failed_generation' for more details.\"}}")
+        self.assertTrue(_is_invalid_tool_call(Exception(msg)))
+        self.assertFalse(_is_invalid_tool_call(Exception("Error code: 401 - Invalid API Key")))
 
     @patch("nasrin_ismet_capstone.workflow.time.sleep")
     @patch("nasrin_ismet_capstone.tools.fetch_document")
