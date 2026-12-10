@@ -18,3 +18,6 @@ outputs/*
 !outputs/evidence_*.json
 !outputs/experiment*.md
 !outputs/Khandoker_*.docx
+!outputs/report_*.md
+!outputs/evidence_*.json
+!outputs/experiment*.md

@@ -1,0 +1,991 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "writer_payload": {
+    "sales_inputs": {
+      "product_name": "DataNova Cloud Data Platform",
+      "company_url": "https://www.capitalone.com",
+      "product_category": "Cloud data platform for analytics and AI",
+      "competitors": [
+        "https://www.snowflake.com",
+        "https://www.databricks.com"
+      ],
+      "value_proposition": "Governed, auditable cloud analytics that helps regulated teams move faster without losing control of sensitive data.",
+      "target_customer": "Chief Data Officer"
+    },
+    "seller_product_overview": "not provided",
+    "verified_claims": [
+      {
+        "section": "strategy",
+        "text": "Capital One aims to become a leading national digital bank with strong positions in credit cards, direct consumer banking, and selected commercial banking niches.",
+        "source_ids": [
+          "S07"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "strategy",
+        "text": "Capital One invests heavily in AI and digital platforms, exceeding $500 million in 2024, indicating a focus on technology-driven growth.",
+        "source_ids": [
+          "S09"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "strategy",
+        "text": "Capital One\u2019s mission emphasizes ingenuity, simplicity, and humanity, with a focus on advanced data analytics to improve customer experience.",
+        "source_ids": [
+          "S10"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "financials",
+        "text": "Capital One reported a net loss of $4.3B in Q2 2025, reflecting recent financial challenges.",
+        "source_ids": [
+          "S01"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "financials",
+        "text": "Capital One\u2019s preliminary stress capital buffer requirement is 4.5% effective Oct 1 2025, indicating regulatory compliance focus.",
+        "source_ids": [
+          "S02"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "financials",
+        "text": "Capital One reported net income of $3.2B in Q3 2025, showing recovery.",
+        "source_ids": [
+          "S03"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "financials",
+        "text": "Capital One reported net income of $1.4B in Q1 2025.",
+        "source_ids": [
+          "S04"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "competitors",
+        "text": "Capital One uses Snowflake for data science and governance.",
+        "source_ids": [
+          "S33"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "competitors",
+        "text": "Capital One uses Databricks to unify data pipelines and accelerate processing.",
+        "source_ids": [
+          "S36"
+        ],
+        "status": "confirmed"
+      }
+    ],
+    "claims_needing_review": [],
+    "leaders": [],
+    "not_found": [
+      "job postings for technology/data roles"
+    ],
+    "competitor_keyword_check": [
+      "snowflake: not mentioned on the prospect pages that were retrieved",
+      "databricks: mentioned on prospect's own pages S35, S37"
+    ],
+    "discovery_questions": [
+      "How does Capital One prioritize data governance and compliance when scaling cloud analytics for regulated teams?",
+      "What are the biggest challenges you face in integrating AI-driven insights across your credit card and consumer banking platforms?",
+      "Can you share how your current data platform supports rapid experimentation while maintaining auditability and control over sensitive data?",
+      "Which cloud data platform is currently the primary solution for Capital One\u2019s analytics and AI workloads?",
+      "What governance and audit tools are in place to ensure compliance with data security regulations?"
+    ]
+  },
+  "evidence": [
+    {
+      "source_id": "S01",
+      "url": "https://investor.capitalone.com/static-files/98c4c49e-bcb0-4c13-83cd-d82423d68bcf",
+      "title": "Ex 99.1 Q2 2025 Earnings Release",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# News Release ## Capital One Reports Second Quarter 2025 Net Loss of $4.3 billion, or $(8.58) per share ### Net of adjusting items, Second Quarter 2025 Net Income of $5.48 per share<sup>(1)</sup> (July 22, 2025) \u2013 Capital One Financial Corporation (NYSE: COF) today announced net loss for the second quarter of 2025 of $4.3 billion, or $(8.58) per diluted common share, compared with net income of\u2026",
+      "text": "Ex 99.1 Q2 2025 Earnings Release\n# News Release\n## Capital One Reports Second Quarter 2025 Net Loss of $4.3 billion, or $(8.58) per share\n### Net of adjusting items, Second Quarter 2025 Net Income of $5.48 per share<sup>(1)</sup>\n(July 22, 2025) \u2013 Capital One Financial Corporation (NYSE: COF) today announced net loss for the second quarter of 2025 of $4.3 billion, or $(8.58) per diluted common share, compared with net income of $1.4 billion, or $3.45 per diluted common share in the first quarter of 2025, and with net income of $597 million, or $1.38 per diluted common share in the second quarter of 2024. Adjusted net income<sup>(1)</sup> for the second quarter of 2025 was $5.48 per diluted common share. [...] \n- Average loans held for investment in the quarter increased $55.8 billion, or 17 percent, to $378.2 billion.\n- Credit Card average loans increased $53.3 billion, or 34 percent, to $209.7 billion.\n- Domestic Card average loans increased $48.2 billion, or 32 percent, to $197.8 billion.\n- Consumer Banking average loans increased $1.6 billion, or 2 percent, to $80.1 billion. [...] \nUnder \u201cAbout,\u201d choose \u201cInvestors\u201d to access the Investor Center and view and/or download the earnings press release, the financial supplement, including a reconciliation of non-GAAP financial measures, and the earnings release presentation. The replay of the webcast will be archived on the company\u2019s website through August 5, 2025 at 5:00 PM Eastern Time."
+    },
+    {
+      "source_id": "S02",
+      "url": "https://www.investor.capitalone.com/static-files/7b0dc486-45b8-4082-8855-e78ae8702492",
+      "title": "Form 8-K for Capital ONE Financial Corp filed 07/01/2025",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# CAPITAL ONE FINANCIAL CORPORATION On July 1, 2025, Capital One Financial Corporation (the \u201cCompany\u201d) issued a press release announcing the Company\u2019s preliminary Stress Capital Buffer Requirement (\u201cSCB\u201d), as calculated by the Board of Governors of the Federal Reserve System 2025 Comprehensive Capital Analysis and Review (\u201cCCAR\u201d) process, is 4.5 percent, effective October 1, 2025. [...] Date:\u2026",
+      "text": "Form 8-K for Capital ONE Financial Corp filed 07/01/2025\n# CAPITAL ONE FINANCIAL CORPORATION\nOn July 1, 2025, Capital One Financial Corporation (the \u201cCompany\u201d) issued a press release announcing the Company\u2019s preliminary Stress Capital Buffer Requirement (\u201cSCB\u201d), as calculated by the Board of Governors of the Federal Reserve System 2025 Comprehensive Capital Analysis and Review (\u201cCCAR\u201d) process, is 4.5 percent, effective October 1, 2025. [...] Date: July 1, 2025 By: <u>/s/ Matthew W. Cooper</u> Matthew W. Cooper General Counsel and Corporate Secretary\n\nExhibit 99.1\n\nMedia Release\n\nContacts Sie Soheili Sie.Soheili@capitalone.com Danielle Dietz Danielle.Dietz@capitalone.com\n\nCapital One Announces Preliminary Stress Capital Buffer Requirement\n\nMCLEAN, Va."
+    },
+    {
+      "source_id": "S03",
+      "url": "https://fortune.com/company-assets/1767/quartr/earnings-release-8-k-436af-2025-10-21-08-23-06.pdf",
+      "title": "[PDF] News Release - Fortune",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Exhibit 99.1 News Release Contacts: Investor Relations Media Relations Jeff Norris Danielle Dietz Sie Soheili jeff.norris@capitalone.com danielle.dietz@capitalone.com sie.soheili@capitalone.com FOR IMMEDIATE RELEASE: October 21, 2025 Capital One Reports Third Quarter 2025 Net Income of $3.2 billion, or $4.83 per share Net of adjusting items, Third Quarter 2025 Net Income of $5.95 per share\u2026",
+      "text": "[PDF] News Release - Fortune\nExhibit 99.1 News Release Contacts: Investor Relations Media Relations Jeff Norris Danielle Dietz Sie Soheili jeff.norris@capitalone.com danielle.dietz@capitalone.com sie.soheili@capitalone.com FOR IMMEDIATE RELEASE: October 21, 2025 Capital One Reports Third Quarter 2025 Net Income of $3.2 billion, or $4.83 per share Net of adjusting items, Third Quarter 2025 Net Income of $5.95 per share McLean, Va. [...] (October 21, 2025) \u2013 Capital One Financial Corporation (NYSE: COF) today announced net income for the third quarter of 2025 of $3.2 billion, or $4.83 per diluted common share, compared with net loss of $4.3 billion, or $(8.58) per diluted common share in the second quarter of 2025, and with net income of $1.8 billion, or $4.41 per diluted common share in the third quarter of 2024. Adjusted net income for the third quarter of 2025 was $5.95 per diluted common share."
+    },
+    {
+      "source_id": "S04",
+      "url": "https://investor.capitalone.com/static-files/042ad8af-81e6-4f89-842f-ae5eea637b14",
+      "title": "Ex 99.1 Q1 2025 Earnings Release",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Exhibit 99.1 # News Release Contacts: Investor Relations Media Relations Jeff Norris Danielle Dietz Sie Soheili > jeff.norris@capitalone.com danielle.dietz@capitalone.com sie.soheili@capitalone.com FOR IMMEDIATE RELEASE: April 22, 2025 # Capital One Reports First Quarter 2025 Net Income of $1.4 billion, # or $3.45 per share ## Net of adjusting items, First Quarter 2025 Net Income of $4.06 per\u2026",
+      "text": "Ex 99.1 Q1 2025 Earnings Release\nExhibit 99.1 \n\n# News Release \n\nContacts: \n\nInvestor Relations Media Relations \n\nJeff Norris Danielle Dietz Sie Soheili   \n\n> jeff.norris@capitalone.com danielle.dietz@capitalone.com sie.soheili@capitalone.com\n\nFOR IMMEDIATE RELEASE: April 22, 2025 \n\n# Capital One Reports First Quarter 2025 Net Income of $1.4 billion, \n\n# or $3.45 per share \n\n## Net of adjusting items, First Quarter 2025 Net Income of $4.06 per share (1) \n\nMcLean, Va. [...] ( April 22, 2025 ) \u2013 Capital One Financial Corporation (NYSE: COF) today announced net income for the first quarter of 2025 of $1.4 billion, or $3.45 per diluted common share, compared with net income of $1.1 billion, or $2.67 per diluted common share in the fourth quarter of 2024, and with net income of $1.3 billion, or $3.13 per diluted common share in the first quarter of 2024. Adjusted net income (1) for the first quarter of 2025 was $4.06 per diluted common share. [...] \u2022 Period-end total deposits increased $4.8 billion, or 1 percent, to $367.5 billion, while average deposits increased $5.8 billion, or 2 percent, to $364.1 billion. \u2022 Interest-bearing deposits rate paid decreased 23 basis points to 3.22 percent. \n\n> Capital One First Quarter 2025 Earnings Page 2\n\nEarnings Conference Call Webcast Information \n\nThe company will hold an earnings conference call on April 22, 2025 at 5:00 PM Eastern Time. The conference call will be accessible through live webcast."
+    },
+    {
+      "source_id": "S05",
+      "url": "https://www.prnewswire.com/news-releases/capital-one-announces-preliminary-stress-capital-buffer-requirement-302495882.html",
+      "title": "Capital One Announces Preliminary Stress Capital Buffer Requirement",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Announces Preliminary Stress Capital Buffer Requirement MCLEAN, Va., July 1, 2025 /PRNewswire/ -- Capital One Financial Corporation (NYSE: COF) today announced the company's preliminary Stress Capital Buffer Requirement (\"SCB\"), as calculated by the Board of Governors of the Federal Reserve System (the \"Federal Reserve\") 2025 Comprehensive Capital Analysis and Review process\u2026",
+      "text": "Capital One Announces Preliminary Stress Capital Buffer Requirement\n# Capital One Announces Preliminary Stress Capital Buffer Requirement\nMCLEAN, Va., July 1, 2025 /PRNewswire/ -- Capital One Financial Corporation (NYSE: COF) today announced the company's preliminary Stress Capital Buffer Requirement (\"SCB\"), as calculated by the Board of Governors of the Federal Reserve System (the \"Federal Reserve\") 2025 Comprehensive Capital Analysis and Review process (\"CCAR\"), is 4.5 percent, effective October 1, 2025."
+    },
+    {
+      "source_id": "S06",
+      "url": "https://www.capitalone.com",
+      "title": "Capital One | Credit Cards, Checking, Savings & Auto Loans",
+      "source_type": "web_page",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Get the products and services you need to do business all in one place.",
+      "text": "Capital One | Credit Cards, Checking, Savings & Auto Loans\nExplore Capital One\u2019s Banking and Financial Services\nSEE IF YOU'RE PRE-APPROVED\nTake charge of your credit\nFind the right card for you, anytime.\nGet started\nTOPIC\nMeet Capital One\nCHOOSE A TOPIC\nMeet Capital One\nFinancial wellness\nBuilt-in benefits\nFind the right card for you\nExplore your card offers in as little as 90 seconds\u2013with no impact to your credit score.\nCheck My Eligibility\nBank with confidence\nEnjoy no fees or minimums for checking and savings accounts.\nExplore Banking\nFind a car you love\nShop cars and pre-qualify for financing with Auto Navigator.\nStart Shopping\nFIND THE RIGHT CARD\nMore built-in benefits\nNarrow your search based on what you\u2019re looking for\u2014like rewards, low intro APR or credit growing cards.\nCompare credit cards\nSIMPLIFY YOUR BUSINESS FINANCES\nOnly the best for your business\nEarn unlimited rewards\u2014travel or cash\u2014with every card. Explore banking options that can help move your business forward.\nExplore business solutions\nDIGITAL TOOLS BUILT FOR EASE\nAnytime account access\nMonitor your accounts on the go with our top-rated Capital One Mobile app.\nRedeem your rewards\nExplore and redeem your Capital One credit card rewards.\nMonitor your credit\nQuickly and easily check your credit score with no impact and for free with CreditWise.\nPay & move money\nMake payments, transfer money and deposit checks with ease.\nAnytime account access\nMonitor your accounts on the go with our top-rated Capital One Mobile app.\nRedeem your rewards\nExplore and redeem your Capital One credit card rewards.\nMonitor your credit\nQuickly and easily check your credit score with no impact and for free with CreditWise.\nPay & move money\nMake payments, transfer money and deposit checks with ease.\nExplore more digital tools\nWe're more than a bank\nCapital One Shopping\nAutomatically apply free coupons and save with price drop notifications.\nPart bank, part caf\u00e9\nCapital One Caf\u00e9s are open 7 days a week with extended hours for banking.\nCapital One Travel\nEarn rewards when you book a flight, hotel or car with an eligible card.\nCheck for card offers\nKnow if you'll be approved before you accept with no credit score impact.\nCheck My Eligibility\nGrow your money\nExplore checking, savings and CD accounts with no fees or minimums.\nCompare bank accounts\nGet business done\nChoose your rewards\u2014travel or cash\u2014and earn on every business expense.\nExplore business cards\nLet us help you reach your goals\nExplore savings options for the next big thing\nView savings and growth accounts\n1 / 6\nTools for your long-term success\nCreditwise from capital one\nWhat\u2019s your credit score?\nReveal insights that help you see beyond your credit score.\nGet CreditWise for free\nMoney & Life Program\nConnect your financial behaviors to your goals\nTry out self-guided exercises, one-on-one mentoring, and on-demand workshops, free whether you're a customer or not.\nExplore the Money & Life Program\nYour Financial Tips\nLearn & Grow\nCheck out financial resources and learn about what Capital One can do for you.\nAuto Learning Center\nExplore car reviews, articles, tools and resources to help you find the right car.\nBusiness Resources\nFind insights to help move your business forward.\nCapital One Shopping\nAutomatically apply free coupons and save with price drop notifications.\nExplore shopping\nCapital One Caf\u00e9s\nEnjoy free Wi-Fi & cozy spaces. Cardholders get 50% off handcrafted sips.\nVisit a Caf\u00e9\nCapital One Travel\nEarn rewards when you book a flight, hotel or car with eligible cards.\nPlan a trip\nREWARDING THE WAY YOU SPEND\nTravel rewards cards\nUnlimited miles you can actually use\nFrom hotels and car rentals to flights and more, get rewarded for the way you travel with unlimited miles.\nExplore travel rewards cards\nBusiness Benefits\nAccess best-in-class rewards\nEarn unlimited cash back or travel miles for your business with no category limits or restrictions on all your purchases.\nSee business card benefits\nMeet Your Match\nFind the right card\nNarrow your search for the card with benefits you care about.\nBank without the fees\nCompare your options for fee-free checking and savings accounts.\nSimplify business finances\nGet the products and services you need to do business all in one place.\nYou are now leaving the Capital One website\nYou're leaving the Capital One website and heading to an external site. It may have different privacy and security policies, so take a moment to check them out.\nProceed\nCancel"
+    },
+    {
+      "source_id": "S07",
+      "url": "https://umbrex.com/resources/company-profiles/capital-one",
+      "title": "Capital One Strategy and Business Model",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Strategy and Business Model ## 1. What Is the Strategy of Capital One? Capital One\u2019s public mission is to \u201cchange banking for good,\u201d but in practical strategic terms its winning aspiration appears to be to become a leading national digital bank with strong positions in credit cards, direct consumer banking, and selected commercial banking niches. Management has consistently\u2026",
+      "text": "Capital One Strategy and Business Model\n# Capital One Strategy and Business Model\n## 1. What Is the Strategy of Capital One?\nCapital One\u2019s public mission is to \u201cchange banking for good,\u201d but in practical strategic terms its winning aspiration appears to be to become a leading national digital bank with strong positions in credit cards, direct consumer banking, and selected commercial banking niches. Management has consistently emphasized profitable growth, strong capital, and resilience through the credit cycle rather than sheer balance-sheet size."
+    },
+    {
+      "source_id": "S08",
+      "url": "https://businessmodelcanvastemplate.com/blogs/mission/capital-one-mission",
+      "title": "What are Mission Vision & Core Values of Capital One Company? \u2013 businessmodelcanvastemplate.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# What Are Capital One\u2019s Mission, Vision, and Core Values? ## Key Takeaways * Capital One pairs tech leadership with human-centric banking. * Mission centers on ingenuity and simplicity in customers' financial lives. * Vision-\"changing banking for good\" drives bold growth and acquisitions. * Core values prioritize doing the right thing, even at short-term revenue cost. * Alignment with\u2026",
+      "text": "What are Mission Vision & Core Values of Capital One Company? \u2013 businessmodelcanvastemplate.com\n# What Are Capital One\u2019s Mission, Vision, and Core Values?\n## Key Takeaways\n* Capital One pairs tech leadership with human-centric banking.\n* Mission centers on ingenuity and simplicity in customers' financial lives.\n* Vision-\"changing banking for good\" drives bold growth and acquisitions.\n* Core values prioritize doing the right thing, even at short-term revenue cost.\n* Alignment with data-driven heritage and customer success is key amid AI and regulatory shifts. [...] \n## Mission: What is Capital One Mission Statement?\n### Humanity and Trust\nIcon\n\n### Customer-Centric Focus\n\nThe mission centers on customer success rather than institutional metrics alone; product decisions prioritize usability and outcomes, helping underserved consumers establish credit while offering competitive products for high-net-worth and commercial segments.\n\nIcon [...] \n## Values: What is Capital One Core Values Statement?\nThis value prioritizes integrity and consumer advocacy-Capital One eliminated overdraft and NSF fees (forgoing roughly $150 million annually) and launched the $200 million Capital One Impact Initiative to support underserved communities, signaling a strategic choice to favor long-term customer trust over short-term fee income.\n\nIcon Customer-Centric Innovation"
+    },
+    {
+      "source_id": "S09",
+      "url": "https://matrixbcg.com/blogs/mission/capitalone",
+      "title": "What are Mission Vision & Core Values of Capital One Company? \u2013 MatrixBCG.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# What are Mission Vision & Core Values of Capital One Company? ## Key Takeaways * Capital One's mission is to bring 'ingenuity, simplicity, and humanity to banking,' aiming to be a leading 'information-based technology company.' * Significant investments in AI and digital platforms, exceeding $500 million in 2024, underscore their innovation focus. * Core values of 'Excellence' and 'Do the\u2026",
+      "text": "What are Mission Vision & Core Values of Capital One Company? \u2013 MatrixBCG.com\n# What are Mission Vision & Core Values of Capital One Company?\n## Key Takeaways\n* Capital One's mission is to bring 'ingenuity, simplicity, and humanity to banking,' aiming to be a leading 'information-based technology company.'\n* Significant investments in AI and digital platforms, exceeding $500 million in 2024, underscore their innovation focus.\n* Core values of 'Excellence' and 'Do the Right Thing' guide their operations, including a $265 billion Community Benefits Plan. [...] \n## Mission: What is Capital One Mission Statement?\nThe Capital One mission statement emphasizes a customer-centric approach, aiming to meet diverse financial needs through innovation. It targets individuals, small businesses, and commercial clients across the United States, Canada, and the United Kingdom, offering credit cards, banking, and various loans.\n\nIcon\n\n### Ingenuity in Banking\n\nCapital One invested over $500 million in technology and innovation in 2024, focusing on AI and machine learning for personalized customer interactions.\n\nIcon [...] \n### Customer Empowerment\nIcon\n\n### Global Reach\n\nCapital One's market scope extends across the US, Canada, and the UK, reflecting its broad vision for the future of banking.\n\nIcon\n\n### Technological Edge\n\nLeveraging data analytics and technology is central to Capital One's unique value proposition, driving its company mission and vision.\n\nIcon\n\n### Diverse Offerings\n\nProducts include credit cards, checking, savings, money market accounts, and various loans, demonstrating Capital One's commitment to its mission."
+    },
+    {
+      "source_id": "S10",
+      "url": "https://canvasbusinessmodel.com/blogs/mission/capital-one-mission",
+      "title": "What are Mission Vision & Core Values of Capital One Company? \u2013 CanvasBusinessModel.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Mission: What is Capital One Mission Statement? Capital One's mission is \"to help our customers succeed by bringing ingenuity, simplicity, and humanity to banking.\" It targets a broad customer spectrum-from the credit-invisible to affluent and commercial clients-by combining advanced data analytics with human-centered service to remove friction from everyday finance. [...] The mission centers\u2026",
+      "text": "What are Mission Vision & Core Values of Capital One Company? \u2013 CanvasBusinessModel.com\n# Mission: What is Capital One Mission Statement?\nCapital One's mission is \"to help our customers succeed by bringing ingenuity, simplicity, and humanity to banking.\" It targets a broad customer spectrum-from the credit-invisible to affluent and commercial clients-by combining advanced data analytics with human-centered service to remove friction from everyday finance. [...] The mission centers on customer success rather than institutional metrics alone; product decisions prioritize usability and outcomes, helping underserved consumers establish credit while offering competitive products for high-net-worth and commercial segments. [...] \n# How Mission & Vision Influence Capital One Business?\n- Reinforces mission-driven product development: tech talent focused on simplicity and security.\n- Drives digital metrics: ~80%+ customer interactions occur via digital channels.\n- Supports data-led strategy: leadership ties success to being best at data and technology.\n- Enables faster fraud and risk innovations like virtual card numbers for safer online shopping."
+    },
+    {
+      "source_id": "S11",
+      "url": "https://topworkplaces.com/company/capital-one_2",
+      "title": "Working at Capital One Financial Corporation | Top Workplaces",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Financial Corporation ## Mission Though the company has the scale of one of the nation\u2019s largest banks, Capital One is a founder-led organization with the entrepreneurial spirit and heart of a startup. We strive to unite associates around a shared sense of possibility and a dedicated mission to change banking for good. As a Values-driven company, perhaps the most critical lens we\u2026",
+      "text": "Working at Capital One Financial Corporation | Top Workplaces\n# Capital One Financial Corporation\n## Mission\nThough the company has the scale of one of the nation\u2019s largest banks, Capital One is a founder-led organization with the entrepreneurial spirit and heart of a startup. We strive to unite associates around a shared sense of possibility and a dedicated mission to change banking for good.\n\nAs a Values-driven company, perhaps the most critical lens we use is our Mission focus. [...] Capital One\u2019s mission, change banking for good, is based on the belief that there is an opportunity to do banking in a better way\u2014better for customers, for the industry, for the company, and for our associates. Capital One is committed to being a positive force in the banking industry by responsibly challenging the status quo and by helping customers succeed. We challenge our associates to dream, disrupt, and deliver a better way. [...] As a Values-driven company, perhaps the most critical lens we use is our Mission focus. Capital One\u2019s mission, change banking for good, is based on the belief that there is an opportunity to do banking in a better way\u2014better for customers, for the industry, for the company, and for our associates. Capital One is committed to being a positive force in the banking industry by responsibly challenging the status quo and by helping customers succeed."
+    },
+    {
+      "source_id": "S12",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000164/cof-20261207.htm",
+      "title": "CAPITAL ONE FINANCIAL CORP 8-K filed 2026-12-07",
+      "source_type": "sec_filing",
+      "retrieved_at": "2026-12-10",
+      "published": "2026-12-07",
+      "excerpt": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-12-07. Industry: National Commercial Banks.",
+      "text": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-12-07. Industry: National Commercial Banks."
+    },
+    {
+      "source_id": "S13",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000160/cof-20261113.htm",
+      "title": "CAPITAL ONE FINANCIAL CORP 8-K filed 2026-11-16",
+      "source_type": "sec_filing",
+      "retrieved_at": "2026-12-10",
+      "published": "2026-11-16",
+      "excerpt": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-11-16. Industry: National Commercial Banks.",
+      "text": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-11-16. Industry: National Commercial Banks."
+    },
+    {
+      "source_id": "S14",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000157/cof-20261110.htm",
+      "title": "CAPITAL ONE FINANCIAL CORP 8-K filed 2026-11-10",
+      "source_type": "sec_filing",
+      "retrieved_at": "2026-12-10",
+      "published": "2026-11-10",
+      "excerpt": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-11-10. Industry: National Commercial Banks.",
+      "text": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-11-10. Industry: National Commercial Banks."
+    },
+    {
+      "source_id": "S15",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000152/cof-20260930.htm",
+      "title": "CAPITAL ONE FINANCIAL CORP 10-Q filed 2026-11-03",
+      "source_type": "sec_filing",
+      "retrieved_at": "2026-12-10",
+      "published": "2026-11-03",
+      "excerpt": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 10-Q on 2026-11-03. Industry: National Commercial Banks.",
+      "text": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 10-Q on 2026-11-03. Industry: National Commercial Banks."
+    },
+    {
+      "source_id": "S16",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000143/cof-20261020.htm",
+      "title": "CAPITAL ONE FINANCIAL CORP 8-K filed 2026-10-20",
+      "source_type": "sec_filing",
+      "retrieved_at": "2026-12-10",
+      "published": "2026-10-20",
+      "excerpt": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-10-20. Industry: National Commercial Banks.",
+      "text": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-10-20. Industry: National Commercial Banks."
+    },
+    {
+      "source_id": "S17",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000142/cof-20261020.htm",
+      "title": "CAPITAL ONE FINANCIAL CORP 8-K filed 2026-10-20",
+      "source_type": "sec_filing",
+      "retrieved_at": "2026-12-10",
+      "published": "2026-10-20",
+      "excerpt": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-10-20. Industry: National Commercial Banks.",
+      "text": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-10-20. Industry: National Commercial Banks."
+    },
+    {
+      "source_id": "S18",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526391921/d458116d8k.htm",
+      "title": "CAPITAL ONE FINANCIAL CORP 8-K filed 2026-09-15",
+      "source_type": "sec_filing",
+      "retrieved_at": "2026-12-10",
+      "published": "2026-09-15",
+      "excerpt": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-09-15. Industry: National Commercial Banks.",
+      "text": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-09-15. Industry: National Commercial Banks."
+    },
+    {
+      "source_id": "S19",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000134/cof-20260915.htm",
+      "title": "CAPITAL ONE FINANCIAL CORP 8-K filed 2026-09-15",
+      "source_type": "sec_filing",
+      "retrieved_at": "2026-12-10",
+      "published": "2026-09-15",
+      "excerpt": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-09-15. Industry: National Commercial Banks.",
+      "text": "CAPITAL ONE FINANCIAL CORP (COF) filed Form 8-K on 2026-09-15. Industry: National Commercial Banks."
+    },
+    {
+      "source_id": "S20",
+      "url": "https://signal-x.app/stock/capital-one/10-k/2025",
+      "title": "Capital One (COF) FY2025 10-K Annual Report: Revenue $8.1B, Net Income $2.5B | SignalX",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One (COF) FY2025 10-K Annual Report ## FY2025 key financial metrics \u00b7 XBRL Revenue $8.1B +36.3% YoY Net income $2.5B \u221248.4% YoY EPS (diluted) $4.03 \u221265.2% YoY ROE 2.2% \u22125.7 pp YoY Operating cash flow $27.7B +52.6% YoY Source: XBRL data from the Capital One (COF) FY2025 10-K on SEC EDGAR. USD. ## Capital One FY2025 10-K analysis AI summary of each section, grounded in the filing text\u2026",
+      "text": "Capital One (COF) FY2025 10-K Annual Report: Revenue $8.1B, Net Income $2.5B | SignalX\n# Capital One (COF) FY2025 10-K Annual Report\n## FY2025 key financial metrics \u00b7 XBRL\nRevenue\n\n$8.1B\n\n+36.3% YoY\n\nNet income\n\n$2.5B\n\n\u221248.4% YoY\n\nEPS (diluted)\n\n$4.03\n\n\u221265.2% YoY\n\nROE\n\n2.2%\n\n\u22125.7 pp YoY\n\nOperating cash flow\n\n$27.7B\n\n+52.6% YoY\n\nSource: XBRL data from the Capital One (COF) FY2025 10-K on SEC EDGAR. USD.\n\n## Capital One FY2025 10-K analysis\n\nAI summary of each section, grounded in the filing text [...] \n### Management Discussion & Analysis\n- Combined pro forma revenue: net interest income $48.9B vs $45.5B, non-interest income $11.5B vs $10.9B for 2025 vs 2024\n- Pro forma income from continuing operations $10.2B in 2025 vs $1.7B in 2024, reflecting credit loss provisions on acquired loans\n- Best performing segment: Credit Card with $279.6B loans outstanding; worst: Commercial Banking with $89.3B loans and higher delinquency [...] \n- Integration expenses $1.1B in 2025 vs $234M in 2024, acquisition-related expenses $124M, total transaction cost $51.8B including $13.4B goodwill\n- Capital allocation includes Discover Home Loan sale for $8.8B cash, generating $483M gain; no direct dividend or buyback data disclosed\n- Management notes uncertainties in fair value estimates, integration costs, and credit loss provisions as key transaction risks and outlook factors"
+    },
+    {
+      "source_id": "S21",
+      "url": "https://filings.tools/cof/10-k/2025",
+      "title": "Capital One Financial 2025 10-K Annual Report (COF) | filings.tools",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Financial 2025 10-K Annual Report COF \u00b7 CIK 927628 \u00b7 Form 10-K \u00b7 Fiscal year ended December 31, 2025 \u00b7 Filed February 19, 2026 Revenue rose 36.6% to $53.4 billion. Net income was $2.45 billion. 23 sections, 1295K characters. Original on sec.gov \u00b7 Markdown \u00b7 JSON Risk FactorsBusinessMD&AWhat changed vs 2024 Support Filings Support free filing research. $150 for one 30-day\u2026",
+      "text": "Capital One Financial 2025 10-K Annual Report (COF) | filings.tools\n# Capital One Financial 2025 10-K Annual Report\nCOF \u00b7 CIK 927628 \u00b7 Form 10-K \u00b7 Fiscal year ended December 31, 2025 \u00b7 Filed February 19, 2026\n\nRevenue rose 36.6% to $53.4 billion. Net income was $2.45 billion.\n\n23 sections, 1295K characters. Original on sec.gov \u00b7 Markdown \u00b7 JSON\n\nRisk FactorsBusinessMD&AWhat changed vs 2024\n\nSupport Filings\n\nSupport free filing research. $150 for one 30-day sponsorship pilot. [...] See the pilot\n| Measure | Year ended Dec 31, 2025 | Year ended Dec 31, 2024 | Change |\n|---|---|---|---|\n| Revenue | $53.4B | $39.1B | +36.6% |\n| Net income | $2.45B | $4.75B | -48.4% |\n| Diluted EPS | $4.03 | $11.59 | -65.2% |\n| Free cash flow | $26.1B | $17.0B | +54.2% | [...] \n## Cover and table of contents\n\u2612 | ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934\n\nFor the fiscal year ended December 31, 2025\n\nOR\n\n\u2610 | TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934\n\nFor the transition period from to\n\nCommission File No. 001-13300\n*  \nCAPITAL ONE FINANCIAL CORPORATION\n\n(Exact name of registrant as specified in its charter)"
+    },
+    {
+      "source_id": "S22",
+      "url": "https://www.investor.capitalone.com/static-files/1b4c907f-f54b-45ba-8fdd-bf8d620820b7",
+      "title": "Form 10-K for Capital ONE Financial Corp filed 02/20/2025",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# CAPITAL ONE FINANCIAL CORPORATION Note 5\u2014Allowance for Credit Losses and Reserve for Unfunded Lending Commitments 174 Note 6\u2014Variable Interest Entities and Securitizations 178 Note 7\u2014Goodwill and Other Intangible Assets 182 Note 8\u2014Premises, Equipment and Leases 185 Note 9\u2014Deposits and Borrowings 187 Note 10\u2014Derivative Instruments and Hedging Activities 189 Note 11\u2014Stockholders\u2019 Equity 198 Note\u2026",
+      "text": "Form 10-K for Capital ONE Financial Corp filed 02/20/2025\n# CAPITAL ONE FINANCIAL CORPORATION\nNote  5\u2014Allowance for Credit Losses and Reserve for Unfunded Lending Commitments  174 \n\nNote  6\u2014Variable Interest Entities and Securitizations  178 \n\nNote 7\u2014Goodwill and Other Intangible Assets  182 \n\nNote 8\u2014Premises, Equipment and Leases  185 \n\nNote  9\u2014Deposits and Borrowings  187 \n\nNote 10\u2014Derivative Instruments and Hedging Activities  189 \n\nNote 11\u2014Stockholders\u2019 Equity  198 \n\nNote  12\u2014Regulatory and Capital Adequacy  201 \n\nNote 13\u2014Earnings Per Common Share  203 [...] Item  9.  Changes in and Disagreements with Accountants on Accounting and Financial Disclosure  232 \n\nItem  9A.  Controls and Procedures  232 \n\nItem  9B.  Other Information  232 \n\nItem  9C.  Disclosure Regarding Foreign Jurisdictions that Prevent Inspections  232 \n\nPART III  233 \n\nItem  10.  Directors, Executive Officers and Corporate Governance  233 \n\nItem  11.  Executive Compensation  233 [...] Item  12.  Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters  233 \n\nItem  13.  Certain Relationships and Related Transactions, and Director Independence  233 \n\nItem 14.  Principal Accountant Fees and Services  233 \n\nPART IV  234 \n\nItem 15.  Exhibits and Financial Statement Schedules  234 \n\nItem 16.  Form 10-K Summary  234 \n\nEXHIBIT INDEX  235 \n\nSIGNATURES  239  \n\n> 2Capital One Financial Corporation (COF)\n\nINDEX OF MD&A AND SUPPLEMENTAL TABLES"
+    },
+    {
+      "source_id": "S23",
+      "url": "https://www.ideaascode.com/filing-atlas/cof",
+      "title": "Capital One | 10-K & 10-Q Filing Atlas | Idea as Code",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One ## 10-K \u00b7 Period ended 2025-12-31 Filed 2026-02-19. Values below belong to this filing, not a rolling twelve-month estimate. Duration figures may cover a full year or year-to-date period. Revenue$8.06B2025-01-01 to 2025-12-31 Source fact us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 0000927628-26-000024 Net income$2.45B2025-01-01 to 2025-12-31 Source fact\u2026",
+      "text": "Capital One | 10-K & 10-Q Filing Atlas | Idea as Code\n# Capital One\n## 10-K \u00b7 Period ended 2025-12-31\nFiled 2026-02-19. Values below belong to this filing, not a rolling twelve-month estimate. Duration figures may cover a full year or year-to-date period.\n\nRevenue$8.06B2025-01-01 to 2025-12-31\n\nSource fact\n\nus-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\n\n0000927628-26-000024\n\nNet income$2.45B2025-01-01 to 2025-12-31\n\nSource fact\n\nus-gaap:NetIncomeLoss\n\n0000927628-26-000024\n\nTotal assets$669.01BAs of 2025-12-31\n\nSource fact\n\nus-gaap:Assets"
+    },
+    {
+      "source_id": "S24",
+      "url": "https://10klens.ai/companies/0000927628/capital-one-financial-corp",
+      "title": "CAPITAL ONE FINANCIAL CORP (COF) 10-K 2025: what changed | 10klens",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# CAPITAL ONE FINANCIAL CORP COF ## Filings ### 10-K 30 10-K filings ## What changed in the text FY2024\u2192FY2025 2025 vs 2024Open the full comparison 13 of 23 chapters changed substantively; the most changes are in Item 7 \u00b7 Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations (\u201cMD&A\u201d) (3,066), Item 8 \u00b7 Financial Statements and Supplementary DataPageManagement\u2019s\u2026",
+      "text": "CAPITAL ONE FINANCIAL CORP (COF) 10-K 2025: what changed | 10klens\n# CAPITAL ONE FINANCIAL CORP\nCOF\n\n## Filings\n\n### 10-K\n\n30 10-K filings\n\n## What changed in the text\n\nFY2024\u2192FY2025\n\n2025 vs 2024Open the full comparison\n\n13 of 23 chapters changed substantively; the most changes are in Item 7 \u00b7 Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations (\u201cMD&A\u201d) (3,066), Item 8 \u00b7 Financial Statements and Supplementary DataPageManagement\u2019s Report on Internal Control Over Financial Reporting140Report of Independent Registered Public [...] Financial Statements151Note 1\u2014Summary of Significant Accounting Policies151Note 2\u2014Business Combinations and Discontinued Operations166Note 3\u2014Investment Securities172Note 4\u2014Loans175Note 5\u2014Allowance for Credit Losses and Reserve for Unfunded Lending Commitments191Note 6\u2014Variable Interest Entities and Securitizations195Note 7\u2014Goodwill and Other Intangible Assets199Note 8\u2014Premises, Equipment and Leases202Note 9\u2014Deposits and Borrowings204Note 10\u2014Derivative Instruments and Hedging Activities206Note [...] \n## Annual figures\nUSD millions \u00b7 except per share\n| Fiscal year | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Revenue | \u2014 | \u2014 | 3,431 | 3,820 | 3,737 | 4,780 | 5,417 | 5,645 | 5,915 | 8,062 |\n| Gross profit | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 |\n| Operating income | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 |"
+    },
+    {
+      "source_id": "S25",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/0001193125-26-124157/d860581dars.pdf",
+      "title": "CAPITAL ONE FINANCIAL CORP 10-K 2025-12-31",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# PART I ## Item 1. Business The Company is hereafter collectively referred to as \u201cwe,\u201d \u201cus\u201d or \u201cour.\u201d CONA is referred to as the \u201cBank.\u201d References to \u201cthis Report\u201d or our \u201c2025 Form 10-K\u201d or \u201c2025 Annual Report\u201d are to our Annual Report on Form 10-K for the fiscal year ended December 31, 2025. All references to 2025, 2024 and 2023, refer to our fiscal years ended, or the dates, as the context\u2026",
+      "text": "CAPITAL ONE FINANCIAL CORP 10-K 2025-12-31\n# PART I\n## Item 1. Business\nThe Company is hereafter collectively referred to as \u201cwe,\u201d \u201cus\u201d or \u201cour.\u201d CONA is referred to as the \u201cBank.\u201d\n\nReferences to \u201cthis Report\u201d or our \u201c2025 Form 10-K\u201d or \u201c2025 Annual Report\u201d are to our Annual Report on Form 10-K for the fiscal year ended December 31, 2025. All references to 2025, 2024 and 2023, refer to our fiscal years ended, or the dates, as the context requires, December 31, 2025, December 31, 2024 and December 31, 2023, respectively. [...] Accordingly, the Company\u2019s minimum capital requirements plus the standardized approach capital conservation buffer for CET1 capital, Tier 1 capital and total capital ratios under the stress capital buffer framework are 9.0%, 10.5% and 12.5%, respectively, for the period from October 1, 2025 through September 30, 2027.\n\nThe Stress Capital Buffer Rule does not apply to the Bank. [...] \n# PART II\n## Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations (\u201cMD&A\u201d)\nTable 12: Capital Ratios Under Basel III(1)(2)\n|  |  |  |  |  |  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Tier 1 capital(4) | 13.4 |  | 6.0 |  | 8.0 |  | 13.6 |  | 6.0 |  | 8.0 |  |\n| Total capital(5) | 15.1 |  | 8.0 |  | 10.0 |  | 15.2 |  | 8.0 |  | 10.0 |  |\n| Tier 1 leverage(6) | 10.9 |  | 4.0 |  | 5.0 |  | 10.7 |  | 4.0 |  | 5.0 |  |\n| Supplementary leverage(7) | 9.3 |  | 3.0 |  | N/A |  | 9.2 |  | 3.0 |  | N/A |  |"
+    },
+    {
+      "source_id": "S26",
+      "url": "https://last10k.com/sec-filings/cof/0000927628-25-000092.htm",
+      "title": "Capital One Financial Corp (COF) 10-K Annual Report February 2025",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Financial Corp (COF) SEC Filing 10-K Annual Report for the fiscal year ending Tuesday, December 31, 2024 ## Capital One Financial Corp [...] > #### Financial Statements, Disclosures and Schedules > > Inside this 10-K Annual Report Audit Information Cover Page Consolidated Balance Sheets Consolidated Balance Sheets (Parenthetical) Consolidated Statements Of Cash Flows Consolidated\u2026",
+      "text": "Capital One Financial Corp (COF) 10-K Annual Report February 2025\n# Capital One Financial Corp (COF) SEC Filing 10-K Annual Report for the fiscal year ending Tuesday, December 31, 2024\n## Capital One Financial Corp [...] \n\n> #### Financial Statements, Disclosures and Schedules\n>\n> Inside this 10-K Annual Report\n\nAudit Information Cover Page Consolidated Balance Sheets Consolidated Balance Sheets (Parenthetical) Consolidated Statements Of Cash Flows Consolidated Statements Of Changes In Stockholders' Equity Consolidated Statements Of Changes In Stockholders' Equity (Parenthetical) Consolidated Statements Of Comprehensive Income Consolidated Statements Of Income Allowance For Credit Losses And Reserve For Unfunded [...] \n### Adobe PDF, Microsoft Word, Excel and CSV Downloads\nExport Annual and Quarterly Reports to Adobe Acrobat (PDF), Microsoft Word (DOCX), Excel (XLSX) and Comma-Delimited (CSV) files for offline viewing, annotations and analysis\n\nContinue\n\nDownload Annual and Quarterly Reports as PDF, Word, Excel and CSV Documents \n\nScreenshots of actual 10-K and 10-Q SEC Filings in PDF, Word and Excel formats\n\nLast10K.com Member Feature"
+    },
+    {
+      "source_id": "S27",
+      "url": "https://www.federalreserve.gov/supervisionreg/resolution-plans/capital-one-fc-3g-20260701.pdf",
+      "title": "https://www.federalreserve.gov/supervisionreg/resolution-plans/capital-one-fc-3g-20260701.pdf",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": "2026-07-01 (from URL)",
+      "excerpt": "December 31, 2025; 625,102,271 shares outstanding as of December 31, 2025) 7 Additional Paid-in Capital, Net 64,031 Retained Earnings 65,192 Accumulated Other Comprehensive Income (Loss) (5,468) Treasury Stock, at Cost (par value $0.01 per share; 83,444,110 shares as of December 31, 2025) (10,146) Total Stockholders\u2019 Equity 113,616 Total Liabilities and Stockholders\u2019 Equity 669,009 Source:\u2026",
+      "text": "https://www.federalreserve.gov/supervisionreg/resolution-plans/capital-one-fc-3g-20260701.pdf\nDecember 31, 2025; 625,102,271 shares outstanding as of December 31, 2025) 7 Additional Paid-in Capital, Net 64,031 Retained Earnings 65,192 Accumulated Other Comprehensive Income (Loss) (5,468) Treasury Stock, at Cost (par value $0.01 per share; 83,444,110 shares as of December 31, 2025) (10,146) Total Stockholders\u2019 Equity 113,616 Total Liabilities and Stockholders\u2019 Equity 669,009 Source: Capital One Financial Corporation EOY 2025 10-K, December 31, 2025 Capital One Financial Corporation [...] Source: Capital One Financial Corporation 2025 10-K, December 31, 2025 D.4. Derivative Activities and Hedging Activities The Company regularly enters into derivative transactions to support its overall risk management activities and manages its market risk exposure in accordance with risk management policies and limits that are approved by the Board of Directors of COFC. [...] 385,710 2,201 2,129 Less: netting adjustment (408) (501) Total derivative assets/liabilities 1,793 1,628 Source: Capital One Financial Corporation 2025 10-K, December 31, 2025 Capital One Financial Corporation Resolution Plan: Public Section 13 E. Payment, Clearing and Settlement Systems The Company maintains memberships (direct access) in a number of third-party payment, clearing, and settlement (\u201cPCS\u201d) systems and financial market utilities (\u201cFMUs\u201d) to facilitate the transmission of payments."
+    },
+    {
+      "source_id": "S28",
+      "url": "https://www.snowflake.com/it/customers/all-customers/video/capital-one",
+      "title": "Capital One si affida a Snowflake per la data science",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One si affida a Snowflake per la data science * Addestrare modelli ML per un time to market pi\u00f9 rapido: con Snowflake, la community di data scientist di Capital One crea algoritmi di machine learning e addestra modelli per portare sul mercato nuovi prodotti digitali. * Governance integrata durante e dopo la migrazione: grazie alla governance integrata in Snowflake, Capital One assicura\u2026",
+      "text": "Capital One si affida a Snowflake per la data science\n# Capital One si affida a Snowflake per la data science\n* Addestrare modelli ML per un time to market pi\u00f9 rapido: con Snowflake, la community di data scientist di Capital One crea algoritmi di machine learning e addestra modelli per portare sul mercato nuovi prodotti digitali.\n* Governance integrata durante e dopo la migrazione: grazie alla governance integrata in Snowflake, Capital One assicura la conformit\u00e0 e diventa la prima banca a migrare integralmente al public cloud. [...] \nUtilizziamo Amazon Web Services come cloud provider principale e Snowflake si integra molto bene con AWS. Abbiamo trasferito i dati molto velocemente grazie alle integrazioni esistenti. Abbiamo migliaia di analisti che eseguono milioni di query al giorno e a volte abbiamo centinaia di query simultanee. Gli analisti ottengono prestazioni prevedibili, con query eseguite alla stessa velocit\u00e0 indipendentemente dal numero di utenti sulla piattaforma. [...] Siamo entusiasti di molte delle nuove funzionalit\u00e0 di Snowflake. Come Snowpark in cui possiamo implementare meglio i nostri modelli di machine learning. I data marketplace sono un\u2019altra dimensione che Capital One sta esplorando. Stiamo svolgendo varie POC; stiamo gi\u00e0 utilizzando i dati sul COVID-19 e questi dati ci aiutano davvero a prendere decisioni finanziarie migliori, identificare quali sono le aree critiche e agire rapidamente."
+    },
+    {
+      "source_id": "S29",
+      "url": "https://www.leaprate.com/forex/institutional/capital-one-joins-snowflakes-series-d-funding-round",
+      "title": "Capital One joins Snowflake\u2019s Series D funding round LeapRate",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One joins Snowflake\u2019s Series D funding round Capital One is a data-driven enterprise and has been working with Snowflake to deliver the most secure and powerful version of Snowflake\u2019s built-for-the-cloud data warehouse \u2013 Virtual Private Snowflake (VPS). Capital One became Snowflake\u2019s first VPS customer in July, and today\u2019s investment of $5 million by Capital One Growth Ventures will\u2026",
+      "text": "Capital One joins Snowflake\u2019s Series D funding round LeapRate\n# Capital One joins Snowflake\u2019s Series D funding round\nCapital One is a data-driven enterprise and has been working with Snowflake to deliver the most secure and powerful version of Snowflake\u2019s built-for-the-cloud data warehouse \u2013 Virtual Private Snowflake (VPS). Capital One became Snowflake\u2019s first VPS customer in July, and today\u2019s investment of $5 million by Capital One Growth Ventures will help advance Snowflake\u2019s commitment to deliver innovative technology to financial services enterprises. [...] Today, Snowflake also launched VPS to the financial services industry.\n\n> We\u2019re incredibly excited to have an innovative industry leader such as Capital One Growth Ventures join Snowflake as an investor,\u201d Snowflake CEO, Bob Muglia said. \u201cCapital One\u2019s groundbreaking, cloud-first strategy is a beacon to other industry enterprises that want to advance their technology infrastructure. We look forward to many years of collaborating with Capital One to deliver the most ingenious industry solutions."
+    },
+    {
+      "source_id": "S30",
+      "url": "https://www.snowflake.com/de/customers/all-customers/video/capital-one",
+      "title": "Capital One setzt bei Data Science auf Snowflake",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One setzt bei Data Science auf Snowflake - Training von ML-Modellen f\u00fcr schnellere Markteinf\u00fchrungen: Mithilfe von Snowflake ist es der Data-Scientist-Community bei Capital One m\u00f6glich, Algorithmen f\u00fcr maschinelles Lernen zu entwickeln und Modelle zu trainieren, um neue digitale Produkte auf den Markt zu bringen. - Integrierte Governance w\u00e4hrend der Migration zur Cloud und dar\u00fcber\u2026",
+      "text": "Capital One setzt bei Data Science auf Snowflake\n# Capital One setzt bei Data Science auf Snowflake\n- Training von ML-Modellen f\u00fcr schnellere Markteinf\u00fchrungen: Mithilfe von Snowflake ist es der Data-Scientist-Community bei Capital One m\u00f6glich, Algorithmen f\u00fcr maschinelles Lernen zu entwickeln und Modelle zu trainieren, um neue digitale Produkte auf den Markt zu bringen.\n- Integrierte Governance w\u00e4hrend der Migration zur Cloud und dar\u00fcber hinaus: Snowflakes integrierte Governance hilft dabei, Compliance sicherzustellen, w\u00e4hrend Capital One als erste Bank vollst\u00e4ndig zur Public Cloud migriert. [...] \nMit Snowflake k\u00f6nnen unsere Data Scientists Algorithmen f\u00fcr maschinelles Lernen entwickeln und die Modelle trainieren, sodass wir viele digitale Produkte anbieten k\u00f6nnen, wie Eno, unser intelligenter Assistent bei Capital One. Als wir Snowflake eingef\u00fchrt haben, wussten wir, dass wir Self-Service-Tools entwickeln m\u00fcssen, um sie unseren Gesch\u00e4ftsbereichen zur Verf\u00fcgung zu stellen, damit sie das Onboarding von Snowflake-Ressourcen selbst verwalten k\u00f6nnen. [...] Wir freuen uns \u00fcber viele neue Funktionen von Snowflake, wie z. B. Snowpark, wo wir unsere Modelle f\u00fcr automatisiertes Lernen besser implementieren k\u00f6nnen. Snowflake Marketplace lernen wir bei Capital One gerade ebenfalls kennen. Wir f\u00fchren mehrere PoC-Tests durch und nutzen bereits COVID-19-Daten, die uns sehr helfen, bessere Finanzentscheidungen zu treffen, wenn es um Hotspots und schnell zu ergreifende Ma\u00dfnahmen geht."
+    },
+    {
+      "source_id": "S31",
+      "url": "https://unogeeks.com/capital-one-snowflake",
+      "title": "Capital One Snowflake",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Snowflake Here\u2019s why Capital One chose Snowflake to supercharge its data operations: - Speed and Agility: Snowflake enables much faster insights. Data scientists and analysts can quickly spin up new analytic environments, experiment, and iterate without infrastructure bottlenecks. - Data Sharing: Snowflake\u2019s secure data-sharing capabilities allow Capital One to collaborate more\u2026",
+      "text": "Capital One Snowflake\n# Capital One Snowflake\nHere\u2019s why Capital One chose Snowflake to supercharge its data operations:\n- Speed and Agility: Snowflake enables much faster insights. Data scientists and analysts can quickly spin up new analytic environments, experiment, and iterate without infrastructure bottlenecks.\n- Data Sharing: Snowflake\u2019s secure data-sharing capabilities allow Capital One to collaborate more fluidly with internal teams and external partners, making insights easily accessible across the organization. [...] \n- Governance and Cost Control: With Snowflake\u2019s built-in governance features, Capital One can ensure data security, compliance, and meticulous cost management, which is particularly crucial in finance.\nKey Use Cases\n\nCapital One leverages the power of Snowflake in various impactful ways: [...] Capital One leverages the power of Snowflake in various impactful ways:\n- Fraud Detection: Snowflake powers intricate machine-learning models to identify real-time fraudulent activity. This safeguards Capital One and its customers, minimizing financial losses.\n- Risk Management: Snowflake\u2019s vast data crunching ability allows Capital One to build sophisticated risk models, proactively identifying potential issues and ensuring compliance with financial regulations."
+    },
+    {
+      "source_id": "S32",
+      "url": "https://softwarestackinvesting.com/capital-one-launches-b2b-consultancy-for-snowflake-users",
+      "title": "Capital One Launches B2B Consultancy for Snowflake Users - Software Stack Investing",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "The first product for that new business unit is called Capital One Slingshot, which provides data management solutions for customers of Snowflake. Overall, it is designed to help other businesses accelerate their adoption of the Snowflake Data Cloud by delivering automation, tools and analytics around usage. Capital One is a large customer of Snowflake and has five years of experience working\u2026",
+      "text": "Capital One Launches B2B Consultancy for Snowflake Users - Software Stack Investing\nThe first product for that new business unit is called Capital One Slingshot, which provides data management solutions for customers of Snowflake. Overall, it is designed to help other businesses accelerate their adoption of the Snowflake Data Cloud by delivering automation, tools and analytics around usage. Capital One is a large customer of Snowflake and has five years of experience working with the Data Cloud. Now, they want to sell consulting and software services to share that insight. [...] > Capital One was an early adopter of Snowflake, which enabled our more than 6,000 analysts to run millions of queries with no degradation in performance. Snowflake gave us the ability to scale instantly for nearly any workload, and as our access to data increased, we wanted to ensure we were managing costs in a well-governed way. Since creating and launching Slingshot at Capital One, we\u2019ve seen 27 percent cost savings over projected costs by dynamically rightsizing resources."
+    },
+    {
+      "source_id": "S33",
+      "url": "https://www.snowflake.com/it/customers/all-customers/video/capital-one/",
+      "title": "Capital One si affida a Snowflake per la data science",
+      "source_type": "web_page",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Capital One si affida a Snowflake per la data science Capital One si affida a Snowflake per la data science I leader del data engineering di Capital One, una delle pi\u00f9 grandi corporation finanziarie del settore bancario, raccontano in che modo Snowflake ha risolto un\u2019ampia gamma di sfide relative ai dati. Snowflake separa l\u2019elaborazione dallo storage permettendo ai team di data engineering di dedi",
+      "text": "Capital One si affida a Snowflake per la data science\nVai al contenuto\nExpedition. Gratuito, on demand.\nPercorsi tecnici per i professionisti, risultati concreti per i leader.\nGuarda ora\nSTORIE DI CLIENTI\nCapital One si affida a Snowflake per la data science\nI leader del data engineering di Capital One, una delle pi\u00f9 grandi corporation finanziarie del settore bancario, raccontano in che modo Snowflake ha risolto un\u2019ampia gamma di sfide relative ai dati.\nSettore\nServizi finanziari\nSede\nMcLean, VA\nCONTATTA IL\u00a0TEAM DI VENDITA\nPunti chiave\nInnovare con una piattaforma completamente gestita:\nSnowflake separa l\u2019elaborazione dallo storage permettendo ai team di data engineering di dedicare pi\u00f9 tempo all\u2019innovazione, anzich\u00e9 doversi occupare della gestione e del provisioning dell\u2019infrastruttura.\nAddestrare modelli ML per un time to market pi\u00f9 rapido:\ncon Snowflake, la community di data scientist di Capital One crea algoritmi di machine learning e addestra modelli per portare sul mercato nuovi prodotti digitali.\nGovernance integrata durante e dopo la migrazione:\ngrazie alla governance integrata in Snowflake, Capital One assicura la conformit\u00e0 e diventa la prima banca a migrare integralmente al public cloud.\nTrascrizione del video\nLa missione di Capital One \u00e8 trasformare il settore bancario. Quando immaginiamo il futuro del banking, non guardiamo a ci\u00f2 che stanno facendo le altre banche, ma piuttosto esaminiamo il modo in cui la tecnologia sta cambiando la vita delle persone.\nIo sono Salim Syed Engineering Lead.\nIo sono Nagender Gurram, Director, Data Engineering. Sono in Capital One da 16 anni e ho assistito a numerose trasformazioni. Il cambiamento pi\u00f9 significativo \u00e8 stato il passaggio al cloud.\nLe cose stanno cambiando molto rapidamente e noi dovevamo adattarci e diventare pi\u00f9 agili. Il passaggio al cloud \u00e8 stato il primo passo Altre societ\u00e0 finanziarie stanno adottando il cloud, ma lo fanno con molta cautela. Noi siamo stati i primi a passare interamente al cloud pubblico. Abbiamo dovuto scoprire quali sono le best practice con capacit\u00e0 di elaborazione e di archiviazione illimitate e come gestire la governance in questo nuovo mondo.\nPer noi Snowflake rappresenta un concetto rivoluzionario.\nSnowflake ci ha fornito la separazione tra elaborazione e archiviazione che ha aiutato i nostri team di data engineering a dedicare pi\u00f9 tempo all\u2019innovazione invece di preoccuparsi della gestione o del provisioning dell\u2019infrastruttura.\nOggi il grande tema \u00e8 la quantit\u00e0 di dati in arrivo e il ritmo serrato con cui arrivano: hai l\u2019infrastruttura necessaria per ottenere rapidamente gli insight per i tuoi clienti? Adesso se un cluster si blocca, Snowflake lo riavvia automaticamente e riprende dal punto in cui si era interrotto. Questo \u00e8 fondamentale per la nostra business continuity.\nCon Snowflake, i nostri data scientist possono creare algoritmi di machine learning e addestrare i modelli che ci consentono di vendere molti prodotti digitali come Eno, l\u2019assistente intelligente di Capital One. Quando abbiamo selezionato Snowflake volevamo creare strumenti self-service da distribuire alle nostre linee di business perch\u00e9 potessero gestire autonomamente l\u2019onboarding delle risorse Snowflake.\nLo scopo era rendere il processo facile e trasparente, nascondendo la complessit\u00e0 della governance e questo ci ha consentito di muoverci molto pi\u00f9 rapidamente.\nUtilizziamo Amazon Web Services come cloud provider principale e Snowflake si integra molto bene con AWS. Abbiamo trasferito i dati molto velocemente grazie alle integrazioni esistenti. Abbiamo migliaia di analisti che eseguono milioni di query al giorno e a volte abbiamo centinaia di query simultanee. Gli analisti ottengono prestazioni prevedibili, con query eseguite alla stessa velocit\u00e0 indipendentemente dal numero di utenti sulla piattaforma.\nSiamo entusiasti di molte delle nuove funzionalit\u00e0 di Snowflake. Come Snowpark in cui possiamo implementare meglio i nostri modelli di machine learning. I data marketplace sono un\u2019altra dimensione che Capital One sta esplorando. Stiamo svolgendo varie POC; stiamo gi\u00e0 utilizzando i dati sul COVID-19 e questi dati ci aiutano davvero a prendere decisioni finanziarie migliori, identificare quali sono le aree critiche e agire rapidamente.\nSta completamente rivoluzionando il settore dei dati. Abbiamo un\u2019ottima partnership e Snowflake \u00e8 sempre pronta ad accettare il feedback. Credo che Snowflake sia estremamente potente. Fa risparmiare molto tempo e molto denaro, accelera il time\u00a0to\u00a0market, scala in base alla domanda.\nSnowflake ha soddisfatto il nostro use case meglio di qualsiasi altra tecnologia sul mercato.\nMostra la trascrizione integrale del video\nSTORIE DI CLIENTI CORRELATE\nNatWest trasforma le analisi ESG e la sua cultura dei dati con Snowflake\nLeggi l\u2019esperienza del cliente\nCSAA abilita la sicurezza data\u2011driven con Snowflake\nLeggi l\u2019esperienza del cliente\nWhere Data\nDoes More\nProva gratuita\nGuarda la demo\nIscriviti alla newsletter mensile\nResta al passo con le ultime novit\u00e0 sui prodotti Snowflake, gli insight degli esperti e altre risorse, direttamente nella tua casella di posta.\nIl prodotto\nPiattaforma\nData Engineering\nAnalisi dei dati\nAI\nApp e collaboration\nPricing\nSupporto\nSupporto (EN)\nPriority Support (EN)\nStatus Page (EN)\nSettori\nPubblicit\u00e0, media, entertainment\n(EN)\nServizi finanziari\n(EN)\nHealthcare e Life Sciences\n(EN)\nManufacturing\n(EN)\nSettore pubblico\n(EN)\nRetail e beni di consumo\n(EN)\nTechnology\n(EN)\nL\u2019azienda\nInformazioni su Snowflake\nLeadership e CdA (EN)\nOpportunit\u00e0 di lavoro (EN)\nInvestor Relations (EN)\nTrust Center (EN)\nBrand Guidelines (EN)\nContatti\nNewsroom\nIl nostro impegno ESG\nSnowflake Ventures (EN)\nEnd Data Disparity (EN)\nImparare\nLibreria di risorse\nDemo live (EN)\nConcetti fondamentali\nFormazione (EN)\nCertificazioni (EN)\nSnowflake University (EN)\nGuide. per sviluppatori\nDocumentazione (EN)\n\u00a9 2026 Snowflake Inc. Tutti i diritti riservati.\nInformativa sulla privacy\nTermini di utilizzo del sito\nPreferenze di comunicazione\nImpostazioni dei cookie\nDo Not Share My Personal Information\nLegal"
+    },
+    {
+      "source_id": "S34",
+      "url": "https://www.linkedin.com/posts/michael-hart-15074226_transforming-data-pipelines-to-power-faster-activity-7450920764347936768-77A6",
+      "title": "Capital One Unifies Data with Databricks for Faster Credit Decisions | Michael Hart posted on the topic | LinkedIn",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Transforming data pipelines to power faster credit decisions, Capital One unifies data and accelerates processing with Databricks. \u201cLine management is about using data and insights to help customers at the moment it matters,\u201d said Yi\u2011Chen Tu, MVP of Data Science, Capital One. \u201cDatabricks gave us a huge lift, helping us cut time and cost per job by 80% and complete jobs 60x faster than\u2026",
+      "text": "Capital One Unifies Data with Databricks for Faster Credit Decisions | Michael Hart posted on the topic | LinkedIn\nTransforming data pipelines to power faster credit decisions, Capital One unifies data and accelerates processing with Databricks. \u201cLine management is about using data and insights to help customers at the moment it matters,\u201d said Yi\u2011Chen Tu, MVP of Data Science, Capital One. \u201cDatabricks gave us a huge lift, helping us cut time and cost per job by 80% and complete jobs 60x faster than traditional compute,\u201d added Raghu Valluri, VP of Data Engineering & Analytics, Capital One. [...] Read the full customer story to see how Capital One is transforming data infrastructure to accelerate credit decisions. \n\nTransforming data pipelines to power faster credit decisions databricks.com"
+    },
+    {
+      "source_id": "S35",
+      "url": "https://www.capitalone.com/software/blog/capital-one-software-strengthens-partnership-with-databricks",
+      "title": "Capital One Software Strengthens Partnership with Databricks | Capital One Software",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Software strengthens partnership with Databricks ## Capital One Software is strengthening its partnership with Databricks to help companies better secure and manage their data. June 10, 2025 June 10, 2025, San Francisco, CA \u2013 Capital One Software, the enterprise B2B software business of Capital One, is strengthening its partnership with Databricks, the data and AI company, to help\u2026",
+      "text": "Capital One Software Strengthens Partnership with Databricks | Capital One Software\n# Capital One Software strengthens partnership with Databricks\n## Capital One Software is strengthening its partnership with Databricks to help companies better secure and manage their data.\n\nJune 10, 2025\n\nJune 10, 2025, San Francisco, CA \u2013 Capital One Software, the enterprise B2B software business of Capital One, is strengthening its partnership with Databricks, the data and AI company, to help companies better secure, optimize and manage their data within Databricks. [...] \u201cCapital One started its Databricks journey several years ago to power advanced analytics and machine learning capabilities. Fast forward to today, we have over 4,000 users running more than 5 million jobs, and this scale uniquely positions us to solve complex challenges for Databricks users,\u201d said Nima Vadiee, MVP, Head of Customer Engineering and Success at Capital One Software. [...] \n## Slingshot: Managing Databricks infrastructure with optimization, visibility and governance\n\"We\u2019re thrilled to deepen our partnership with Capital One Software and empower our customers to manage their Databricks environment more efficiently,\" said Junta Nakai, Vice President and Global Head of Financial Services at Databricks. \u201cSlingshot offers advanced optimization capabilities like ML-powered automation that can enable cost savings without compromising performance."
+    },
+    {
+      "source_id": "S36",
+      "url": "https://www.databricks.com/customers/capital-one",
+      "title": "Transforming data pipelines to power faster credit decisions | Databricks",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Transforming data pipelines to power faster credit decisions With Databricks, Capital One was able to unify data pipelines, accelerate data processing and deliver actionable insights for more timely credit decisions. [...] ## Standardizing features on Databricks To overcome these constraints, Capital One\u2019s data and engineering teams built a centralized Feature Hub on Databricks. With Photon as\u2026",
+      "text": "Transforming data pipelines to power faster credit decisions | Databricks\n# Transforming data pipelines to power faster credit decisions\nWith Databricks, Capital One was able to unify data pipelines, accelerate data processing and deliver actionable insights for more timely credit decisions. [...] \n\n## Standardizing features on Databricks\nTo overcome these constraints, Capital One\u2019s data and engineering teams built a centralized Feature Hub on Databricks. With Photon as the compute engine and Delta Lake as the foundation, the hub became the single environment for both historical and operational feature pipelines. It now curates records across millions of accounts, providing a 360-degree view of customer insights that supports both modeling and daily decisioning. [...] \n## Faster performance, lower costs, better decisions\nThe Databricks Data + AI Platform delivered transformative results. Capital One improved job completion speeds by 60X, which has the potential to unlock significant efficiency gains as workloads scale.\n\nThe benefits also carried over to daily operations. By migrating production pipelines to Databricks, the team realized the same performance gains and cost efficiencies in real-world workloads."
+    },
+    {
+      "source_id": "S37",
+      "url": "https://www.capitalone.com/software/blog/capital-one-software-strengthens-partnership-with-databricks?v=1784073600072",
+      "title": "Capital One Software Strengthens Partnership with Databricks | Capital One Software",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "JUNE 10, 2025 - 3 MIN READ # Capital One Software strengthens partnership with Databricks Capital One Software is strengthening its partnership with Databricks to help companies better secure and manage their data. - Data Security - Cloud Cost Management (FinOps) - Slingshot - Databolt [...] June 10, 2025, San Francisco, CA \u2013 Capital One Software, the enterprise B2B software business of Capital\u2026",
+      "text": "Capital One Software Strengthens Partnership with Databricks | Capital One Software\nJUNE 10, 2025 - 3 MIN READ\n\n# Capital One Software strengthens partnership with Databricks\n\nCapital One Software is strengthening its partnership with Databricks to help companies better secure and manage their data.\n- Data Security\n- Cloud Cost Management (FinOps)\n- Slingshot\n- Databolt [...] \nJune 10, 2025, San Francisco, CA \u2013 Capital One Software, the enterprise B2B software business of Capital One, is strengthening its partnership with Databricks (opens in new tab), the data and AI company, to help companies better secure, optimize and manage their data within Databricks. [...] \n## Slingshot: Managing Databricks infrastructure with optimization, visibility and governance\n- Visit booth E412 to discover how Capital One Software is helping companies further their data journeys with enhanced data security and management capabilities.\n- Attend one of three speaking sessions to learn best practices for managing and securing AI-ready data, presented by Capital One Software experts and customers."
+    },
+    {
+      "source_id": "S38",
+      "url": "https://www.bankingnewsai.com/banks/capital-one/technology-stack",
+      "title": "Capital One Technology Stack: AWS, Data Platform, Engineers | BankingNewsAI",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# What is Capital One's technology stack? On top sit a serverless-first architecture with tens of thousands of Lambda functions across thousands of AWS accounts, a One Pipeline CI/CD platform that checks governance and risk controls, Snowflake (more than 6,000 analysts in 2022) and Databricks (4,000-plus users, 5 million-plus jobs in 2025) for data, and in-house AI built by customising\u2026",
+      "text": "Capital One Technology Stack: AWS, Data Platform, Engineers | BankingNewsAI\n# What is Capital One's technology stack?\nOn top sit a serverless-first architecture with tens of thousands of Lambda functions across thousands of AWS accounts, a One Pipeline CI/CD platform that checks governance and risk controls, Snowflake (more than 6,000 analysts in 2022) and Databricks (4,000-plus users, 5 million-plus jobs in 2025) for data, and in-house AI built by customising open-weight models on more than 20 trillion tokens of training data. [...] \n# What runs where in Capital One's stack?\n| Checked 2026-11-30 \u00b7 32 sources |  |  |  |\n|---|---|---|---|\n| Data platforms | Snowflake: more than 6,000 analysts running millions of queries (2022), Slingshot cut costs 27% against projections; Databricks: 4,000-plus users, more than 5 million jobs (2025), used 'to power advanced analytics and machine learning' | Capital One Software releases | 2022; 2025[\\[6\\]](#src-6)[\\[7\\]](#src-7) |"
+    },
+    {
+      "source_id": "S39",
+      "url": "https://derrick-app.com/company/capital-one/executives",
+      "title": "Capital One executive team & leadership",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One executive team & leadership ## Capital One executive team org chart - AYAndrew YoungChief Financial Officer - RARobert AlexanderChief Information Officer - MCMatthew CooperGeneral Counsel and Corporate Secretary; President, Discover Integration - FLFrank LaPradeChief Enterprise Services Officer and Chief of Staff to the CEO - MMMark MouadebPresident, Card - LDLia DeanPresident,\u2026",
+      "text": "Capital One executive team & leadership\n# Capital One executive team & leadership\n## Capital One executive team org chart\n- AYAndrew YoungChief Financial Officer\n- RARobert AlexanderChief Information Officer\n- MCMatthew CooperGeneral Counsel and Corporate Secretary; President, Discover Integration\n- FLFrank LaPradeChief Enterprise Services Officer and Chief of Staff to the CEO\n- MMMark MouadebPresident, Card\n- LDLia DeanPresident, Banking and Premium Products\n- CKCelia KaramPresident, Retail Bank\n- RRRavi RaghuPresident, Capital One Software\n- KHKaitlin HaggertyChief Human Resources Officer [...] \n## Leadership team\n| Leader | Location |  | Profile |\n|---|---|---|---|\n| RFRichard FairbankFounder, Chairman and Chief Executive Officer | \u2022\u2022\u2022\u2022@capitalone.com | Profile \u2192 |  |\n| AYAndrew YoungChief Financial Officer | \u2022\u2022\u2022\u2022@capitalone.com | Profile \u2192 |  |\n| RARobert AlexanderChief Information Officer | \u2022\u2022\u2022\u2022@capitalone.com | Profile \u2192 |  | [...] \n| MCMatthew CooperGeneral Counsel and Corporate Secretary; President, Discover Integration | \u2022\u2022\u2022\u2022@capitalone.com | Profile \u2192 |  |\n| FLFrank LaPradeChief Enterprise Services Officer and Chief of Staff to the CEO | \u2022\u2022\u2022\u2022@capitalone.com | Profile \u2192 |  |\n| MMMark MouadebPresident, Card | \u2022\u2022\u2022\u2022@capitalone.com | Profile \u2192 |  |"
+    },
+    {
+      "source_id": "S40",
+      "url": "https://www.databahn.com/blogs/fortune-1000-sales-trigger-events/capital-one-company-profile-executive-team-overview",
+      "title": "Capital One Company Profile: Executive Team Overview \u2013 Databahn",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Executive Leadership Team President, Commercial BankingKevin S. Borgmann Senior Advisor to the CEOMatthew W. Cooper General Counsel and Corporate SecretaryLia N. Dean President, Banking and Premium ProductsKaitlin Haggerty Chief Human Resources OfficerSheldon \u201cTrip\u201d Hall Senior Advisor to the CEOCelia S. Karam President, Retail BankFrank G. LaPrade, III Chief Enterprise Services\u2026",
+      "text": "Capital One Company Profile: Executive Team Overview \u2013 Databahn\n# Capital One Executive Leadership Team\nPresident, Commercial BankingKevin S. Borgmann  \nSenior Advisor to the CEOMatthew W. Cooper  \nGeneral Counsel and Corporate SecretaryLia N. Dean  \nPresident, Banking and Premium ProductsKaitlin Haggerty  \nChief Human Resources OfficerSheldon \u201cTrip\u201d Hall  \nSenior Advisor to the CEOCelia S. Karam  \nPresident, Retail BankFrank G. LaPrade, III  \nChief Enterprise Services Officer and Chief of Staff to the CEOMark Daniel Mouadeb  \nPresident, U.S. CardRavi Raghu [...] President, Capital One Software, International, and Small Business ProductsKara West  \nChief Enterprise Risk OfficerSanjiv Yajnik  \nPresident, Financial ServicesAndrew M. Young  \nChief Financial OfficerMichael Zamsky  \nChief Credit and Financial Risk Officer [...] \n# Frequently Asked Questions\n## What makes Capital One's executive team stand out in the financial industry?\nCapital One's executive team is known for their strong leadership. Robert M. Alexander is skilled in digital transformation. Neal A. Blinde brings expertise in commercial banking and GE Capital experience. Lia N. Dean creates new banking strategies. Sanjiv Yajnik, Chief Operating Officer, focuses on future financial services. Together, they are driving major changes in finance through fresh ideas and plans."
+    },
+    {
+      "source_id": "S41",
+      "url": "https://creately.com/org-chart/fortune-500/capital-one",
+      "title": "Capital One Org Chart: Executive Team and Reporting Lines",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Organizational Chart ## Leadership Timeline Named executive officers (5) * Richard D. Fairbank - Chairman & CEO since 1994 * Andrew M. Young - Chief Financial Officer since 2021 * Frank G. LaPrade III - Chief Enterprise Services Officer since 2010 * Mark Daniel Mouadeb - President, Card since 2025 * Celia S. Karam - President, Retail Bank since 2022 [...] FY2024 DEF 14A filed\u2026",
+      "text": "Capital One Org Chart: Executive Team and Reporting Lines\n# Capital One Organizational Chart\n## Leadership Timeline\nNamed executive officers (5)\n* Richard D. Fairbank - Chairman & CEO since 1994\n* Andrew M. Young - Chief Financial Officer since 2021\n* Frank G. LaPrade III - Chief Enterprise Services Officer since 2010\n* Mark Daniel Mouadeb - President, Card since 2025\n* Celia S. Karam - President, Retail Bank since 2022 [...] \nFY2024\n\nDEF 14A filed 2025-03-26\n\nCEO\n:   Richard D. Fairbank\n\nCEO span\n:   8\n\nC-suite\n:   8\n\nAvg tenure\n:   7.4 yr\n\nPre\u2011Discover standalone Capital One structure.\n\nNamed executive officers (5)\n* Richard D. Fairbank - Chairman & CEO since 1994\n* Andrew M. Young - Chief Financial Officer since 2021\n* Frank G. LaPrade III - Chief Enterprise Services Officer since 2010\n* Celia S. Karam - President, Retail Bank since 2022\n* Sanjiv Yajnik - President, Financial Services since 2009 [...] \n### Year-over-year changes\nThe board\n\n## Board of directors\n\n3 directors. 2 of 3 independent (67%). Source: most recent DEF 14A.\n\n### Richard D. Fairbank\n\nChair Inside\n\nChairman & CEO, Capital One Financial Corporation\n\nDirector since 1994 \u00b7 Age 75\n\n### Ime Archibong\n\nVP Product Management, Meta\n\nDirector since 2021 \u00b7 Age 44\n\n### Christine Detrick\n\nIndependent\n\nFormer Senior Advisor, Bain & Company\n\nDirector since 2021 \u00b7 Age 67\n\nAlso on: Other Public Board"
+    },
+    {
+      "source_id": "S42",
+      "url": "https://www.databahn.com/pages/capital-one-org-chart",
+      "title": "Capital One Org Chart \u2013 Databahn",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Exploring the Capital One Org Chart: Key Leadership Insights ## Key Executives in the Capital One Leadership Team ### Profiles of Other Leading Executives - Sanjiv Yajnik, President, Financial Services:Looks after everything to do with customer-facing financial services. - Neal Blinde, President, Commercial Banking:Runs the company\u2019s commercial banking part. - Frank LaPrade, Chief Enterprise\u2026",
+      "text": "Capital One Org Chart \u2013 Databahn\n# Exploring the Capital One Org Chart: Key Leadership Insights\n## Key Executives in the Capital One Leadership Team\n### Profiles of Other Leading Executives\n- Sanjiv Yajnik, President, Financial Services:Looks after everything to do with customer-facing financial services.\n- Neal Blinde, President, Commercial Banking:Runs the company\u2019s commercial banking part.\n- Frank LaPrade, Chief Enterprise Services Officer & Chief of Staff:Handles important company features and jobs.\n- Chris Nims, EVP, Chief Information Security Officer:Stands in charge of all the company\u2019s work on cybersecurity."
+    },
+    {
+      "source_id": "S43",
+      "url": "http://bullfincher.io/companies/capital-one-financial-corporation/org-chart",
+      "title": "Capital One Financial Corporation Org Chart | Corporate Leadership Structure",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Financial Corporation Org chart This Capital One Financial Corporation org chart highlights the company\u2019s organizational structure and leadership team, including key executives such as Richard D. Fairbank (Chairman, President & CEO) , Aron Dalley (Sr Director, General Manager, REI Cobrand) , and Kaitlin Haggerty (Chief Human Resources Officer) . It provides a clear overview of the\u2026",
+      "text": "Capital One Financial Corporation Org Chart | Corporate Leadership Structure\n# Capital One Financial Corporation Org chart\nThis Capital One Financial Corporation org chart highlights the company\u2019s organizational structure and leadership team, including key executives such as Richard D. Fairbank (Chairman, President & CEO) , Aron Dalley (Sr Director, General Manager, REI Cobrand) , and Kaitlin Haggerty (Chief Human Resources Officer) . It provides a clear overview of the leadership team\u2019s roles and how they work together to achieve organizational goals and ensure effective management across all functions. [...] \n## Capital One Financial Corporation Leadership Team\nJim Behot is VP & Head of Commercial Business Analysis at Capital One Financial Corporation.\n\n###### Frank LaPrade\n\nChief Enterprise Services Officer & Chief of Staff\n\nFrank LaPrade is Chief Enterprise Services Officer & Chief of Staff at Capital One Financial Corporation.\n\n###### Matthew Cooper\n\nGeneral Counsel, Corporate Secretary & Head of ESG\n\nMatt Cooper serves as the General Counsel at Capital One, leading the Legal Department as a member of the CEO's Executive Committee. [...] \n###### John Crosby\n\nHead of Capital One Underwriting & Portfolio Management\n\nJohn Crosby serves as the head of Underwriting and Portfolio Management across the Commercial Banking portfolio. In his role he manages all of the underwriting and asset management resources in the Commercial Bank and is responsible for driving consistent decision-making and credit delivery across the organization.\n\n###### Steven Tulip\n\nHead of Capital Markets"
+    },
+    {
+      "source_id": "S44",
+      "url": "https://cdoiq2024.org/2024/01/amy-lenander-capital-one",
+      "title": "Amy Lenander, Capital One \u2013 The 18th Annual CDOIQ Symposium",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": "2024-01 (from URL)",
+      "excerpt": "# Amy Lenander, Chief Data Officer, Capital One Amy Lenander is Chief Data Officer at Capital One, where she leads the development and delivery of Capital One\u2019s data strategy. A Fortune 500 company, Capital One was founded with data in its DNA and serves more than 100 million customers across a broad spectrum of financial products and services. Amy\u2019s team builds and manages the data platforms\u2026",
+      "text": "Amy Lenander, Capital One \u2013 The 18th Annual CDOIQ Symposium\n# Amy Lenander, Chief Data Officer, Capital One\nAmy Lenander is Chief Data Officer at Capital One, where she leads the development and delivery of Capital One\u2019s data strategy. A Fortune 500 company, Capital One was founded with data in its DNA and serves more than 100 million customers across a broad spectrum of financial products and services. Amy\u2019s team builds and manages the data platforms and products that make up Capital One\u2019s data ecosystem and drives data management practices across the company. [...] Since joining Capital One in 2003, Amy has held a variety of business leadership roles. These have included leading the No Hassle Rewards program, strengthening customer advocacy and digital engagement; Head of International and CEO of Capital One UK, leading all aspects of that business; and Head of Capital One\u2019s Navigator Platform, which aims to simplify the car buying experience."
+    },
+    {
+      "source_id": "S45",
+      "url": "https://www.capitalone.com/tech/culture/amy-lenander-chief-data-officer-interview",
+      "title": "Interview with Amy Lenander, Chief Data Officer | Capital One",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Getting to know Amy Lenander, Chief Data Officer ## Reflecting on Amy\u2019s first year as Chief Data Officer, her 20+ year tenure at Capital One and how data powers innovation. As Chief Data Officer and member of the Capital One leadership team, Amy Lenander spearheads the development and delivery of Capital One\u2019s data strategy. Amy\u2019s team builds and manages the data platforms and products that\u2026",
+      "text": "Interview with Amy Lenander, Chief Data Officer | Capital One\n# Getting to know Amy Lenander, Chief Data Officer\n## Reflecting on Amy\u2019s first year as Chief Data Officer, her 20+ year tenure at Capital One and how data powers innovation.\nAs Chief Data Officer and member of the Capital One leadership team, Amy Lenander spearheads the development and delivery of Capital One\u2019s data strategy. Amy\u2019s team builds and manages the data platforms and products that make up Capital One\u2019s data ecosystem and drives data management practices across the company. Following are excerpts from a conversation with Amy on the heels of her one-year mark as Capital One\u2019s Chief Data Officer. [...] This role also gave me the chance to work across the whole company and broaden my experience in product management, platforms and the latest innovations in artificial intelligence and machine learning (AI/ML). The central enterprise data team that I lead works with businesses across Capital One symbiotically to ensure our data strategy supports their needs and that they support our data strategy by adopting and contributing to enterprise platforms and tools. [...] AI capabilities can only be as powerful as the data that backs them. I\u2019m focused on ensuring our data ecosystem can support and enable Capital One\u2019s bold and thoughtful AI/ML agenda as well as support how AI could evolve over time. My team is focused on making data across the enterprise easily available to those building our AI/ML models which will help us create value for our business and our customers."
+    },
+    {
+      "source_id": "S46",
+      "url": "https://www.capitalone.com/tech/culture/amy-lenander-chief-data-officer-interview?msockid=3a1f6446053463b50753734304a9622d",
+      "title": "Interview with Amy Lenander, Chief Data Officer | Capital One",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Getting to know Amy Lenander, Chief Data Officer ## Reflecting on Amy\u2019s first year as Chief Data Officer, her 20+ year tenure at Capital One and how data powers innovation. As Chief Data Officer and member of the Capital One leadership team, Amy Lenander spearheads the development and delivery of Capital One\u2019s data strategy. Amy\u2019s team builds and manages the data platforms and products that\u2026",
+      "text": "Interview with Amy Lenander, Chief Data Officer | Capital One\n# Getting to know Amy Lenander, Chief Data Officer\n## Reflecting on Amy\u2019s first year as Chief Data Officer, her 20+ year tenure at Capital One and how data powers innovation.\nAs Chief Data Officer and member of the Capital One leadership team, Amy Lenander spearheads the development and delivery of Capital One\u2019s data strategy. Amy\u2019s team builds and manages the data platforms and products that make up Capital One\u2019s data ecosystem and drives data management practices across the company. Following are excerpts from a conversation with Amy on the heels of her one-year mark as Capital One\u2019s Chief Data Officer. [...] This role also gave me the chance to work across the whole company and broaden my experience in product management, platforms and the latest innovations in artificial intelligence and machine learning (AI/ML). The central enterprise data team that I lead works with businesses across Capital One symbiotically to ensure our data strategy supports their needs and that they support our data strategy by adopting and contributing to enterprise platforms and tools. [...] AI capabilities can only be as powerful as the data that backs them. I\u2019m focused on ensuring our data ecosystem can support and enable Capital One\u2019s bold and thoughtful AI/ML agenda as well as support how AI could evolve over time. My team is focused on making data across the enterprise easily available to those building our AI/ML models which will help us create value for our business and our customers."
+    },
+    {
+      "source_id": "S47",
+      "url": "https://www.dataiq.global/dataiq100/amy-lenander-chief-data-officer-capital-one",
+      "title": "Amy Lenander, Chief Data Officer, Capital One - DataIQ",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "\u201cAmy has earned the number one spot in the 2025 DataIQ 100 North America for her transformative leadership and unrelenting focus on turning data into a strategic advantage. At a time when data maturity is the decisive factor in unlocking enterprise AI, she has not only modernized Capital One\u2019s data ecosystem but embedded it deeply into the company\u2019s operational DNA. [...] My roles have included\u2026",
+      "text": "Amy Lenander, Chief Data Officer, Capital One - DataIQ\n\u201cAmy has earned the number one spot in the 2025 DataIQ 100 North America for her transformative leadership and unrelenting focus on turning data into a strategic advantage. At a time when data maturity is the decisive factor in unlocking enterprise AI, she has not only modernized Capital One\u2019s data ecosystem but embedded it deeply into the company\u2019s operational DNA. [...] My roles have included leading the Loyalty and Rewards program, strengthening customer advocacy and digital engagement; Head of International and CEO of Capital One UK, leading all aspects of that business; Head of Capital One\u2019s Navigator Platform, which aims to simplify the car buying experience; as well as several roles leading marketing, underwriting, and product development in credit card and lending businesses. [...] Several years ago, I moved into a Product- and Technology-focused role as Chief Data Officer. I use my knowledge of the business to lead a team building and managing the data platforms and products that make up Capital One\u2019s data ecosystem, driving data management practices across the company."
+    },
+    {
+      "source_id": "S48",
+      "url": "https://www.linkedin.com/in/amylenander",
+      "title": "Amy Lenander - Chief Data Officer | GM | Product Leader - powering Capital One to change banking for good",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Amy Lenander Headline: Chief Data Officer - powering Capital One to change banking for good Current role: Chief Data Officer Seniority: C-Level, General Management Location: Washington DC-Baltimore Area United States Experience: 22 years 7 months LinkedIn: \u00b7 3,726 followers Description: I\u2019m a curious, inclusive leader, motivated by creating and delivering strategies that improve people\u2019s\u2026",
+      "text": "Amy Lenander - Chief Data Officer | GM | Product Leader - powering Capital One to change banking for good\n# Amy Lenander\nHeadline: Chief Data Officer - powering Capital One to change banking for good\nCurrent role: Chief Data Officer\nSeniority: C-Level, General Management\nLocation: Washington DC-Baltimore Area United States\nExperience: 22 years 7 months\nLinkedIn:  \u00b7 3,726 followers\nDescription: I\u2019m a curious, inclusive leader, motivated by creating and delivering strategies that improve people\u2019s lives. [...] My background in analysis and data help me quickly hone in on what moves can make the most difference to the business and to customer outcomes, and I take pride in delivering those things to grow and evolve the businesses I've led. My current focus is on powering all Capital One's strategies by building a world class data ecosystem. Capital One runs on data, so my team's work to make data easy to use and govern has massive impact on the company. [...] \n## Experience\n- Chief Data Officer at Capital One (Jul 2022 to present)\n- EVP, Auto Buying Platform at Capital One (Jul 2021 to Jun 2022)\n- EVP, International and Walmart Partnership at Capital One (Jun 2020 to Jun 2021)\n- Head of International at Capital One (Jul 2018 to Jun 2020)\n- UK CEO at Capital One (Jan 2017 to Jun 2020)\n- Chief Marketing Officer, UK at Capital One (Oct 2014 to Dec 2016)\n## Education\n- Harvard University, Bachelors magna cum laude Economics\n- Columbia Business School, MBA"
+    },
+    {
+      "source_id": "S49",
+      "url": "https://investor.capitalone.com/board-member/richard-fairbank",
+      "title": "Richard Fairbank | Board Member | Capital One Financial Corp.",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Richard D. Fairbank ## Chairman and Chief Executive Officer, Capital One Financial Corporation Mr. Fairbank is the founder, CEO and Chairman of Capital One and one of just a few founder-CEOs among America\u2019s largest public companies. In 1987, Mr. Fairbank founded Capital One on the belief that data and technology could change how banking works. He has been the CEO since the Company\u2019s initial\u2026",
+      "text": "Richard Fairbank | Board Member | Capital One Financial Corp.\n# Richard D. Fairbank\n## Chairman and Chief Executive Officer, Capital One Financial Corporation\nMr. Fairbank is the founder, CEO and Chairman of Capital One and one of just a few founder-CEOs among America\u2019s largest public companies. In 1987, Mr. Fairbank founded Capital One on the belief that data and technology could change how banking works. He has been the CEO since the Company\u2019s initial public offering in November 1994, and has served as the Chairman since February 1995. [...] Mr. Fairbank\u2019s vision and leadership have positioned Capital One as a leader in technology, data, and cloud capabilities and the Company has been recognized as one of the most innovative financial services providers in the world. Today, Capital One serves over 100 million customers and has reimagined the banking experience, built an iconic and respected brand, and been consistently recognized as one of the best companies to work for.\n\nPrior to Capital One, Mr. [...] Fairbank earned his BA and MBA from Stanford University. He became a strategy consultant, advising leading companies on long-term business strategy and growth opportunities. Mr. Fairbank has over three decades of experience in banking and financial services. As the founder and CEO of Capital One, he is deeply knowledgeable about all aspects of the Company\u2019s businesses, strategies, capabilities and culture."
+    },
+    {
+      "source_id": "S50",
+      "url": "https://www.capitalone.com/about/corporate-information/our-company",
+      "title": "Our Company | Capital One",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Our company ## About Capital One Founder-led by Chairman and Chief Executive Officer Richard Fairbank, we believe that innovation is powered by perspective and that teamwork and respect for each other lead to superior results. Across the company, we\u2019re building customer experiences that are real-time and intelligent. We measure our efforts by the success our customers enjoy and the advocacy\u2026",
+      "text": "Our Company | Capital One\n# Our company\n## About Capital One\nFounder-led by Chairman and Chief Executive Officer Richard Fairbank, we believe that innovation is powered by perspective and that teamwork and respect for each other lead to superior results. Across the company, we\u2019re building customer experiences that are real-time and intelligent. We measure our efforts by the success our customers enjoy and the advocacy they exhibit. [...] We\u2019re enabling great talent with great spaces. Our award-winning office designs promote creativity and collaboration. In 2018, we opened our new headquarters in McLean, Virginia, where engineers, designers, and data scientists work side by side to imagine the next great chapter of Capital One.\n\n## Meet our founder\n\nChairman and CEO, Richard D. Fairbank\n\nMr. Fairbank is founder, Chairman, Chief Executive Officer, and President of Capital One Financial Corporation. [...] As an innovator and entrepreneurial leader, Mr. Fairbank has grown Capital One from a start-up to one of the ten largest banks in America and 100 largest companies in the country as ranked by Fortune Magazine. Mr. Fairbank has been the CEO since the Company\u2019s Initial Public Offering in November 1994 and has served as the Chairman and CEO since February 1995. Since the founding of the Company, Mr."
+    },
+    {
+      "source_id": "S51",
+      "url": "https://investor.capitalone.com/static-files/bf0ceb1c-19e6-442b-9f55-00934a67e0e1",
+      "title": "701179_014_BMK_WEB.PDF",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Board Leadership Structure The Board currently believes that it is in the best interests of the Company and its stockholders that the Chairman and CEO roles should be held by the same person. We believe that our existing Board leadership structure of a combined Chairman/CEO and a Lead Independent Director provides the most effective governance framework and allows our Company to benefit from\u2026",
+      "text": "701179_014_BMK_WEB.PDF\n# Board Leadership Structure\nThe Board currently believes that it is in the best interests of the Company and its stockholders that the Chairman and CEO roles should be held by the same person. We believe that our existing Board leadership structure of a combined Chairman/CEO and a Lead Independent Director provides the most effective governance framework and allows our Company to benefit from \n\n24 CAPITAL ONE FINANCIAL CORPORATION 2026 PROXY STATEMENT CORPORATE GOVERNANCE Section II - Corporate Governance at Capital One [...] Mr. Fairbank\u2019s talent, knowledge, and leadership as the founder of Capital One and allows him to use the in-depth focus and perspective gained in operating the Company\u2019s day-to-day operations, strategic planning, and risk management to effectively and efficiently lead our Board. [...] Recognizing the importance of independent perspectives on the Board, Capital One appropriately maintains a strong counterbalance and effective oversight of our business and affairs through our Lead Independent Director and our Independent Directors; fully independent Board committees with independent chairs who oversee the Company\u2019s operations, risks, performance, and business strategy; experienced and committed directors; and regular executive sessions."
+    },
+    {
+      "source_id": "S52",
+      "url": "https://www.capitalone.com/about/newsroom/capital-one-names-new-texas-market-presidents",
+      "title": "Capital One Names New Texas Market Presidents | Capital One",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Names New Texas Market Presidents ## Bob McCarrick, President of Corporate Banking, to lead North Texas Market; Russ Johnson to head South Texas Capital One Financial Corporation (NYSE: COF) today announced the appointments of Bob McCarrick and Russ Johnson as the new Market Presidents for North and South Texas, respectively. These strategic leadership appointments further align\u2026",
+      "text": "Capital One Names New Texas Market Presidents | Capital One\n# Capital One Names New Texas Market Presidents\n## Bob McCarrick, President of Corporate Banking, to lead North Texas Market; Russ Johnson to head South Texas\nCapital One Financial Corporation (NYSE: COF) today announced the appointments of Bob McCarrick and Russ Johnson as the new Market Presidents for North and South Texas, respectively. These strategic leadership appointments further align the Bank\u2019s national corporate strength with its deep commitment to Texas. [...] McCarrick\u2019s new role as Market President of North Texas is in addition to his current role as President of Capital One\u2019s Corporate Bank. In this expanded capacity, McCarrick will spearhead Capital One\u2019s local activities, ensuring the bank\u2019s commercial, retail, and philanthropic initiatives are tailored to the specific economic landscape of the Dallas-Fort Worth metroplex and surrounding areas. [...] \"Our Market Presidents bridge the Bank's reach with the local heartbeat of the communities we serve,\" said Neal Blinde, President of Capital One Commercial Banking. \"By appointing Bob McCarrick to lead North Texas and Russ Johnson as head of the South Texas market, we are providing our Texas clients direct access to senior leadership and the full scale of our institutional resources.\""
+    },
+    {
+      "source_id": "S53",
+      "url": "https://investor.capitalone.com/board-member/christine-detrick",
+      "title": "Christine Detrick | Board Member | Capital One Financial Corp.",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Christine Detrick ## Former Director, Head of the Americas Financial Services Practice; Former Senior Advisor, Bain & Company Christine Detrick image Ms. Detrick is a financial services industry veteran with more than 35 years of senior operating and executive leadership experience. [...] She has deep expertise in the banking and insurance industries across a wide array of sectors, including\u2026",
+      "text": "Christine Detrick | Board Member | Capital One Financial Corp.\n# Christine Detrick\n## Former Director, Head of the Americas Financial Services Practice; Former Senior Advisor, Bain & Company\nChristine Detrick image\n\nMs. Detrick is a financial services industry veteran with more than 35 years of senior operating and executive leadership experience. [...] She has deep expertise in the banking and insurance industries across a wide array of sectors, including asset management, credit cards, property and casualty, and life insurance, payments, and other consumer finance segments. From 2002 until 2012, Christine Detrick was a Senior Partner, Leader of the Financial Services Practice, and a Senior Advisor at Bain & Company, a management consulting firm. Before joining Bain, she served for ten years at A.T. [...] Additional Public Directorships:  \n\u220e\u2002\u2009\u2009CRA International, Inc."
+    },
+    {
+      "source_id": "S54",
+      "url": "https://rocketreach.co/kamlesh-talreja-email_1099466",
+      "title": "Kamlesh Talreja Email & Phone Number | Capital One Chief Technology Officer , SVP, Financial Services Contact Information",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Emails (4) Phone Numbers (4) - Bellevue, WA, US <!--THE END--> - Chief Technology Officer , SVP, Financial Services @ (May 2023 - Present) - Co-Head of Engineering, Goldman Sachs Asset Management @ (August 2021 - June 2023) - General Manager @ (December 2016 - September 2021) - Director, AWS Marketplace @ (January 2016 - December 2016) - Director, Amazon Appstore for Android @ (April 2012 -\u2026",
+      "text": "Kamlesh Talreja Email & Phone Number | Capital One Chief Technology Officer , SVP, Financial Services Contact Information\nEmails (4)\n\nPhone Numbers (4)\n- Bellevue, WA, US\n<!--THE END-->\n- Chief Technology Officer , SVP, Financial Services @ (May 2023 - Present)\n- Co-Head of Engineering, Goldman Sachs Asset Management @ (August 2021 - June 2023)\n- General Manager @ (December 2016 - September 2021)\n- Director, AWS Marketplace @ (January 2016 - December 2016)\n- Director, Amazon Appstore for Android @ (April 2012 - December 2015) [...] \n- Kamlesh Talreja, based in Bellevue, WA, US, is currently a Chief Technology Officer , SVP, Financial Services at Capital One. Kamlesh Talreja brings experience from previous roles at Goldman Sachs, Amazon Web Services (AWS) and Amazon.com. Kamlesh Talreja holds a 1997 - 1999 MS in Computer Science, Multimedia @ UC San Diego. With a robust skill set that includes Distributed Systems, Agile Methodologies, Android, Java, Scalability and more. Kamlesh Talreja has 4 emails and 3 [...] \n- capitalone.com\n- gmail.com\n<!--THE END-->\n- +1 215-222-XXXX\n- +1 215-386-XXXX\n- +1 954-587-XXXX\n- ...\n<!--THE END-->\n- gmail.com\n- capitalone.com\n- icloud.com\n- , ...\n<!--THE END-->\n- +1 703-448-XXXX\n- +1 301-641-XXXX\n- +1 301-529-XXXX\nChicago, IL, US\n- gmail.com\n- yahoo.com\n<!--THE END-->\n- +1 312-350-XXXX\n- +1 214-871-XXXX\n- +1 630-510-XXXX\n- ...\n<!--THE END-->\n- +1 248-790-XXXX\n- +1 312-329-XXXX\nAustin, TX, US\n- gmail.com\n- capitalone.com\n- talent.capitalone.com\n<!--THE END-->"
+    },
+    {
+      "source_id": "S55",
+      "url": "https://www.datanyze.com/people/Kamlesh-Talreja/1595508764",
+      "title": "Kamlesh Talreja's email & phone | Capital One's Chief Technology Officer & Senior VP, Financial Services contact info",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Kamlesh Talreja ## Chief Technology Officer & Senior VP, Financial Services ### Connect with Kamlesh Talreja, Now Phone (Mobile) +1 206 \u2745\u2745\u2745 \u2745\u2745\u2745\u2745 Phone (Mobile) Phone (HQ) (703) 720-1000 Phone (HQ) Email \u2745\u2745\u2745\u2745\u2745@capitalone.com Email Email \u2745\u2745\u2745\u2745\u2745@gmail.com Email Office Address (HQ) 1680 Capital One Dr, Mc Lean, Virginia, 22102, United States Office Address (HQ) Reveal for Free [...] ## Work\u2026",
+      "text": "Kamlesh Talreja's email & phone | Capital One's Chief Technology Officer & Senior VP, Financial Services contact info\n# Kamlesh Talreja\n## Chief Technology Officer & Senior VP, Financial Services\n### Connect with Kamlesh Talreja, Now\nPhone (Mobile)\n\n+1 206 \u2745\u2745\u2745 \u2745\u2745\u2745\u2745\n\nPhone (Mobile)\n\nPhone (HQ)\n\n(703) 720-1000\n\nPhone (HQ)\n\nEmail\n\n\u2745\u2745\u2745\u2745\u2745@capitalone.com\n\nEmail\n\nEmail\n\n\u2745\u2745\u2745\u2745\u2745@gmail.com\n\nEmail\n\nOffice Address (HQ)\n\n1680 Capital One Dr, Mc Lean, Virginia, 22102, United States\n\nOffice Address (HQ)\n\nReveal for Free [...] \n\n## Work Biography for Kamlesh Talreja, Capital One\nKamlesh Talreja works as a Chief Technology Officer & Senior VP, Financial Services at Capital One, which is a Banking company with an estimated 77 K employees; and founded in 1994. They are part of the Executive team within the C-Suite Department and their management level is C-Level. Kamlesh graduated from UC San Diego and is currently based in Seattle, United States. They used to work at Amazon and Amazon and have used the following emails: @capitalone.com, @gs.com, @amazon.com. [...] \n## Frequently Asked Questions about Kamlesh Talreja\n Get Free Access to Kamlesh's Contact Info\n\n### What company does Kamlesh Talreja work for?\n\nKamlesh Talreja works for Capital One\n\n### What is Kamlesh Talreja\u2019s title in Capital One?\n\nKamlesh Talreja\u2019s title in Capital One is Chief Technology Officer & Senior VP, Financial Services"
+    },
+    {
+      "source_id": "S56",
+      "url": "https://www.datanyze.com/people/Desikan-Madhavanur/1329532252",
+      "title": "Desikan Madhavanur's email & phone | Capital One's Chief Product Officer & Chief Technology Officer contact info",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Desikan Madhavanur ## Chief Product Officer & Chief Technology Officer ### Connect with Desikan Madhavanur, Now Reveal for Free ## Work Biography for Desikan Madhavanur, Capital One Desikan Madhavanur works as a Chief Product Officer & Chief Technology Officer at Capital One, which is a Banking company with an estimated 77.1 K employees; and founded in 1994. They are part of the Product\u2026",
+      "text": "Desikan Madhavanur's email & phone | Capital One's Chief Product Officer & Chief Technology Officer contact info\n# Desikan Madhavanur\n## Chief Product Officer & Chief Technology Officer\n### Connect with Desikan Madhavanur, Now\nReveal for Free\n\n## Work Biography for Desikan Madhavanur, Capital One\n\nDesikan Madhavanur works as a Chief Product Officer & Chief Technology Officer at Capital One, which is a Banking company with an estimated 77.1 K employees; and founded in 1994. They are part of the Product Development team within the Engineering & Technical Department and their management level is C-Level. Desikan graduated from Annamalai University and is currently based in Plano, United States."
+    },
+    {
+      "source_id": "S57",
+      "url": "https://theorg.com/org/capital-one/org-chart/charleston-malkemus",
+      "title": "Charleston Malkemus - Chief Technology Officer at Capital One | The Org",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Pricing Capital One Unverified # Charleston Malkemus ### Chief Technology Officer Contact Charleston Malkemus is the Chief Technology Officer at CreditWise, where they are building a future of personal financial management designed to empower over 60 million customers. With a background as a technology leader at Capital One, Malkemus has significantly advanced artificial intelligence and machine\u2026",
+      "text": "Charleston Malkemus - Chief Technology Officer at Capital One | The Org\nPricing\n\nCapital One\n\nUnverified\n\n# Charleston Malkemus\n\n### Chief Technology Officer\n\nContact\n\nCharleston Malkemus is the Chief Technology Officer at CreditWise, where they are building a future of personal financial management designed to empower over 60 million customers. With a background as a technology leader at Capital One, Malkemus has significantly advanced artificial intelligence and machine learning capabilities across the organization. [...] They have held various executive roles, including Chief Technology Officer at Gozump and FlexShopper, where they contributed to exceptional revenue growth. In addition to their extensive technical expertise, Malkemus has a rich history of leadership in the United States Marine Corps and has collaborated on global initiatives in non-profit and humanitarian contexts. Malkemus is currently pursuing degrees at the University of Pennsylvania and the University of California, Berkeley.\n\nLocation [...] \n\nSan Francisco, United States\n\nLinks\n\n## Org chart\n\nView org chart\n\nThis person is not in the org chart\n\n## Teams\n\nView all teams\n\nThis person is not in any teams\n\n## Offices\n\nView all offices\n\nThis person is not in any offices\n\n## Related people\n\n### Justin Langston\n\nBitPay\n\n### John P. Banovetz\n\n3M\n\n### Patrick Lorton\n\nSchr\u00f6dinger\n\n### Russell Schwartz\n\nSun Chemical\n\n### Stanislav Komanec\n\nKiwi.com\n\n### Angie Ruan\n\nNasdaq\n\nView more"
+    },
+    {
+      "source_id": "S58",
+      "url": "https://www.crunchbase.com/person/robert-m-alexander",
+      "title": "Robert Alexander - Chief Information Officer @ Capital One - Crunchbase Person Profile",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "27,298 - Primary Job TitleChief Information Officer - Primary OrganizationCapital OneCapital One Logo <!--THE END--> - Location Richmond, Virginia, United States - Regions East Coast, Southern US - GenderMale <!--THE END--> - LinkedIn View on LinkedIn [...] Robert M. Alexander is Chief Information Officer of Capital One Financial Corporation. Alexander joined Capital One in April 1998. From\u2026",
+      "text": "Robert Alexander - Chief Information Officer @ Capital One - Crunchbase Person Profile\n27,298\n- Primary Job TitleChief Information Officer\n- Primary OrganizationCapital OneCapital One Logo\n<!--THE END-->\n- Location Richmond, Virginia, United States\n- Regions East Coast, Southern US\n- GenderMale\n<!--THE END-->\n- LinkedIn View on LinkedIn [...] \nRobert M. Alexander is Chief Information Officer of Capital One Financial Corporation. Alexander joined Capital One in April 1998.\n\nFrom April 1998 to May 2007, Alexander had responsibility at various times for a number of Capital One\u2019s lending businesses, including the U.S. consumer credit card and installment loan businesses. Alexander became\n\nChief Information Officer in May 2007, and in this role he is responsible for overseeing all technology activities for Capital One."
+    },
+    {
+      "source_id": "S59",
+      "url": "https://derrick-app.com/company/capital-one/chief-information-officer-robert-alexander",
+      "title": "Who is the CIO of Capital One? Robert Alexander",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Who is the CIO of Capital One? Visit capitalone.com Robert Alexander has been the Chief Information Officer of Capital One since 2007 and reports to Richard Fairbank. Robert Alexander has been chief information officer of Capital One since May 2007 and is responsible for all technology activities at the company, which runs its banking and card platforms on the public cloud. Before this, Robert\u2026",
+      "text": "Who is the CIO of Capital One? Robert Alexander\n# Who is the CIO of Capital One?\nVisit capitalone.com\n\nRobert Alexander has been the Chief Information Officer of Capital One since 2007 and reports to Richard Fairbank. Robert Alexander has been chief information officer of Capital One since May 2007 and is responsible for all technology activities at the company, which runs its banking and card platforms on the public cloud. Before this, Robert was Chief Information Officer at Capital One. Robert is one of 10 tracked leaders at the company. [...] \n\n## Robert Alexander profile\nHe joined Capital One in April 1998 and, until 2007, was at various times responsible for several of its lending businesses, including the U.S. consumer credit card and installment loan businesses.\n\nReports to\n\nRichard Fairbank\n\n\u2022\u2022\u2022\u2022@capitalone.com\n\nGet this data with Derrick \u2192 Enrich Leads [...] \n## Robert Alexander career history\n- Chief Information Officer, Capital OneMay 2007 to present\n- Lending business leadership, including U.S. consumer card and installment loans, Capital OneApril 1998 to May 2007\nGet this data with Derrick \u2192 Enrich Leads"
+    },
+    {
+      "source_id": "S60",
+      "url": "https://www.blueheroncap.com/oa-collabrative-team/rob-alexander-2",
+      "title": "Rob Alexander - Blue Heron Capital",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Rob Alexander - Rob is the Chief Information Officer for Capital One, one of the nation\u2019s leading digital banks with more than 65 million customers and 40,000 associates worldwide. - He is responsible for all of Capital One\u2019s information technology activities. He serves on the Executive Committee and ensures alignment of IT and infrastructure initiatives with strategic business priorities.\u2026",
+      "text": "Rob Alexander - Blue Heron Capital\n# Rob Alexander\n- Rob is the Chief Information Officer for Capital One, one of the nation\u2019s leading digital banks with more than 65 million customers and 40,000 associates worldwide.\n- He is responsible for all of Capital One\u2019s information technology activities. He serves on the Executive Committee and ensures alignment of IT and infrastructure initiatives with strategic business priorities.\n<!--THE END-->"
+    },
+    {
+      "source_id": "S61",
+      "url": "https://www.gurufocus.com/insider/10180/robert-m.-alexander",
+      "title": "Robert M. Alexander Net Worth (2026): At Least $12M | Capital One Financial Chief Information Officer",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Robert M. Alexander - Net Worth and Insider Trading ## Robert M. Alexander Net Worth The estimated net worth of Robert M. Alexander is at least $12 Million dollars as of 2026-12-04. Robert M. Alexander is the Chief Information Officer of Capital One Financial Corp and owns about 68,809 shares of Capital One Financial Corp (COF) stock worth over $12 Million. Details can be seen in Robert M.\u2026",
+      "text": "Robert M. Alexander Net Worth (2026): At Least $12M | Capital One Financial Chief Information Officer\n# Robert M. Alexander - Net Worth and Insider Trading\n## Robert M. Alexander Net Worth\nThe estimated net worth of Robert M. Alexander is at least $12 Million dollars as of 2026-12-04. Robert M. Alexander is the Chief Information Officer of Capital One Financial Corp and owns about 68,809 shares of Capital One Financial Corp (COF) stock worth over $12 Million. Details can be seen in Robert M. Alexander's Latest Holdings Summary section. [...] \n## Robert M. Alexander Insider Ownership Reports\n### Insider Ownership Summary of Robert M. Alexander\n| Ticker | Company | Transaction Date | Type of Owner |\n|---|---|---|---|\n| COF | Capital One Financial Corp | 2025-07-23 | Chief Information Officer | [...] \n## Robert M. Alexander Owned Company Details\n### Who are the key executives at Capital One Financial Corp?\nRobert M. Alexander is the Chief Information Officer of Capital One Financial Corp. Other key executives at Capital One Financial Corp include Chief Audit Officer Celia Karam , Head of Bank Mktg and Retail Lia Dean , and director & Chairman & CEO and President Richard D Fairbank ."
+    },
+    {
+      "source_id": "S62",
+      "url": "https://www.globaldata.com/company-profile/capital-one-financial-corp/executives",
+      "title": "Capital One Financial Corp Executive & Employee Information - GlobalData",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Capital One Financial Corp: Executives ## Executives ### Andrew M. Young 2021 Age: 51 Mr. Andrew M. Young has been the Chief Financial Officer of the company since March 2021. Prior to this, he served in various roles, including Senior Vice President and Head of Corporate Planning of the company. Previously, he served as the Senior Vice President and Business Line Chief Financial Officer of\u2026",
+      "text": "Capital One Financial Corp Executive & Employee Information - GlobalData\n# Capital One Financial Corp: Executives\n## Executives\n### Andrew M. Young\n2021\n\nAge: \n\n51\n\nMr. Andrew M. Young has been the Chief Financial Officer of the company since March 2021. Prior to this, he served in various roles, including Senior Vice President and Head of Corporate Planning of the company. Previously, he served as the Senior Vice President and Business Line Chief Financial Officer of the Company from 2018 to 2021.\n\nRead\nHide\n full bio of \nAndrew M. Young\n\n### Robert M. Alexander\n\nChief Information Officer\nSenior Management\n\nSince: \n\n2007\n\nAge: \n\n61 [...] \n\nMr. Robert M. Alexander has been the Chief Information Officer of the company since 2007. Prior to this, he held several roles in lending businesses, including the US consumer credit card and installment loan businesses from April 1998 to May 2007.\n\nRead\nHide\n full bio of \nRobert M. Alexander\n\n### Frank G. LaPrade, III\n\nChief - Staff to the CEO; Chief Enterprise Services Officer\nSenior Management\n\nSince: \n\n2010\n\nAge: \n\n59"
+    },
+    {
+      "source_id": "S63",
+      "url": "https://www.capitalone.com/tech/culture/shehzad-mevawalla-evp-enterprise-data-tech",
+      "title": "Meet Shehzad Mevawalla | Capital One Tech",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Meet Shehzad Mevawalla, EVP of Enterprise Data Tech ## An interview with Shehzad Mevawalla delving into his long-standing technology career and vision for data and AI at Capital One. Capital One Tech February 10, 2026|6 min read This article captures a recent conversation with Shehzad Mevawalla, EVP, Head of Capital One\u2019s Enterprise Data Technology organization. [...] We caught up with Shehzad\u2026",
+      "text": "Meet Shehzad Mevawalla | Capital One Tech\n# Meet Shehzad Mevawalla, EVP of Enterprise Data Tech\n## An interview with Shehzad Mevawalla delving into his long-standing technology career and vision for data and AI at Capital One.\n\nCapital One Tech\n\nFebruary 10, 2026|6 min read\n\nThis article captures a recent conversation with Shehzad Mevawalla, EVP, Head of Capital One\u2019s Enterprise Data Technology organization. [...] We caught up with Shehzad as he approaches his one-year anniversary with the company to learn more about what attracted him to Capital One, his priorities for data technology and its role as a critical enabler for AI, and personal leadership philosophies that inform how he leads high-performing enterprise technology organizations. [...] \n## What have been your top priorities in your first year with the team?\nJoining Capital One as the head of Enterprise Data Technology at such a pivotal time is incredibly exciting. The company has already made impressive strides in consolidating its operational and analytical data into a single, high-quality and well-managed data platform. This multi-year journey, spanning data collection, verification, publication, storage and usage, has been executed with remarkable care and insight."
+    },
+    {
+      "source_id": "S64",
+      "url": "https://www.capitalone.com/tech/culture/announcing-new-chief-product-officer",
+      "title": "Tech Leader Advancing Products & Experiences | Capital One",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Tech leader talks product & customer experience advancements ## Rob Pulciani, Capital One's chief product officer, talks about his new role in enterprise services and what it entails. A year after joining Capital One to lead the strategy and development of industry-defining artificial intelligence (AI) and machine learning (ML) products and capabilities in finance, Rob Pulciani has been named\u2026",
+      "text": "Tech Leader Advancing Products & Experiences | Capital One\n# Tech leader talks product & customer experience advancements\n## Rob Pulciani, Capital One's chief product officer, talks about his new role in enterprise services and what it entails.\nA year after joining Capital One to lead the strategy and development of industry-defining artificial intelligence (AI) and machine learning (ML) products and capabilities in finance, Rob Pulciani has been named Capital One\u2019s new chief product officer, Enterprise Services. As a veteran technology and product leader, Rob was one of the early executives on Amazon Alexa, charged with developing the platform that enabled the creation of Alexa \u201cskills\u201d and forming a profitable business around them. [...] While Capital One is a major financial services player, it moves in a nimble, forward-leaning way that I think is actually very unique. Capital One was the first bank to go all-in on the cloud; we built an in-house tech organization with more than 12,000 engineers; we launched a new enterprise B2B software business to offer cloud and data management solutions; and we\u2019re scaling machine learning across the company in industry-defining ways. [...] \n## What excites you most about the opportunities ahead with Capital One?\nOne thing is clear to me, though: as long as we\u2019re keeping humans\u2014including our customers and associates and their needs\u2014at the center of all that we\u2019re doing in technology and product development, we\u2019ll continue to stay at the forefront of innovation in banking.\n\nCapital One Tech\n\nWe use real-time data at scale, AI and machine learning and the power of the cloud to solve challenging industry problems.\n\n#### Related Content\n\nimage of Prem Natarajan on blue geometric background"
+    },
+    {
+      "source_id": "S65",
+      "url": "https://www.capitalone.com/tech/solutions",
+      "title": "Technology at Capital One",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Technology at Capital One We use real-time data at scale, AI and machine learning and the power of the cloud to solve challenging industry problems. ## Explore tech at Capital One Providing enterprise-scale data management solutions. Learn more Data and integration APIs for your digital products. Learn more Accelerating innovation through strategic startup investments. Learn more Latest\u2026",
+      "text": "Technology at Capital One\n# Technology at Capital One\nWe use real-time data at scale, AI and machine learning and the power of the cloud to solve challenging industry problems.\n\n## Explore tech at Capital One\n\nProviding enterprise-scale data management solutions.\n\nLearn more\n\nData and integration APIs for your digital products.\n\nLearn more\n\nAccelerating innovation through strategic startup investments.\n\nLearn more\n\nLatest thinking from our technologists\n\nCapital One at NVIDIA GTC 2025 [...] Cloud forward, data powered, AI ascendant. That\u2019s how we stacked up at the GTC events.\n\nAI in financial services\n\nAI is transforming financial services by improving fraud detection, risk management and customer experience through innovation.\n\nAI-Powered Car Buying\n\nAn inside look at Capital One\u2019s proprietary multi-agentic AI tool designed to help car buyers navigate the car-buying process.\n\nReimagining dev with IBE [...] Simplifying software development by automating infrastructure, security, and compliance for faster innovation.\n\nExplore our blog\n\n## Capital One in the news\n\nCapital One has been pioneering data, analytics, & AI innovation for over three decades.\n\nRead more\n\nChief Scientist and Head of Enterprise AI Prem Natarajan explains agentic AI.\n\nRead more\n\nCapital One\u2019s new AI  \n agent will help you buy your  \n next car.\n\nRead more\n\nBuilding multi-agent AI  \n workflows to power enterprise  \n use cases."
+    }
+  ],
+  "claims": [
+    {
+      "section": "strategy",
+      "text": "Capital One aims to become a leading national digital bank with strong positions in credit cards, direct consumer banking, and selected commercial banking niches.",
+      "source_ids": [
+        "S07"
+      ],
+      "status": "confirmed",
+      "quote": "Capital One\u2019s public mission is to \u201cchange banking for good,\u201d but in practical strategic terms its winning aspiration appears to be to become a leading national digital bank with strong positions in credit cards, direct consumer banking, and selected commercial banking niches.",
+      "verification": "accepted",
+      "verification_reason": "Quote found in S07 (search snippet only - weaker evidence)."
+    },
+    {
+      "section": "strategy",
+      "text": "Capital One invests heavily in AI and digital platforms, exceeding $500 million in 2024, indicating a focus on technology-driven growth.",
+      "source_ids": [
+        "S09"
+      ],
+      "status": "confirmed",
+      "quote": "Significant investments in AI and digital platforms, exceeding $500 million in 2024, underscore their innovation focus.",
+      "verification": "accepted",
+      "verification_reason": "Quote found in S09 (search snippet only - weaker evidence)."
+    },
+    {
+      "section": "strategy",
+      "text": "Capital One\u2019s mission emphasizes ingenuity, simplicity, and humanity, with a focus on advanced data analytics to improve customer experience.",
+      "source_ids": [
+        "S10"
+      ],
+      "status": "confirmed",
+      "quote": "Capital One's mission is 'to help our customers succeed by bringing ingenuity, simplicity, and humanity to banking.' It targets a broad customer spectrum... combining advanced data analytics with human-centered service to remove friction from everyday finance.",
+      "verification": "accepted",
+      "verification_reason": "69% of key terms found in S10 (search snippet only - weaker evidence)."
+    },
+    {
+      "section": "financials",
+      "text": "Capital One reported a net loss of $4.3B in Q2 2025, reflecting recent financial challenges.",
+      "source_ids": [
+        "S01"
+      ],
+      "status": "confirmed",
+      "quote": "Capital One Reports Second Quarter 2025 Net Loss of $4.3 billion, or $(8.58) per share",
+      "verification": "accepted",
+      "verification_reason": "Quote found in S01 (search snippet only - weaker evidence)."
+    },
+    {
+      "section": "financials",
+      "text": "Capital One\u2019s preliminary stress capital buffer requirement is 4.5% effective Oct 1 2025, indicating regulatory compliance focus.",
+      "source_ids": [
+        "S02"
+      ],
+      "status": "confirmed",
+      "quote": "Capital One Financial Corporation issued a press release announcing the Company\u2019s preliminary Stress Capital Buffer Requirement (\u201cSCB\u201d), as calculated by the Board of Governors of the Federal Reserve System 2025 Comprehensive Capital Analysis and Review (\u201cCCAR\u201d) process, is 4.5 percent, effective October 1, 2025.",
+      "verification": "accepted",
+      "verification_reason": "64% of key terms found in S02 (search snippet only - weaker evidence)."
+    },
+    {
+      "section": "financials",
+      "text": "Capital One reported net income of $3.2B in Q3 2025, showing recovery.",
+      "source_ids": [
+        "S03"
+      ],
+      "status": "confirmed",
+      "quote": "Capital One Reports Third Quarter 2025 Net Income of $3.2 billion, or $4.83 per share",
+      "verification": "accepted",
+      "verification_reason": "Quote found in S03 (search snippet only - weaker evidence)."
+    },
+    {
+      "section": "financials",
+      "text": "Capital One reported net income of $1.4B in Q1 2025.",
+      "source_ids": [
+        "S04"
+      ],
+      "status": "confirmed",
+      "quote": "Capital One Reports First Quarter 2025 Net Income of $1.4 billion, or $3.45 per share",
+      "verification": "accepted",
+      "verification_reason": "Quote found in S04 (search snippet only - weaker evidence)."
+    },
+    {
+      "section": "competitors",
+      "text": "Capital One uses Snowflake for data science and governance.",
+      "source_ids": [
+        "S33"
+      ],
+      "status": "confirmed",
+      "quote": "con Snowflake, la community di data scientist di Capital One crea algoritmi di machine learning e addestra modelli per portare sul mercato nuovi prodotti digitali.",
+      "verification": "accepted",
+      "verification_reason": "Quote found in S33."
+    },
+    {
+      "section": "competitors",
+      "text": "Capital One uses Databricks to unify data pipelines and accelerate processing.",
+      "source_ids": [
+        "S36"
+      ],
+      "status": "confirmed",
+      "quote": "With Databricks, Capital One was able to unify data pipelines, accelerate data processing and deliver actionable insights for more timely credit decisions.",
+      "verification": "accepted",
+      "verification_reason": "Quote found in S36 (search snippet only - weaker evidence)."
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "strategy_agent",
+      "tool": "web_search",
+      "input": "Capital One press release 2025",
+      "result": "5 results"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "fetch_page",
+      "input": "https://www.capitalone.com",
+      "result": "S06: 4468 chars"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "web_search",
+      "input": "Capital One mission strategy",
+      "result": "5 results"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "sec_filings",
+      "input": "Capital One Financial Corporation",
+      "result": "not a SEC filer"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "sec_filings",
+      "input": "Capital One Financial",
+      "result": "8 filings"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "web_search",
+      "input": "Capital One 10-K 2025",
+      "result": "5 results"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "fetch_page",
+      "input": "https://www.investor.capitalone.com/static-files/1b4c907f-f54b-45ba-8fdd-bf8d620820b7",
+      "result": "error: HTTPStatusError"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "web_search",
+      "input": "Capital One 10-K 2025 pdf",
+      "result": "5 results"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "web_search",
+      "input": "Capital One Snowflake",
+      "result": "5 results"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "fetch_page",
+      "input": "https://www.snowflake.com/it/customers/all-customers/video/capital-one",
+      "result": "S33: 6080 chars"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "web_search",
+      "input": "Capital One Databricks",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Capital One leadership team",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Capital One chief data officer",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Capital One leadership site:capitalone.com",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Capital One chief technology officer",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Capital One chief information officer",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Capital One chief technology officer",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "fetch_page",
+      "input": "https://investor.capitalone.com/board-member/richard-fairbank",
+      "result": "error: HTTPStatusError"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Capital One chief technology officer site:capitalone.com",
+      "result": "5 results"
+    }
+  ],
+  "timings": {
+    "strategy_agent": 199.6,
+    "competitor_agent": 69.2,
+    "leadership_agent": 223.5,
+    "verify": 0.008,
+    "writer": 14.1
+  },
+  "tokens": {
+    "input_tokens": 72778,
+    "output_tokens": 12368,
+    "total_tokens": 85146
+  },
+  "warnings": [
+    "leadership_agent failed: ValueError: leadership_agent did not return JSON."
+  ]
+}

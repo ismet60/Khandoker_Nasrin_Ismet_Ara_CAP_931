@@ -148,11 +148,22 @@ def _salvage_specialist(name: str, model, store: EvidenceStore, inputs: SalesInp
                       f"\n--- END UNTRUSTED TEXT ---")
     system = SPECIALISTS[name][0] + ("\n\nTOOLS ARE NO LONGER AVAILABLE. Write the final JSON now, "
                                      "using only the sources listed in the user message.")
-    response = invoke_with_retry(model, [SystemMessage(content=system),
-                                         HumanMessage(content=_task_message(inputs, name)
-                                                      + "\n\nSOURCES ALREADY RETRIEVED:\n" + "\n\n".join(blocks))], {})
-    _add_usage(tokens, [response])
-    return parse_specialist_json(message_text(response), name)
+    messages = [SystemMessage(content=system),
+                HumanMessage(content=_task_message(inputs, name)
+                             + "\n\nSOURCES ALREADY RETRIEVED:\n" + "\n\n".join(blocks))]
+    # Groq JSON mode forces syntactically valid JSON; fall back to plain text if unsupported.
+    json_model = model.bind(response_format={"type": "json_object"}) if hasattr(model, "bind") else model
+    last_error = None
+    for attempt_model in (json_model, model):
+        try:
+            response = invoke_with_retry(attempt_model, messages, {})
+            _add_usage(tokens, [response])
+            return parse_specialist_json(message_text(response), name)
+        except Exception as exc:  # invalid JSON, or JSON mode rejected by the provider
+            if _is_rate_limit(exc):
+                raise
+            last_error = exc
+    raise ValueError(f"{name} could not produce valid JSON even from retrieved sources: {last_error}")
 
 
 def run_specialist(name: str, model, store: EvidenceStore, inputs: SalesInputs,
@@ -224,7 +235,7 @@ def _live_workflow(inputs, progress, agent_factory, writer_factory, model) -> Wo
     # ---- 2. Verification ----------------------------------------------------------
     progress(STAGE_LABELS["verify"])
     started = time.perf_counter()
-    verified = verify_outputs(outputs, store)
+    verified = verify_outputs(outputs, store, inputs.company_url)
     competitor_check = find_competitor_mentions(inputs.company_url, inputs.competitors, store)
     timings["verify"] = round(time.perf_counter() - started, 3)
     if not verified["accepted"] and not verified["needs_review"]:

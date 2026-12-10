@@ -3,6 +3,9 @@
 1) Generate a full report without the UI and save an evidence pack:
      uv run python -m nasrin_ismet_capstone.evaluate run eval/account_1.json
 
+3) Repair a saved report's citations and Sources table (no API call):
+     uv run python -m nasrin_ismet_capstone.evaluate rebuild outputs/<report>.md outputs/<pack>.json
+
 2) Compare models and prompts on the SAME saved evidence (fair comparison):
      uv run python -m nasrin_ismet_capstone.evaluate compare outputs/<pack>.json \
          --models openai/gpt-oss-20b openai/gpt-oss-120b
@@ -112,6 +115,33 @@ def run(inputs_path: str, model_name: str | None = None) -> Path:
     return pack
 
 
+def rebuild(report_path: str, pack_path: str) -> Path:
+    """Repair an existing report WITHOUT calling the model: normalise citations, add
+    publication dates found in URLs, and regenerate the Sources table from the evidence pack."""
+    from .models import Evidence
+    from .report import cited_ids, normalize_citations, sources_section
+    from .tools import date_from_url
+
+    report = Path(report_path).read_text(encoding="utf-8")
+    pack = json.loads(Path(pack_path).read_text(encoding="utf-8"))
+    evidence = []
+    for item in pack["evidence"]:
+        item = dict(item)
+        item["published"] = item.get("published") or date_from_url(item["url"])
+        evidence.append(Evidence.model_validate(item))
+    body = normalize_citations(re.split(r"\n## 7\. Sources", report)[0]).rstrip()
+    known = {e.source_id for e in evidence}
+    unknown = [i for i in cited_ids(body) if i not in known]
+    fixed = body + "\n\n" + sources_section(evidence, cited_ids(body)) + "\n"
+    out = Path(report_path).with_name(Path(report_path).stem + "_rebuilt.md")
+    out.write_text(fixed, encoding="utf-8")
+    print(f"Cited sources: {', '.join(cited_ids(body)) or 'none'}")
+    if unknown:
+        print(f"WARNING: cited IDs not in the evidence pack: {', '.join(unknown)}")
+    print(f"Saved {out}")
+    return out
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -121,9 +151,14 @@ def main():
     p_cmp = sub.add_parser("compare", help="Compare writer models/prompts on a saved evidence pack")
     p_cmp.add_argument("pack")
     p_cmp.add_argument("--models", nargs="+", default=["openai/gpt-oss-20b", "openai/gpt-oss-120b"])
+    p_fix = sub.add_parser("rebuild", help="Repair citations and the Sources table of a saved report (no API call)")
+    p_fix.add_argument("report")
+    p_fix.add_argument("pack")
     args = parser.parse_args()
     if args.command == "run":
         run(args.inputs, args.model)
+    elif args.command == "rebuild":
+        rebuild(args.report, args.pack)
     else:
         compare(args.pack, args.models)
 

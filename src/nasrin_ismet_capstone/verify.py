@@ -103,22 +103,47 @@ def verify_claim(claim: Claim, store: EvidenceStore) -> Claim:
     return claim.model_copy(update={"source_ids": known, "verification": status, "verification_reason": reason})
 
 
-def verify_leader(leader: Leader, store: EvidenceStore) -> bool:
+def official_domains(prospect_url: str | None) -> set[str]:
+    """The prospect's own registrable domain (e.g. target.com) plus SEC EDGAR."""
+    from .models import domain_of
+    if not prospect_url:
+        return set()
+    parts = domain_of(prospect_url).split(".")
+    return {".".join(parts[-2:]), "sec.gov"}
+
+
+def _is_official(url: str, domains: set[str]) -> bool:
+    from .models import domain_of
+    host = domain_of(url)
+    return any(host == d or host.endswith("." + d) for d in domains)
+
+
+def verify_leader(leader: Leader, store: EvidenceStore, domains: set[str] | None = None) -> tuple[bool, str]:
+    """A leader must be named in a cited source; when the prospect is known, at least one of
+    those sources must be the prospect's own website or SEC (third-party org charts can
+    describe a different company with a similar name)."""
     name = _plain(leader.name)
-    return bool(name) and any(store.get(s) and name in _plain(store.get(s).text) for s in leader.source_ids)
+    naming = [s for s in leader.source_ids if store.get(s) and name and name in _plain(store.get(s).text)]
+    if not naming:
+        return False, "could not be matched to a cited source"
+    if domains and not any(_is_official(store.get(s).url, domains) for s in naming):
+        return False, "is only named on a third-party site, not the company's own website or SEC filings"
+    return True, ""
 
 
-def verify_outputs(outputs: list[SpecialistOutput], store: EvidenceStore) -> dict:
+def verify_outputs(outputs: list[SpecialistOutput], store: EvidenceStore, prospect_url: str | None = None) -> dict:
+    domains = official_domains(prospect_url)
     claims, leaders, not_found, questions = [], [], [], []
     for output in outputs:
         for claim in output.claims:
             claims.append(verify_claim(claim, store))
         for leader in output.leaders:
             leader.source_ids = [s.upper() for s in leader.source_ids if store.get(s)]
-            if verify_leader(leader, store):
+            ok, reason = verify_leader(leader, store, domains)
+            if ok:
                 leaders.append(leader)
             else:
-                not_found.append(f"Leader '{leader.name}' could not be matched to a cited source and was removed.")
+                not_found.append(f"Leader '{leader.name}' {reason} and was removed.")
         not_found += output.not_found
         questions += output.discovery_questions
     return {
@@ -134,6 +159,8 @@ def verify_outputs(outputs: list[SpecialistOutput], store: EvidenceStore) -> dic
 
 def check_report_citations(report: str, allowed_ids: set[str]) -> tuple[str, list[str]]:
     """Remove citations to sources that were not verified. Returns (report, removed IDs)."""
+    from .report import normalize_citations
+    report = normalize_citations(report)
     removed: list[str] = []
 
     def _fix(match):

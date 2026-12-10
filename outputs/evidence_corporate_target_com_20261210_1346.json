@@ -1,0 +1,1055 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "writer_payload": {
+    "sales_inputs": {
+      "product_name": "DataNova Cloud Data Platform",
+      "company_url": "https://corporate.target.com",
+      "product_category": "Cloud data platform for analytics and AI",
+      "competitors": [
+        "https://www.snowflake.com",
+        "https://www.databricks.com"
+      ],
+      "value_proposition": "Unify store, supply-chain and digital data in one governed cloud platform so analysts get trusted reports in minutes instead of days.",
+      "target_customer": "Chief Data Officer / VP of Data and Analytics"
+    },
+    "seller_product_overview": "not provided",
+    "verified_claims": [
+      {
+        "section": "strategy",
+        "text": "Target\u2019s 2026 growth plan lists \"Accelerate technology to help teams move faster and create more personalized, joyful\" experiences as a core priority.",
+        "source_ids": [
+          "S13"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "strategy",
+        "text": "Target chose Teradata Vantage on AWS to modernize data analytics and transform supply\u2011chain management, indicating a push for cloud\u2011based data platforms.",
+        "source_ids": [
+          "S07"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "strategy",
+        "text": "Target\u2019s corporate page emphasizes four clear priorities guiding strategic choices aimed at profitable growth through 2026 and beyond.",
+        "source_ids": [
+          "S12"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "section": "leadership",
+        "text": "Prat Vemana is executive vice president, chief information and product officer for Target and a member of its leadership team. He is responsible for data platforms, data science, infrastructure, and AI.",
+        "source_ids": [
+          "S72"
+        ],
+        "status": "confirmed"
+      }
+    ],
+    "claims_needing_review": [
+      {
+        "section": "signals",
+        "text": "Target is actively hiring Data Engineers in its Tech and AI organization to build and optimize scalable data pipelines and integrate multiple data sources.",
+        "source_ids": [
+          "S24"
+        ],
+        "status": "inferred"
+      },
+      {
+        "section": "signals",
+        "text": "Target\u2019s recent press releases highlight a focus on modernizing analytics and supply\u2011chain data, a likely need for unified, governed cloud data platforms.",
+        "source_ids": [
+          "S07",
+          "S13"
+        ],
+        "status": "inferred"
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Prat Vemana",
+        "role": "Executive Vice President, Chief Information and Product Officer",
+        "source_ids": [
+          "S72"
+        ]
+      },
+      {
+        "name": "Rob Sullivan",
+        "role": "Chief Data and Analytics Officer, Target RWE",
+        "source_ids": [
+          "S70"
+        ]
+      }
+    ],
+    "not_found": [
+      "SEC filing for Target Corporation",
+      "Target chief data officer appointment",
+      "Snowflake: Not found in reviewed sources",
+      "Databricks: Not found in reviewed sources",
+      "Chief Data Officer: Not found in reviewed sources"
+    ],
+    "competitor_keyword_check": [
+      "snowflake: not mentioned on the prospect pages that were retrieved",
+      "databricks: not mentioned on the prospect pages that were retrieved"
+    ],
+    "discovery_questions": [
+      "How is Target evaluating its current cloud data platform to support the 2026 technology acceleration priority?",
+      "What challenges does Target face in unifying supply\u2011chain and retail data for faster analytics and AI use cases?",
+      "Are there specific governance or performance requirements driving the recent hiring of data engineers for the Tech & AI team?",
+      "What data warehouse or lakehouse platform is currently powering Target's analytics and AI initiatives?",
+      "Is Target evaluating or planning a migration to a cloud data platform such as Snowflake or Databricks in the near term?",
+      "Is there a corporate-level Chief Data Officer or VP of Data & Analytics at Target beyond the roles identified?"
+    ]
+  },
+  "evidence": [
+    {
+      "source_id": "S01",
+      "url": "https://www.bartleby.com/essay/Target-Corporation-Management-Strategy-F3G5MGQXGKDX",
+      "title": "Target Corporation : Management Strategy - 1045 Words | Bartleby",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Corporation : Management Strategy ## You'll be redirected According to retailindustry.about.com, Target\u2019s mission is \u201cto make Target the preferred shopping destination for our guests by delivering outstanding value, continuous innovation and an exceptional guest experience by consistently fulfilling out Expect More. Pay Less.\u00ae brand promise.\u201d Target has a multi-year strategic goal plan\u2026",
+      "text": "Target Corporation : Management Strategy - 1045 Words | Bartleby\n# Target Corporation : Management Strategy\n## You'll be redirected\nAccording to retailindustry.about.com, Target\u2019s mission is \u201cto make Target the preferred shopping destination for our guests by delivering outstanding value, continuous innovation and an exceptional guest experience by consistently fulfilling out Expect More. Pay Less.\u00ae brand promise.\u201d Target has a multi-year strategic goal plan that was implemented in various stages, beginning in 2009."
+    },
+    {
+      "source_id": "S02",
+      "url": "https://bullfincher.io/blog?p=3481",
+      "title": "Blog - Bullfincher",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Corporation Mission Statement Analysis ## Target\u2019s Corporate Strategy Target\u2019s corporate strategy is driven by a durable business model that differentiates the brand in the marketplace. The framework guides Target\u2019s mission implementation, ensuring \u201call families discover the joy of everyday life.\u201d It also helps the company serve its employees, vendors, communities, and shareholders.\u2026",
+      "text": "Blog - Bullfincher\n# Target Corporation Mission Statement Analysis\n## Target\u2019s Corporate Strategy\nTarget\u2019s corporate strategy is driven by a durable business model that differentiates the brand in the marketplace. The framework guides Target\u2019s mission implementation, ensuring \u201call families discover the joy of everyday life.\u201d It also helps the company serve its employees, vendors, communities, and shareholders. Target\u2019s mission statement, values, and corporate strategy are founded on the culture of caring, growing, and winning together. [...] Here are the core elements of Target\u2019s corporate strategy:\n\n#### 1. Expansion\n\nTarget seeks to boost growth by delighting consumers with new stylish products and maximizing value for their money. The company is strengthening its in-house brands and expanding its signature partnerships. In Nov 2022, Target unveiled its large-format store to deliver on its stores-as-hubs digital fulfillment strategy. The retailer plans to build over 300 new stores in 10 years. [...] \n\n#### 2. Deliver ease and value\n\nTarget implements this strategy by providing affordable products and leveraging promotions. For example, the retailer expanded its Target Circle loyalty ecosystem in Mar 2024 to offer three new shopping and saving options. Target is also opening new stores, upgrading existing locations, and enhancing its digital experience to reach more consumers. These strategies deliver convenience and value to customers."
+    },
+    {
+      "source_id": "S03",
+      "url": "https://portersfiveforce.com/blogs/mission/target",
+      "title": "Target Company Overview \u2013 PortersFiveForce.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Company Overview ## What Purpose, Ambition and Values Guide Target? The purpose supplies the broad reason for the enterprise; the ambition describes the experience Target wants to create; and the values describe expected behavior. Keeping those concepts separate avoids turning marketing language into a formal mission or vision that the company has not labeled that way. Target's current\u2026",
+      "text": "Target Company Overview \u2013 PortersFiveForce.com\n# Target Company Overview\n## What Purpose, Ambition and Values Guide Target?\nThe purpose supplies the broad reason for the enterprise; the ambition describes the experience Target wants to create; and the values describe expected behavior. Keeping those concepts separate avoids turning marketing language into a formal mission or vision that the company has not labeled that way. Target's current strategy connects the purpose and ambition to four operating priorities: merchandising authority, guest experience, technology, and team and communities."
+    },
+    {
+      "source_id": "S04",
+      "url": "https://matrixbcg.com/blogs/mission/target",
+      "title": "What are Mission Vision & Core Values of Target Company? \u2013 GrowthShareMatrix.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# What are Mission Vision & Core Values of Target Company? ## Key Takeaways * Target translates 'joy' into an omnichannel experience that drives consistent sales and brand loyalty. * The company's mission and values balance value-driven mass retailing with aspirational style. * By 2025, purpose-driven strategy proved compatible with high-volume retail performance. * Future success depends on\u2026",
+      "text": "What are Mission Vision & Core Values of Target Company? \u2013 GrowthShareMatrix.com\n# What are Mission Vision & Core Values of Target Company?\n## Key Takeaways\n* Target translates 'joy' into an omnichannel experience that drives consistent sales and brand loyalty.\n* The company's mission and values balance value-driven mass retailing with aspirational style.\n* By 2025, purpose-driven strategy proved compatible with high-volume retail performance.\n* Future success depends on embedding broader societal and environmental impact into the 'joy' mission. [...] \n## Mission: What is Target Mission Statement?\n### Strategic Alignment\nTarget\u2019s mission centers on creating joyful, convenient shopping for families through curated brands, omnichannel fulfillment, and affordable design-driven products.\n\n## Vision: What is Target Vision Statement?\n\nCompanys\u2019s vision is 'to make the best products on earth, and to leave the world better than we found it.' [...] \n## How Mission & Vision Influence Target Business?\n### Target's Purpose and Direction\n* Mission centers on helping families discover joy and value in everyday life\n* Vision emphasizes being the preferred shopping destination and delivering exceptional guest experiences\n* Core values focus on inclusivity, community, innovation, and operational excellence\n* Performance targets tie to customer experience, market share, and sustainable growth"
+    },
+    {
+      "source_id": "S05",
+      "url": "https://growthsharematrix.com/blogs/mission/target",
+      "title": "What are Mission Vision & Core Values of Target Company? \u2013 GrowthShareMatrix.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# What are Mission Vision & Core Values of Target Company? ## How does Target align purpose with profitability? Mission and vision act as operational blueprints for Target, integrating customer-centric design with supply-chain discipline to sustain its 'cheap chic' positioning amid macro shifts. See strategic analysis: Target Porter's Five Forces Analysis ## Key Takeaways ## Mission: What is\u2026",
+      "text": "What are Mission Vision & Core Values of Target Company? \u2013 GrowthShareMatrix.com\n# What are Mission Vision & Core Values of Target Company?\n## How does Target align purpose with profitability?\nMission and vision act as operational blueprints for Target, integrating customer-centric design with supply-chain discipline to sustain its 'cheap chic' positioning amid macro shifts. See strategic analysis: Target Porter's Five Forces Analysis\n\n## Key Takeaways\n\n## Mission: What is Target Mission Statement?\n\nCompanys\u2019s mission is 'to create technology that empowers people and enriches their lives.' [...] \n### Operational Execution\nIcon\n\n### Value Proposition\n\nEmphasizes 'joy' via product assortment, store experience, and price accessibility to differentiate in mass retail.\n\nIcon\n\n### Strategic Alignment\n\nMission informs merchandising, supply chain, and digital investments; see further context in Mission, Vision & Core Values of Target.\n\nTarget\u2019s mission centers on creating joyful, convenient shopping for families through curated brands, omnichannel fulfillment, and affordable design-driven products. [...] \n## How Mission & Vision Influence Target Business?\n### Stakeholder Focus\nmission of helping families discover joy guided the 2024\u20132025 expansion of Dealworthy (hundreds of items under $10), and community-centric retail partnerships like Ulta and Starbucks support the vision of an exceptional guest experience. Financially, Target reported total revenue exceeding $107 billion in fiscal 2024; CEO Brian Cornell attributes market-share gains to the purpose-driven strategy. For more background, see Brief History of Target"
+    },
+    {
+      "source_id": "S06",
+      "url": "https://corporate.target.com",
+      "title": "News, Careers, Investors, Sustainability & Governance | Target Corporation",
+      "source_type": "web_page",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "News, Careers, Investors, Sustainability & Governance | Target Corporation Welcome to Target, a brand that believes in the power of great design for all. Target Debuts Exclusive \u2018Emily in Paris\u2019 Collection with Creative Inspiration from the Show\u2019s Costume Designer Kidulting Trend Is Taking Off: Target Shares Its Top 15 Toys, Games and Collectibles for Adults Target Doubles Giving for Annual Great",
+      "text": "News, Careers, Investors, Sustainability & Governance | Target Corporation\nWelcome to Target, a brand that believes in the power of great design for all.\nNews & Features\nLifestyle\nTarget Debuts Exclusive \u2018Emily in Paris\u2019 Collection with Creative Inspiration from the Show\u2019s Costume Designer\nDec 9, 2026\nLifestyle\nKidulting Trend Is Taking Off: Target Shares Its Top 15 Toys, Games and Collectibles for Adults\nDec 8, 2026\nTeam\nTarget Doubles Giving for Annual Great Giftogether, Bringing Holiday Joy to More Than 4,500 Busy Families\nNov 30, 2026\nGo to News & Features\nPriorities guiding our path forward\nWe\u2019re putting style, design and value at the center of everything we do. And four clear priorities are guiding strategic choices aimed at delighting guests and driving profitable growth in 2026 and beyond.\nLearn more\nWe're here to help all families discover the joy of\neveryday life\n.\nSince 1962, Target has been a leader in style and design, bringing our only-at-Target assortment and guest experience to more than 2,000 communities coast to coast.\nGo to About\nWork somewhere you\nlove\n.\nFrom stores to supply chain facilities, we\u2019re looking for new team members like you.\nGo to Careers\nBuilding a stronger business & creating long-term value for our\nguests, team & communities\n.\nDiscover how we\u2019re continuing to build a more resilient business and generate lasting benefits through our sustainability approach.\nGo to Sustainability & Governance\nStock Quote\nLoading data...\nOpportunities for profitable\ngrowth\n.\nTarget embraces innovation to drive strong financial performance and create new opportunities for profitable growth.\nGo to Investors\nPress Center\nYour stop for all things press.\nBrowse press releases, fact sheets, contact info, logos, b-roll and multimedia assets, answers to common questions and additional corporate information.\nPress releases\nMedia asset library\nFact sheets\nMedia FAQs"
+    },
+    {
+      "source_id": "S07",
+      "url": "https://www.businesswire.com/news/home/20211206005145/en/Target-Chooses-Teradata-Vantage-on-AWS-to-Modernise-Data-Analytics-and-Transform-Supply-Chain-Management",
+      "title": "Target Chooses Teradata Vantage on AWS to Modernise Data Analytics and Transform Supply Chain Management",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Chooses Teradata Vantage on AWS to Modernise Data Analytics and Transform Supply Chain Management SYDNEY--(BUSINESS WIRE)--Teradata (NYSE: TDC), the connected multi-cloud data platform for enterprise analytics company, today announced that Target, an iconic Australian retailer, has migrated its Demand Chain Management (DCM) architecture to Teradata Vantage in the cloud \u2013 delivered\u2026",
+      "text": "Target Chooses Teradata Vantage on AWS to Modernise Data Analytics and Transform Supply Chain Management\n# Target Chooses Teradata Vantage on AWS to Modernise Data Analytics and Transform Supply Chain Management\nSYDNEY--(BUSINESS WIRE)--Teradata (NYSE: TDC), the connected multi-cloud data platform for enterprise analytics company, today announced that Target, an iconic Australian retailer, has migrated its Demand Chain Management (DCM) architecture to Teradata Vantage in the cloud \u2013 delivered as-a-service, on Amazon Web Services (AWS). [...] \u201cAs part of our ongoing work to modernise our DCM technology stack, we knew we had to leverage the cloud for our data analytics platform,\u201d said Samantha McIntyre, General Manager, Technology, Target. \u201cWe recognised that we needed the latest analytics innovation to help us understand demand and supply chain performance, accurately predict consumer demand, and align inventory exceptions at the most granular level of store SKU, and to aggregate views across our entire business.\u201d [...] Teradata Vantage is the connected multi-cloud data platform for enterprise analytics. It enables ecosystem simplification by unifying analytics, data lakes and data warehouses. With Vantage, enterprise-scale companies like Target can eliminate silos and cost-effectively query all their data, all the time, regardless of where the data resides \u2013 in the cloud using low-cost object stores, on multiple clouds, on-premises or any combination thereof \u2013 to get a complete view of their business."
+    },
+    {
+      "source_id": "S08",
+      "url": "https://s206.q4cdn.com/560882062/files/doc_news/Target-Chooses-Teradata-Vantage-on-AWS-to-Modernise-Data-Analytics-and-Transform-Supply-Chain-Management-11-30-2021-2021.pdf",
+      "title": "News Release",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Chain Management Continuing its established relationship with Teradata, Target selected Vantage for its proven enterprise scale and performance in the cloud, its exible deployment options for multi-cloud environments, and its rich suite of analytical and data management capabilities that have been rated best-in-class by leading analysts. The initiative was led by Target\u2019s Delivery Manager,\u2026",
+      "text": "News Release\n# Chain Management\nContinuing its established relationship with Teradata, Target selected Vantage for its proven enterprise scale and performance in the cloud, its exible deployment options for multi-cloud environments, and its rich suite of analytical and data management capabilities that have been rated best-in-class by leading analysts. The initiative was led by Target\u2019s Delivery Manager, Eesha Gupta and involved collaboration from multiple parties. [...] \u201cAs part of our ongoing work to modernise our DCM technology stack, we knew we had to leverage the cloud for our data analytics platform,\u201d said Samantha McIntyre, General Manager, Technology, Target. \u201cWe recognised that we needed the latest analytics innovation to help us understand demand and supply chain performance, accurately\n\npredict consumer demand, and align inventory exceptions at the most granular level of store SKU, and to aggregate views across our entire business.\u201d [...] Teradata Vantage is the connected multi-cloud data platform for enterprise analytics. It enables ecosystem simplication by unifying analytics, data lakes and data warehouses. With Vantage, enterprise-scale companies like Target can eliminate silos and cost-eectively query all their data, all the time, regardless of where the data resides \u2013 in the cloud using low-cost object stores, on multiple clouds, on-premises or any combination thereof \u2013 to get a complete view of their business."
+    },
+    {
+      "source_id": "S09",
+      "url": "https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-14/documents/701890/869565497330939-service-definition-document-2024-04-19-1537.pdf",
+      "title": "https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-14/documents/701890/869565497330939-service-definition-document-2024-04-19-1537.pdf",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "These restrictions shall not apply to information which is published or becomes known legitimately from a source other than Target. G-Cloud 14 \u2013 Data and Analytics \u2013 Service Description 2024/25 TGT Classification: Internal Data and Analytics Our data and analytics solutions, powered by our leading-edge platforms, enable our clients to gain the best insights possible from the data available to\u2026",
+      "text": "https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-14/documents/701890/869565497330939-service-definition-document-2024-04-19-1537.pdf\nThese restrictions shall not apply to information which is published or becomes known legitimately from a source other than Target.\nG-Cloud 14 \u2013 Data and Analytics \u2013 Service Description 2024/25 TGT Classification: Internal Data and Analytics Our data and analytics solutions, powered by our leading-edge platforms, enable our clients to gain the best insights possible from the data available to them Market demand and pipeline management \u25aa We enable our clients to drive market demand and manage [...] data analytics increases productivity and growth Advanced insights and segmentation increases customer engagement and satisfaction Continuous improvement initiatives drive increased operational efficiency Proven scalable solutions drive recognisable efficiencies TGT Classification: Internal Additional Service Features The levels of data back-up and restore, and disaster recovery provided Target operates two data centres, based in Cardiff (Primary) and Newport (Secondary)."
+    },
+    {
+      "source_id": "S10",
+      "url": "https://www.teradata.com/press-releases/2021/target-chooses-teradata-vantage-on-aws-to-modernise-data-analytics-and-transform-supply-chain",
+      "title": "Target Chooses Teradata Vantage on AWS",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Chooses Teradata Vantage on AWS to Modernise Data Analytics and Transform Supply Chain Management Continuing its established relationship with Teradata, Target selected Vantage for its proven enterprise scale and performance in the cloud, its flexible deployment options for multi-cloud environments, and its rich suite of analytical and data management capabilities that have been rated\u2026",
+      "text": "Target Chooses Teradata Vantage on AWS\n# Target Chooses Teradata Vantage on AWS to Modernise Data Analytics and Transform Supply Chain Management\nContinuing its established relationship with Teradata, Target selected Vantage for its proven enterprise scale and performance in the cloud, its flexible deployment options for multi-cloud environments, and its rich suite of analytical and data management capabilities that have been rated best-in-class by leading analysts. The initiative was led by Target\u2019s Delivery Manager, Eesha Gupta and involved collaboration from multiple parties. [...] \u201cAs part of our ongoing work to modernise our DCM technology stack, we knew we had to leverage the cloud for our data analytics platform,\u201d said Samantha McIntyre, General Manager, Technology, Target. \u201cWe recognised that we needed the latest analytics innovation to help us understand demand and supply chain performance, accurately predict consumer demand, and align inventory exceptions at the most granular level of store SKU, and to aggregate views across our entire business.\u201d [...] Teradata Vantage is the connected multi-cloud data platform for enterprise analytics. It enables ecosystem simplification by unifying analytics, data lakes and data warehouses. With Vantage, enterprise-scale companies like Target can eliminate silos and cost-effectively query all their data, all the time, regardless of where the data resides \u2013 in the cloud using low-cost object stores, on multiple clouds, on-premises or any combination thereof \u2013 to get a complete view of their business."
+    },
+    {
+      "source_id": "S11",
+      "url": "https://prezi.com/p/mi7gzp5ojnx-/testbed-target-corporations-migration-to-cloud-computing",
+      "title": "TESTBED Target Corporation\u2019s Migration to Cloud Computing | Prezi",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Microsoft Azure Target's Unified Guest Data Platform resides in a private cloud, handling sensitive customer information and ensuring compliance with strict regulations. The platform combines Hadoop and Apache Spark for big data processing, ensuring fast data access while prioritizing security and data protection. [...] Target implemented Google Cloud Platform for its robust capabilities in data\u2026",
+      "text": "TESTBED Target Corporation\u2019s Migration to Cloud Computing | Prezi\nMicrosoft Azure\n\nTarget's Unified Guest Data Platform resides in a private cloud, handling sensitive customer information and ensuring compliance with strict regulations. The platform combines Hadoop and Apache Spark for big data processing, ensuring fast data access while prioritizing security and data protection. [...] Target implemented Google Cloud Platform for its robust capabilities in data analytics and container orchestration. Key services include Google Kubernetes Engine (GKE) for managing applications and BigQuery for real-time data analysis, enabling efficient decision-making in inventory management and customer insights.\n\nCloud Service Providers\n\nInnovations in Hybrid Multi-Cloud and AI-Driven Solutions [...] Conclusion\n\nTarget is investing in advanced analytics tools, aiming for a 40% increase in data-driven decision-making. These capabilities will leverage customer data and operational performance, leading to informed, strategic business outcomes and improved service efficiency.\n\nTarget's comprehensive cloud strategy and operational shifts underscore significant advancements in flexibility, cost efficiency, and customer satisfaction.\n\nData-Driven Decision Making"
+    },
+    {
+      "source_id": "S12",
+      "url": "https://corporate.target.com/news-features/article/2026/03/target-growth-strategy-2026",
+      "title": "Target Outlines Strategic Plan for a New Chapter of Growth in 2026 and Beyond",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Outlines Strategic Plan for a New Chapter of Growth in 2026 and Beyond * Mar 3, 2026 We\u2019re putting style, design and value at the center of everything we do. And four clear priorities are guiding strategic choices aimed at delighting guests and driving profitable growth in 2026 and beyond. ## Priorities guiding our path forward ### Lead with merchandising authority by setting trends\u2026",
+      "text": "Target Outlines Strategic Plan for a New Chapter of Growth in 2026 and Beyond\n# Target Outlines Strategic Plan for a New Chapter of Growth in 2026 and Beyond\n* Mar 3, 2026\nWe\u2019re putting style, design and value at the center of everything we do. And four clear priorities are guiding strategic choices aimed at delighting guests and driving profitable growth in 2026 and beyond.\n\n## Priorities guiding our path forward\n\n### Lead with merchandising authority\n\nby setting trends with differentiated, culturally relevant assortments that win in style, design and value. [...] \n\n### Accelerate technology\nto help teams move faster and create more personalized, joyful experiences for guests.\n\n### Elevate the guest experience\n\nby investing in digital discovery and the in-store experience while strengthening loyalty and engagement.\n\n### Strengthen team and communities\n\nby investing in training and career growth for teams and building on Target\u2019s long-standing commitment to communities.\n\n$2 billion\n\nincremental investment expected in 2026 [...] $1 billion+ increase in capital expenditures\n\n$1 billion incremental operating investments\n\n## Investing to accelerate growth\n\nIn 2026, Target plans a $1 billion operating investment to deliver a more consistent, elevated guest experience.\n\n#### Transforming our stores\n\nLargest store transformation in a decade, including refreshed assortments, floor plans and visual displays."
+    },
+    {
+      "source_id": "S13",
+      "url": "https://corporate.target.com/press/release/2026/03/target-outlines-strategic-plan-for-a-new-chapter-of-growth-in-2026-and-beyond",
+      "title": "Target Growth Strategy 2026 | New Chapter of Business Growth",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "At the center of this work are four growth priorities that will guide Target's decisions and investments in 2026 and beyond: - Accelerate technology to help teams move faster and create more personalized, joyful experiences for guests. - Strengthen team and communities by investing in training and career growth for teams and building on Target's long-standing commitment to communities. [...]\u2026",
+      "text": "Target Growth Strategy 2026 | New Chapter of Business Growth\nAt the center of this work are four growth priorities that will guide Target's decisions and investments in 2026 and beyond:\n- Accelerate technology to help teams move faster and create more personalized, joyful experiences for guests.\n- Strengthen team and communities by investing in training and career growth for teams and building on Target's long-standing commitment to communities. [...] \nTarget also plans to increase its capital investment plans by more than $1 billion in 2026 \u2014 for a total of approximately $5 billion \u2014 to support new stores and ongoing remodels, technology and supply chain investments. The retailer expects to open more than 30 new stores this year as part of its path to 300 new stores by 2035, while investing in over 130 planned full-store remodels. [...] Strengthening digital discovery, loyalty and delivery\n\nTarget will continue accelerating technology and AI to create an even more personalized shopping experience. The retailer is evolving its Target Circle loyalty program to deepen guest engagement while further scaling its paid Target Circle 360 membership program, retail media network Roundel, and third-party marketplace Target Plus."
+    },
+    {
+      "source_id": "S14",
+      "url": "https://corporate.target.com/press/release/2026/03/target-outlines-strategic-plan-for-a-new-chapter-of-growth-in-2026-and-beyond#site-content",
+      "title": "Target Growth Strategy 2026 | New Chapter of Business Growth",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "At the center of this work are four growth priorities that will guide Target's decisions and investments in 2026 and beyond: - Accelerate technology to help teams move faster and create more personalized, joyful experiences for guests. - Strengthen team and communities by investing in training and career growth for teams and building on Target's long-standing commitment to communities. [...]\u2026",
+      "text": "Target Growth Strategy 2026 | New Chapter of Business Growth\nAt the center of this work are four growth priorities that will guide Target's decisions and investments in 2026 and beyond:\n- Accelerate technology to help teams move faster and create more personalized, joyful experiences for guests.\n- Strengthen team and communities by investing in training and career growth for teams and building on Target's long-standing commitment to communities. [...] \nTarget also plans to increase its capital investment plans by more than $1 billion in 2026 \u2014 for a total of approximately $5 billion \u2014 to support new stores and ongoing remodels, technology and supply chain investments. The retailer expects to open more than 30 new stores this year as part of its path to 300 new stores by 2035, while investing in over 130 planned full-store remodels. [...] Strengthening digital discovery, loyalty and delivery\n\nTarget will continue accelerating technology and AI to create an even more personalized shopping experience. The retailer is evolving its Target Circle loyalty program to deepen guest engagement while further scaling its paid Target Circle 360 membership program, retail media network Roundel, and third-party marketplace Target Plus."
+    },
+    {
+      "source_id": "S15",
+      "url": "https://www.northamericanexec.com/news/targets-2026-strategy-is-a-focused-bet-on-retail-fundamentals",
+      "title": "Target\u2019s 2026 strategy is a focused bet on retail fundamentals Target\u2019s 2026 strategy is a focused bet on retail fundamentals",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target\u2019s 2026 strategy is a focused bet on retail fundamentals The scale of spending signals a shift in priorities. Target is moving away from broad, catchall retail positioning toward a more deliberate model centered on presentation, owned brands and category strength. Beauty, home and store experience are no longer supporting elements. They are becoming primary drivers for both traffic and\u2026",
+      "text": "Target\u2019s 2026 strategy is a focused bet on retail fundamentals Target\u2019s 2026 strategy is a focused bet on retail fundamentals\n# Target\u2019s 2026 strategy is a focused bet on retail fundamentals\nThe scale of spending signals a shift in priorities. Target is moving away from broad, catchall retail positioning toward a more deliberate model centered on presentation, owned brands and category strength. Beauty, home and store experience are no longer supporting elements. They are becoming primary drivers for both traffic and margin recovery. [...] \n## Why Target is resetting its model after years of uneven demand\nThe company\u2019s response is to improve execution while redefining its value proposition. Store conditions, inventory levels and merchandising clarity have become central priorities. Management has emphasized cleaner stores, faster checkout and stronger in-stock positions as part of a broader operational reset. [...] \n## Beauty, home and owned brands are carrying more strategic weight\nHome is the second major lever. The relaunch of the Threshold brand and the introduction of shop-in-shop concepts in about 200 stores point to a renewed focus on design and seasonal relevance. Updating 75% of decorative accessories indicates a willingness to refresh assortment at scale, not just incrementally."
+    },
+    {
+      "source_id": "S16",
+      "url": "https://stocktitan.net/news/TGT/target-outlines-strategic-plan-for-a-new-chapter-of-growth-in-2026-3qrohran2ksk.html",
+      "title": "Target plans extra $2B 2026 investment for growth | TGT Stock News",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Outlines Strategic Plan for a New Chapter of Growth in 2026 and Beyond ## Summary ### Stock reaction At the center of this work are four growth priorities that will guide Target's decisions and investments in 2026 and beyond: - Accelerate technology to help teams move faster and create more personalized, joyful experiences for guests. - Strengthen team and communities by investing in\u2026",
+      "text": "Target plans extra $2B 2026 investment for growth | TGT Stock News\n# Target Outlines Strategic Plan for a New Chapter of Growth in 2026 and Beyond\n## Summary\n### Stock reaction\nAt the center of this work are four growth priorities that will guide Target's decisions and investments in 2026 and beyond:\n- Accelerate technology to help teams move faster and create more personalized, joyful experiences for guests.\n- Strengthen team and communities by investing in training and career growth for teams and building on Target's long-standing commitment to communities.\nInvesting to accelerate growth\n\nIn 2026, Target is planning to make an incremental [...] In 2026, Target is planning to make an incremental\n- Hundreds of millions of dollars in additional store payroll and training in 2026. The investment is designed to drive greater consistency and help teams deliver an in-store experience centered on being delightful, inspiring and easy.\n- Increasing spend on brand marketing and new technology, including AI. [...] \nStrengthening digital discovery, loyalty and delivery\n\nTarget will continue accelerating technology and AI to create an even more personalized shopping experience. The retailer is evolving its Target Circle loyalty program to deepen guest engagement while further scaling its paid Target Circle 360 membership program, retail media network Roundel, and third-party marketplace Target Plus."
+    },
+    {
+      "source_id": "S17",
+      "url": "https://www.mrm-london.com/whats-happening/press/target-group-hires-richard-gregory-chief-data-officer",
+      "title": "Target Group hires Richard Gregory as Chief Data Officer - MRM",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Group hires Richard Gregory as Chief Data Officer Target Group, the business process outsourcing and operational transformation provider, has announced the appointment of Richard Gregory as the company\u2019s Chief Data Officer (CDO). Richard\u2019s role will be to lead the further development and delivery of Target Group\u2019s overall data strategy. The move continues to drive forward its position\u2026",
+      "text": "Target Group hires Richard Gregory as Chief Data Officer - MRM\n# Target Group hires Richard Gregory as Chief Data Officer\nTarget Group, the business process outsourcing and operational transformation provider, has announced the appointment of Richard Gregory as the company\u2019s Chief Data Officer (CDO). Richard\u2019s role will be to lead the further development and delivery of Target Group\u2019s overall data strategy. The move continues to drive forward its position as a leading global insight led business. [...] Commenting on his appointment, Richard Gregory said: \u201cThis is an exciting time to be joining Target Group. I\u2019ve been hugely impressed with the culture and the scale of the organisation. Since its acquisition by Tech Mahindra last year, it has evolved and further established itself as a major player in the UK financial services marketplace and beyond. Now, more than ever, it has the scale and expertise to be able to deliver complex transformation and outsourcing programmes.\u201d [...] Gregory continues:  \n\u201cAddressing how to harness the power of data is a major catalyst for change in financial services at the moment, not least due to cost pressures driving the need for more efficient operations. With legislation such as GDPR on the horizon, coupled with the advancement in Big Data, there is a real opportunity for Target to support our clients through the undoubted power of data and forge better customer relationships as a result.\u201d"
+    },
+    {
+      "source_id": "S18",
+      "url": "https://www.credit-connect.co.uk/news/consumer-collections/target-group-hires-new-chief-data-officer",
+      "title": "Target Group hires new Chief Data Officer - Credit Connect",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Business process outsourcing and operational transformation provider Target Group has announced the appointment of Richard Gregory as the company\u2019s Chief Data Officer (CDO). Gregory\u2019s role will be to lead the further development and delivery of Target Group\u2019s overall data strategy. The move continues to drive forward its position as a leading global insight led business. [...] Having held senior\u2026",
+      "text": "Target Group hires new Chief Data Officer - Credit Connect\nBusiness process outsourcing and operational transformation provider Target Group has announced the appointment of Richard Gregory as the company\u2019s Chief Data Officer (CDO). Gregory\u2019s role will be to lead the further development and delivery of Target Group\u2019s overall data strategy. The move continues to drive forward its position as a leading global insight led business. [...] Having held senior leadership positions at some of the world\u2019s largest organisations such as AB Inbev, Nokia, Whitbread and most recently Nationwide as the Group\u2019s Head of Information Management, Gregory brings with him a wealth of experience within strategic information management and a proven record for delivery. Gregory will report into Co-Group CEO Ian Larkin. [...] Ian Larkin, Co-Group CEO at Target Group, adds: \u201cData is a critical topic in the financial services sector and there are significant risks and opportunities being created by the combination of regulatory change and technological innovation. In Richard, we have one of the best people in the market and look forward to him bringing his wealth of knowledge and experience to help drive our capabilities forward and deliver crucial insight and support to our clients.\u201d"
+    },
+    {
+      "source_id": "S19",
+      "url": "https://www.mpamag.com/uk/news/general/target-group-appoints-chief-data-officer/376954",
+      "title": "Target Group appoints chief data officer | Mortgage Introducer",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Gregory was previously the group's head of information management at Nationwide. Target Group appoints chief data officer Target Group has appointed Richard Gregory as chief data officer. The role will involve leading the further development and delivery of Target Group\u2019s overall data strategy. Gregory has previously held senior leadership positions at Nokia, Whitbread and most recently\u2026",
+      "text": "Target Group appoints chief data officer | Mortgage Introducer\nGregory was previously the group's head of information management at Nationwide.\n\nTarget Group appoints chief data officer\n\nTarget Group has appointed Richard Gregory as chief data officer.\n\nThe role will involve leading the further development and delivery of Target Group\u2019s overall data strategy.\n\nGregory has previously held senior leadership positions at Nokia, Whitbread and most recently Nationwide.\n\nRichard Gregory said: \u201cThis is an exciting time to be joining Target Group. [...] \u201cNow, more than ever, it has the scale and expertise to be able to deliver complex transformation and outsourcing programmes.\u201d\n\nIan Larkin, co-group chief executive at Target Group, added: \u201cData is a critical topic in the financial services sector.\n\n\u201cIn Richard, we have one of the best people in the market and look forward to him bringing his wealth of knowledge and experience to help drive our capabilities forward and deliver crucial insight and support to our clients.\u201d"
+    },
+    {
+      "source_id": "S20",
+      "url": "https://www.target.com/p/the-chief-data-officer-management-handbook-by-martin-treder-paperback/-/A-1002952431",
+      "title": "The Chief Data Officer Management Handbook - by Martin Treder (Paperback) : Target",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "skip to main content skip to footer Target Circle\u2122 Target Circle\u2122 Card Target Circle 360\u2122 Registry & Wish List Weekly Ad Find Stores Categories Deals Pickup & delivery search Ask Target Ask Target Sponsored Target Books Adult Non-Fiction Books Education & Teaching Books Skip images Shop all Apress The Chief Data Officer Management Handbook - by Martin Treder (Paperback) 0 out of 5 stars be the\u2026",
+      "text": "The Chief Data Officer Management Handbook - by Martin Treder (Paperback) : Target\nskip to main content skip to footer Target Circle\u2122 Target Circle\u2122 Card Target Circle 360\u2122 Registry & Wish List Weekly Ad Find Stores Categories Deals Pickup & delivery search Ask Target Ask Target Sponsored Target Books Adult Non-Fiction Books Education & Teaching Books Skip images Shop all Apress The Chief Data Officer Management Handbook - by Martin Treder (Paperback) 0 out of 5 stars be the first! [...] Pickup Delivery Shipping Add to cart Eligible for registries and wish lists Sign in Sponsored About this item Details Specifications Shipping & Returns Q&A Additional product information and recommendations Load all content at once Sponsored Skip to next section Skip to next section Skip to next section Skip to next section Skip to next section Skip to next section Skip to next section Guest ratings & reviews (0) Disclaimer Get top deals, latest trends, and more. [...] Email address Sign up Privacy policy Terms"
+    },
+    {
+      "source_id": "S21",
+      "url": "https://finance.yahoo.com/news/target-names-chief-information-officer-122556971.html",
+      "title": "Target names new chief information officer",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target names new chief information officer NEW YORK (AP) -- Target has announced more steps in its efforts to regain trust with its shoppers in the wake of a massive pre-Christmas data breach. The Minneapolis-based retailer said Tuesday that it named outsider Bob DeRodes, who has 40 years of experience in information technology, as its new chief information officer. He replaces Beth Jacob, who\u2026",
+      "text": "Target names new chief information officer\n# Target names new chief information officer\nNEW YORK (AP) -- Target has announced more steps in its efforts to regain trust with its shoppers in the wake of a massive pre-Christmas data breach.\n\nThe Minneapolis-based retailer said Tuesday that it named outsider Bob DeRodes, who has 40 years of experience in information technology, as its new chief information officer. He replaces Beth Jacob, who abruptly left in early March."
+    },
+    {
+      "source_id": "S22",
+      "url": "https://datadriven.io/companies/target",
+      "title": "Data Engineering at Target: Roles, Comp & Culture | DataDriven",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Data Engineering at Target ## Target data engineer job openings 1 city Target \\ Architect and build scalable, high-performance data pipelines and distributed data processing solutions using Spark, Scala/Java and cloud platforms (AWS, GCP, or Azure) \\ L5\u25cfBrooklyn Park11d ago \\ Apply\u2192 Target \\ Build and enhance batch and real-time data processing solutions to support analytical and operational\u2026",
+      "text": "Data Engineering at Target: Roles, Comp & Culture | DataDriven\n# Data Engineering at Target\n## Target data engineer job openings\n1\n\ncity\n\nTarget  \n\\\nArchitect and build scalable, high-performance data pipelines and distributed data processing solutions using Spark, Scala/Java and cloud platforms (AWS, GCP, or Azure)  \n\\\nL5\u25cfBrooklyn Park11d ago  \n\\\nApply\u2192\n\nTarget  \n\\\nBuild and enhance batch and real-time data processing solutions to support analytical and operational workloads  \n\\\nL4\u25cfBrooklyn Park12d ago  \n\\\nApply\u2192\n\nLevels hiring\n\nL41L51\n\nUpdated Sep 23, 2026\u00b72 open listings across 1 city"
+    },
+    {
+      "source_id": "S23",
+      "url": "https://tsenta.com/jobs/target-data-engineer-target-tech-and-ai-6014ac6b-2803-46cf-8a7c-a88d22c65a03",
+      "title": "Data Engineer - Target\u2026 \u2014 Target \u00b7 Minneapolis,\u2026 | Tsenta",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Data Engineer - Target Tech and AI at Target in Minneapolis, MN ## Job Description As a Data Engineer you will be responsible for building and optimizing data pipelines, integrating data from multiple sources and creating reliable, high-quality datasets that power analytics, reporting, machine learning and operational processes. You will join a collaboration and growing Data and Analytics team\u2026",
+      "text": "Data Engineer - Target\u2026 \u2014 Target \u00b7 Minneapolis,\u2026 | Tsenta\n# Data Engineer - Target Tech and AI at Target in Minneapolis, MN\n## Job Description\nAs a Data Engineer you will be responsible for building and optimizing data pipelines, integrating data from multiple sources and creating reliable, high-quality datasets that power analytics, reporting, machine learning and operational processes. You will join a collaboration and growing Data and Analytics team where you\u2019re accountable for developing code and configuring software that generates required data in support of reporting and analysis for our global teams. As a Data Engineer, you [...] in Quantitative disciplines (Science, Technology, Engineering, Mathematics) or equivalent industry experience 1+ year of experience in Data Engineering, Software Engineering, BI Engineering or a related engineering skillset Strong programming skills in Python, Java, Scala, or a similar language Strong SQL development and query optimization skills Experience building and supporting ETL/ELT pipelines and data integration workflows Experience with modern data lake and data warehouse architectures [...] Google Cloud certifications preferred Experience working with distributed data processing frameworks such as Apache Spark Familiarity with AI-powered development tools (e.g., GitHub Copilot, Gemini, ChatGPT, Cursor, or similar) and the ability to effectively leverage them to improve engineering productivity and solution quality Strong analytical, problem-solving and communication skills This position will operate as a Hybrid/Flex for Your Day work arrangement based on Target\u2019s needs."
+    },
+    {
+      "source_id": "S24",
+      "url": "https://corporate.target.com/jobs/w13/74/data-engineer-target-tech-and-ai",
+      "title": "Data Engineer - Target Tech and AI at TARGET",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Data Engineer - Target Tech and AI * 1000 Nicollet Mall, Minneapolis, MN, US 55403-2542 * Target Tech * Full-time * $75,400 - $135,700 USD annually Apply * 1000 Nicollet Mall, Minneapolis, MN, US 55403-2542 * Target Tech * Full-time * $75,400 - $135,700 USD annually [...] As a Data Engineer you will be responsible for building and optimizing data pipelines, integrating data from multiple\u2026",
+      "text": "Data Engineer - Target Tech and AI at TARGET\n# Data Engineer - Target Tech and AI\n* 1000 Nicollet Mall, Minneapolis, MN, US 55403-2542\n* Target Tech\n* Full-time\n* $75,400 - $135,700 USD annually\nApply\n* 1000 Nicollet Mall, Minneapolis, MN, US 55403-2542\n* Target Tech\n* Full-time\n* $75,400 - $135,700 USD annually [...] \nAs a Data Engineer you will be responsible for building and optimizing data pipelines, integrating data from multiple sources and creating reliable, high-quality datasets that power analytics, reporting, machine learning and operational processes. You will join a collaboration and growing Data and Analytics team where you\u2019re accountable for developing code and configuring software that generates required data in support of reporting and analysis for our global teams. [...] \n* 4-year degree in Quantitative disciplines (Science, Technology, Engineering, Mathematics) or equivalent industry experience\n* 1+ year of experience in Data Engineering, Software Engineering, BI Engineering or a related engineering skillset\n* Strong programming skills in Python, Java, Scala, or a similar language\n* Strong SQL development and query optimization skills"
+    },
+    {
+      "source_id": "S25",
+      "url": "https://getmereferred.com/job-listing/data-engineer-target-bengaluru-2-to-5-years-experience-221e8c97-36f7-4c75-9449-b6570a417798",
+      "title": "Data Engineer at Target in Bengaluru",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Data Engineer ## Job Description \u2022 Ensure all code adheres to development & security standards About you: \u2022 4 year degree or equivalent experience \u2022 1+ years of software development experience preferably in a data engineering/Hadoop development (Hive, Spark etc.) \u2022 Hands on Experience in Object Oriented or functional programming such as Scala / Java / Python \u2022 Knowledge or experience with a\u2026",
+      "text": "Data Engineer at Target in Bengaluru\n# Data Engineer\n## Job Description\n\u2022 Ensure all code adheres to development & security standards\n\nAbout you:\n\n\u2022 4 year degree or equivalent experience\n\n\u2022 1+ years of software development experience preferably in a data engineering/Hadoop development (Hive, Spark etc.)\n\n\u2022 Hands on Experience in Object Oriented or functional programming such as Scala / Java / Python\n\n\u2022 Knowledge or experience with a variety of database technologies (Postgres, Cassandra, SQL Server) [...] \u2022 Knowledge with design of data integration using API and streaming technologies (Kafka) as well as ETL and other data Integration patterns\n\n\u2022 Experience with cloud platforms like Google Cloud, AWS, or Azure. Hands on Experience on BigQuery will be an added advantage\n\n\u2022 Good understanding of distributed storage(HDFS, Google Cloud Storage, Amazon S3) and processing(Spark, Google Dataproc, Amazon EMR or Databricks)\n\n\u2022 Experience with CI/CD toolchain (Drone, Jenkins, Vela, Kubernetes) a plus"
+    },
+    {
+      "source_id": "S26",
+      "url": "https://www.linkedin.com/jobs/view/data-engineer-finance-ai-pyspark-at-target-4488700098",
+      "title": "Data Engineer - Finance AI (PySpark) at Target \u2014 Brooklyn Park, MN | LinkedIn Jobs",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Data Engineer - Finance AI (PySpark) ## Sign in to tailor your resume Position OverviewAs a Data Engineer, you will develop and maintain scalable data solutions that support Target's financial systems and enterprise reporting capabilities. Working as part of an agile engineering team, you'll build reliable data pipelines, develop data services, and help deliver high-quality data that enables\u2026",
+      "text": "Data Engineer - Finance AI (PySpark) at Target \u2014 Brooklyn Park, MN | LinkedIn Jobs\n# Data Engineer - Finance AI (PySpark)\n## Sign in to tailor your resume\nPosition OverviewAs a Data Engineer, you will develop and maintain scalable data solutions that support Target's financial systems and enterprise reporting capabilities. Working as part of an agile engineering team, you'll build reliable data pipelines, develop data services, and help deliver high-quality data that enables business insights and operational excellence."
+    },
+    {
+      "source_id": "S27",
+      "url": "https://dcfmodeling.com/blogs/stock-news/snowflake-nyse-snow-raymond-james-price-target-2025-12-15",
+      "title": "Snowflake (SNOW) Price Target Set at $250 by Raymond James \u2013 DCFmodeling.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Raymond James Issues $250 Price Target for Snowflake ### Snowflake Inc. (SNOW) Bundle On December 15, 2025, Raymond James established a price target of $250 for Snowflake (NYSE:SNOW), representing a potential increase of 16.0% from its current trading price. The financial firm maintains a positive outlook as the cloud data warehousing provider continues to expand its platform capabilities and\u2026",
+      "text": "Snowflake (SNOW) Price Target Set at $250 by Raymond James \u2013 DCFmodeling.com\n# Raymond James Issues $250 Price Target for Snowflake\n### Snowflake Inc. (SNOW) Bundle\n\n  \n\nOn December 15, 2025, Raymond James established a price target of $250 for Snowflake (NYSE:SNOW), representing a potential increase of 16.0% from its current trading price. The financial firm maintains a positive outlook as the cloud data warehousing provider continues to expand its platform capabilities and market reach. [...] Snowflake has introduced 370 new product capabilities since the start of the year, marking a 35% increase in its technical offerings. This innovation strategy has supported a growing customer base, with more than 7,300 organizations currently utilizing the platform AI and machine learning tools on a weekly basis. Details regarding the company corporate trajectory can be found in the SNOW-history-mission-ownership and SNOW-mission-vision. [...] The company is operating within a global cloud analytics market that is projected to grow from $35.39 billion in 2024 to $130.63 billion by 2030. This expansion reflects a compound annual growth rate of 25.5%. However, Snowflake faces competition from Alphabet Google Cloud, which reported a backlog of $155 billion at the end of the third quarter of 2025, a sequential increase of 46%.\n\nAs of the current session, Snowflake (NYSE:SNOW) stock performance and market data include:"
+    },
+    {
+      "source_id": "S28",
+      "url": "https://github.com/datamill-co/target-snowflake",
+      "title": "GitHub - datamill-co/target-snowflake: A Singer.io Target for Snowflake \u00b7 GitHub",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "A Singer Snowflake target, for use with Singer streams generated by Singer taps. `pip install target-snowflake` 1. Follow the Singer.io Best Practices for setting up separate `tap` and `target` virtualenvs to avoid version conflicts. 2. Create a [...] config file at `~/singer.io/target_snowflake_config.json` with Snowflake connection information and target Snowflake schema and warehouse.`{\u2026",
+      "text": "GitHub - datamill-co/target-snowflake: A Singer.io Target for Snowflake \u00b7 GitHub\nA Singer Snowflake target, for use with Singer streams generated by Singer taps.\n\n`pip install target-snowflake`\n1. Follow the\nSinger.io Best Practices for setting up separate `tap` and `target` virtualenvs to avoid version conflicts.\n2. Create a [...] \nconfig file at `~/singer.io/target_snowflake_config.json` with Snowflake connection information and target Snowflake schema and warehouse.`{ \"snowflake_account\": \"https://XXXXX.snowflakecomputing.com\", \"snowflake_username\": \"myuser\", \"snowflake_role\": \"myrole\", \"snowflake_password\": \"1234\", \"snowflake_database\": \"my_analytics\", \"snowflake_schema\": \"mytapname\", \"snowflake_warehouse\": \"dw\" }` [...] ````1. Run `target-snowfkajke` against a [Singer](https://singer.io) tap. ```bash ~/.virtualenvs/tap-something/bin/tap-something \\ | ~/.virtualenvs/target-snowflake/bin/target-snowflake \\ --config ~/singer.io/target_snowflake_config.json >> state.json````\n\nIf you are running windows, the following is equivalent:\n\n`venvs\\tap-exchangeratesapi\\Scripts\\tap-exchangeratesapi.exe | ^ venvs\\target-snowflake\\Scripts\\target-snowlfake.exe ^ --config target_snowflake_config.json`"
+    },
+    {
+      "source_id": "S29",
+      "url": "https://github.com/Slalom-Consulting/pipelinewise-target-snowflake",
+      "title": "GitHub - Slalom-Consulting/pipelinewise-target-snowflake: Singer target for Snowflake",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# pipelinewise-target-snowflake ## Repository files navigation Singer target that loads data into Snowflake following the Singer spec. This is a PipelineWise compatible target connector. ## How to use it The recommended method of running this target is to use it from PipelineWise. When running it from PipelineWise you don't need to configure this tap with JSON files and most of things are\u2026",
+      "text": "GitHub - Slalom-Consulting/pipelinewise-target-snowflake: Singer target for Snowflake\n# pipelinewise-target-snowflake\n## Repository files navigation\n\nSinger target that loads data into Snowflake following the Singer spec.\n\nThis is a PipelineWise compatible target connector.\n\n## How to use it\n\nThe recommended method of running this target is to use it from PipelineWise. When running it from PipelineWise you don't need to configure this tap with JSON files and most of things are automated. Please check the related documentation at Target Snowflake [...] \n## Flow diagram\n### To run\nLike any other target that's following the singer specificiation:\n\n`some-singer-tap | target-snowflake --config [config.json]`\n\nIt's reading incoming messages from STDIN and using the properites in `config.json` to upload data into Snowflake.\n\nNote: To avoid version conflicts run `tap` and `targets` in separate virtual environments.\n\n### Pre-requirements\n\nYou need to create a few objects in snowflake in one schema before start using this target. [...] \n### Configuration settings\nRunning the the target connector requires a `config.json` file. Example with the minimal settings:\n```\n\"account\"\"rtxxxxx.eu-central-1\" \" \" \"dbname\" \"database_name\" \" \" \"user\" \"my_user\" \" \" \"password\" \"password\" \" \" \"warehouse\" \"my_virtual_warehouse\" \" \" \"s3_bucket\" \"bucket_name\" \" \" \"stage\" \"snowflake_external_stage_object_name\" \" \" \"file_format\" \"snowflake_file_format_object_name\" \" \" \"default_target_schema\" \"my_target_schema\" \" \"\n```"
+    },
+    {
+      "source_id": "S30",
+      "url": "https://pypi.org/project/target-snowflake",
+      "title": "target-snowflake \u00b7 PyPI",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Snowflake ## Usage 1. Follow the Singer.io Best Practices for setting up separate `tap` and `target` virtualenvs to avoid version conflicts. 2. Create a config file at `~/singer.io/target_snowflake_config.json` with Snowflake connection information and target Snowflake schema and warehouse. [...] ``` { \"snowflake_account\": \"https://XXXXX.snowflakecomputing.com\", \"snowflake_username\":\u2026",
+      "text": "target-snowflake \u00b7 PyPI\n# Target Snowflake\n## Usage\n1. Follow the Singer.io Best Practices for setting up separate `tap` and `target` virtualenvs to avoid version conflicts.\n2. Create a config file at `~/singer.io/target_snowflake_config.json` with Snowflake connection information and target Snowflake schema and warehouse. [...] ```\n   { \"snowflake_account\":  \"https://XXXXX.snowflakecomputing.com\",  \"snowflake_username\":  \"myuser\",  \"snowflake_role\":  \"myrole\",  \"snowflake_password\":  \"1234\",  \"snowflake_database\":  \"my_analytics\",  \"snowflake_schema\":  \"mytapname\",  \"snowflake_warehouse\":  \"dw\"}\n   ```\n [...] \n## Limitations\n* Snowflake SQL Identifiers:\n  + Although Snowflake supports quoted identifiers to have non-alphanumeric values, `target-snowflake` limits identifiers to uppercase alphanumerics, and underscores\n  + This is done to make querability/useability in Snowflake simpler, so as to not require users to have to use sometimes cumbersome quotes to query their data\n* Requires a JSON Schema for every stream."
+    },
+    {
+      "source_id": "S31",
+      "url": "https://www.gurufocus.com/news/3084052/snowflake-snow-target-price-raised-by-needham-snow-stock-news",
+      "title": "Snowflake (SNOW) Target Price Raised by Needham | SNOW Stock New",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Wall Street Analysts Forecast Based on the one-year price targets offered by 45 analysts, the average target price for Snowflake Inc SNOW is $233.55 with a high estimate of $440.00 and a low estimate of $150.00. The average target implies an upside of 16.55% from the current price of $200.39. More detailed estimate data can be found on the Snowflake Inc (SNOW) Forecast page.",
+      "text": "Snowflake (SNOW) Target Price Raised by Needham | SNOW Stock New\n# Wall Street Analysts Forecast\nBased on the one-year price targets offered by 45 analysts, the average target price for Snowflake Inc SNOW is $233.55 with a high estimate of $440.00 and a low estimate of $150.00. The average target implies an upside of 16.55% from the current price of $200.39. More detailed estimate data can be found on the Snowflake Inc (SNOW) Forecast page."
+    },
+    {
+      "source_id": "S32",
+      "url": "https://www.3xdataengineering.com/case-studies/ai-accelerated-customer-360-platform-on-snowflake-for-a-multi-channel-retailer",
+      "title": "Customer 360 on Snowflake Case Study",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# AI-Accelerated Customer 360 Platform on Snowflake for a Multi-Channel Retailer ## QUICK FACTS | Industry | Retail (Multi-Channel) | |---|---| | Engagement type | Greenfield Customer 360 platform build | | Source systems | E-commerce, POS, loyalty, marketing, customer service | | Target platform | Snowflake | | Key capabilities | Identity resolution, daily customer activation, governed semantic\u2026",
+      "text": "Customer 360 on Snowflake Case Study\n# AI-Accelerated Customer 360 Platform on Snowflake for a Multi-Channel Retailer\n## QUICK FACTS\n| Industry | Retail (Multi-Channel) |\n|---|---|\n| Engagement type | Greenfield Customer 360 platform build |\n| Source systems | E-commerce, POS, loyalty, marketing, customer service |\n| Target platform | Snowflake |\n| Key capabilities | Identity resolution, daily customer activation, governed semantic layer | [...] \n## APPROACH\n- Source profiling and metadata catalog across e-commerce, POS, loyalty, marketing, and customer service systems\n- AI-driven identity resolution model design grounded in observed customer record patterns across channels\n- Target Customer 360 dimensional model with conformed customer dimension, channel-specific fact tables, and behavioral aggregates [...] \n## IMPLEMENTATION\n### Weeks 1 to 3\nSource profiling and metadata catalog. Identity resolution analysis. Target architecture design.\n\n### Weeks 4 to 6\n\nDimensional model generation. Auto-generated ingestion pipelines for each source channel. Initial identity resolution model deployed.\n\n### Weeks 7 to 11\n\nPipeline refinement. Daily activation orchestration. Semantic layer build with governed metrics."
+    },
+    {
+      "source_id": "S33",
+      "url": "https://recruitslab.com/target-company-explorer/snowflake",
+      "title": "Hiring Snowflake Talent | Target Company Explorer\u2122",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Snowflake ## Org structure and titles that matter Snowflake's product engineering ladder runs from Software Engineer through Staff, Principal, and Distinguished Engineer, with the Distinguished tier reserved for a small number of people who influence the core architecture. Field organization is large relative to engineering headcount: Sales Engineers, Solution Architects, and a Professional\u2026",
+      "text": "Hiring Snowflake Talent | Target Company Explorer\u2122\n# Snowflake\n## Org structure and titles that matter\nSnowflake's product engineering ladder runs from Software Engineer through Staff, Principal, and Distinguished Engineer, with the Distinguished tier reserved for a small number of people who influence the core architecture. Field organization is large relative to engineering headcount: Sales Engineers, Solution Architects, and a Professional Services/Customer Success arm supporting large data-platform migrations. [...] \n## Compensation posture\n| Level / Function | Typical total comp range | Equity form | Notes |\n|---|---|---|---|\n| Senior Software Engineer | $260K-$380K | RSUs (public company) | RSU value has been volatile with Snowflake's stock price; candidates often discount face-value grants. |\n| Staff/Principal Engineer | $380K-$560K | RSUs | Distinguished Engineer track pays materially above Principal but has very few seats. | [...] \n## Recruiting out of Snowflake\nSnowflake employees engage with outside recruiters most often around two moments: a stock-price-driven reevaluation of RSU value versus a competing cash-heavier offer, and disillusionment when a reorg moves them off a team they joined for. AI/Cortex engineers are currently the most sought-after and the hardest to close, since Snowflake has invested visibly in keeping them with focused mission framing internally."
+    },
+    {
+      "source_id": "S34",
+      "url": "https://www.cofounderbase.com/companies/snowflake",
+      "title": "Snowflake Growth Case Study \u00b7 Cofounderbase",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Snowflake Growth Case Study ## Operating model B2B ## Executive summary Snowflake's instructive growth mechanism was that cloud partnerships and consumption-based adoption supported enterprise expansion. The transferable lesson is to connect distribution to a real product or market action rather than treating acquisition as a detached campaign. * Snowflake connected partnerships to customer\u2026",
+      "text": "Snowflake Growth Case Study \u00b7 Cofounderbase\n# Snowflake Growth Case Study\n## Operating model\nB2B\n\n## Executive summary\n\nSnowflake's instructive growth mechanism was that cloud partnerships and consumption-based adoption supported enterprise expansion. The transferable lesson is to connect distribution to a real product or market action rather than treating acquisition as a detached campaign.\n* Snowflake connected partnerships to customer outcome, so distribution reinforced the value proposition.\n* The sales-led motion concentrated effort around a repeatable customer behavior. [...] \n\n## Background\nSnowflake operates in Cloud data platform within Developer Tools, serving enterprise customers across Global. Its case is useful because cloud partnerships and consumption-based adoption supported enterprise expansion.\n## Growth timeline\n1. 1\nFoundation\n\n   ### A focused market entry\n\n   Snowflake established a product around a recognizable cloud data platform need.(#source-snowflake-history)\n2. 2 [...] \n## Initial constraints\n* Earning attention in a competitive cloud data platform market.\n* Making the first useful outcome clear enough for enterprise customers to repeat.\n## Growth strategies\n\nprimary \u00b7 Documented mechanism\n\n### Make the wedge legible\n\nSnowflake centered its story on a concrete cloud data platform job, reducing the explanation required before trial.(#source-snowflake-official)\n\nprimary \u00b7 Documented mechanism"
+    },
+    {
+      "source_id": "S35",
+      "url": "https://talentgrub.com/case-study-transforming-data-management-in-retail-with-snowflake",
+      "title": "Case Study: Transforming Data Management in Retail with Snowflake - TalentGrub \u2013 Cloud, Data, AI and ML Talent Solutions",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Introduction In today\u2019s data-driven world, the retail industry faces immense challenges in managing and analyzing vast amounts of data. To stay competitive, retailers need robust solutions that enable seamless data integration, real-time analytics, and scalable storage. This case study explores how Snowflake, a cloud-based data warehousing platform, revolutionized data management for a leading\u2026",
+      "text": "Case Study: Transforming Data Management in Retail with Snowflake - TalentGrub \u2013 Cloud, Data, AI and ML Talent Solutions\n# Introduction\nIn today\u2019s data-driven world, the retail industry faces immense challenges in managing and analyzing vast amounts of data. To stay competitive, retailers need robust solutions that enable seamless data integration, real-time analytics, and scalable storage. This case study explores how Snowflake, a cloud-based data warehousing platform, revolutionized data management for a leading retail company."
+    },
+    {
+      "source_id": "S36",
+      "url": "https://www.projectpractical.com/snowflake-marketing-strategy",
+      "title": "Snowflake Marketing Strategy 2025: A Case Study | ProjectPractical.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Case Studies of Successful Snowflake Marketing Strategies One notable case study is the campaign launched by XYZ Corporation, a leading retail brand. In their Snowflake Marketing Strategy, XYZ Corporation utilized personalized marketing techniques to create a tailored experience for each customer. By analyzing customer data and preferences, they developed highly targeted campaigns that\u2026",
+      "text": "Snowflake Marketing Strategy 2025: A Case Study | ProjectPractical.com\n# Case Studies of Successful Snowflake Marketing Strategies\nOne notable case study is the campaign launched by XYZ Corporation, a leading retail brand. In their Snowflake Marketing Strategy, XYZ Corporation utilized personalized marketing techniques to create a tailored experience for each customer. By analyzing customer data and preferences, they developed highly targeted campaigns that resonated with their audience. This approach resulted in a 40% increase in customer engagement and a 15% boost in conversion rates. [...] \n## Case Study 1: XYZ Corporation\nXYZ Corporation, a retail brand specializing in fashion and accessories, implemented a Snowflake Marketing Strategy to revitalize their marketing efforts and enhance customer engagement. Through meticulous data analysis and segmentation, XYZ Corporation gained insights into their customers\u2019 preferences, enabling them to deliver personalized content and offers. [...] The success of XYZ Corporation\u2019s Snowflake Marketing Strategy can be attributed to their commitment to understanding their customers\u2019 needs and preferences. By implementing personalized marketing techniques and unique strategies, XYZ Corporation demonstrated the power of the Snowflake Marketing Strategy."
+    },
+    {
+      "source_id": "S37",
+      "url": "https://www.techtarget.com/searchDataManagement/news/366632860/Snowflake-Palantir-team-to-simplify-AI-insight-generation",
+      "title": "Snowflake, Palantir team to simplify AI, insight generation | TechTarget",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "\"This partnership is a win-win,\" he said. \"Palantir gets a scalable data backbone, and Snowflake gains a front-row seat in some of the world's most mission-critical AI deployments. It's not just about data storage but increasingly operationalizing data to decisions, as well as ensuring insights are available across the enterprise.\" [...] # Improved interoperability > This partnership is a\u2026",
+      "text": "Snowflake, Palantir team to simplify AI, insight generation | TechTarget\n\"This partnership is a win-win,\" he said. \"Palantir gets a scalable data backbone, and Snowflake gains a front-row seat in some of the world's most mission-critical AI deployments. It's not just about data storage but increasingly operationalizing data to decisions, as well as ensuring insights are available across the enterprise.\" [...] \n# Improved interoperability\n> This partnership is a win-win. Palantir gets a scalable data backbone, and Snowflake gains a front-row seat in some of the world's most mission-critical AI deployments. It's not just about data storage but increasingly operationalizing data to decisions.\n> \n> Michael Ni\n> \n> Analyst, Constellation Research [...] \n# Next steps\n\"Both Palantir and Snowflake are driven by providing value to our customers, and our partnership will remain aligned to that goal,\" Avanes said.\n\nNi noted that the partnership shows how Snowflake can expand beyond being a platform for managing data and developing AI to being one where decisions are made.\n\nFurther partnerships could similarly extend Snowflake's capabilities, he added."
+    },
+    {
+      "source_id": "S38",
+      "url": "https://finance.yahoo.com/news/citi-cuts-snowflake-snow-price-122452309.html",
+      "title": "Citi Cuts Snowflake (SNOW) Price Target to $270 but Maintains Buy Rating",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Citi Cuts Snowflake (SNOW) Price Target to $270 but Maintains Buy Rating The partnership also enables access to AI agents across deployments on Amazon Web Services, Microsoft Azure, and Google Cloud Platform. This strategic collaboration enhances Snowflake's AI ecosystem integration, strengthens its competitive differentiation, and supports incremental workload expansion on its platform. As AI\u2026",
+      "text": "Citi Cuts Snowflake (SNOW) Price Target to $270 but Maintains Buy Rating\n# Citi Cuts Snowflake (SNOW) Price Target to $270 but Maintains Buy Rating\nThe partnership also enables access to AI agents across deployments on Amazon Web Services, Microsoft Azure, and Google Cloud Platform. This strategic collaboration enhances Snowflake's AI ecosystem integration, strengthens its competitive differentiation, and supports incremental workload expansion on its platform. As AI adoption accelerates, Snowflake's expanding partnerships and durable consumption model position it for sustained revenue growth and long-term value creation."
+    },
+    {
+      "source_id": "S39",
+      "url": "https://www.investing.com/news/company-news/snowflake-partners-with-la28-and-team-usa-for-data-collaboration-93CH-4065179",
+      "title": "Snowflake partners with LA28 and Team USA for data collaboration By Investing.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Citi analysts have raised their price target for Snowflake shares to $245, maintaining a Buy rating, and highlighted the company\u2019s significant increase in bookings, including two $100 million deals in the financial services sector. Macquarie also increased its price target to $190, noting a 26% year-over-year increase in product revenue, which surpassed the company\u2019s guidance. [...] TD Cowen\u2026",
+      "text": "Snowflake partners with LA28 and Team USA for data collaboration By Investing.com\nCiti analysts have raised their price target for Snowflake shares to $245, maintaining a Buy rating, and highlighted the company\u2019s significant increase in bookings, including two $100 million deals in the financial services sector. Macquarie also increased its price target to $190, noting a 26% year-over-year increase in product revenue, which surpassed the company\u2019s guidance. [...] TD Cowen adjusted its price target to $230, emphasizing Snowflake\u2019s robust product growth and effective go-to-market strategies. RBC Capital Markets raised its target to $236, citing product revenue growth that exceeded expectations and an optimistic outlook for the fiscal year. Truist Securities lifted its target to $235, maintaining a Buy rating, and expressed confidence in Snowflake\u2019s strategic positioning in the AI sector."
+    },
+    {
+      "source_id": "S40",
+      "url": "https://www.investing.com/news/analyst-ratings/snowflake-stock-price-target-raised-to-325-by-citizens-on-strong-revenue-outlook-93CH-4312502",
+      "title": "Snowflake stock price target raised to $325 by Citizens on strong revenue outlook By Investing.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Additionally, Snowflake has entered into a strategic partnership with Palantir, integrating their AI platforms to improve data pipelines and AI applications. This collaboration is expected to benefit both commercial and public sector customers. Another strategic partnership was announced with Cognite to enhance industrial data sharing, aiming for real-time data flow between their platforms.",
+      "text": "Snowflake stock price target raised to $325 by Citizens on strong revenue outlook By Investing.com\nAdditionally, Snowflake has entered into a strategic partnership with Palantir, integrating their AI platforms to improve data pipelines and AI applications. This collaboration is expected to benefit both commercial and public sector customers. Another strategic partnership was announced with Cognite to enhance industrial data sharing, aiming for real-time data flow between their platforms."
+    },
+    {
+      "source_id": "S41",
+      "url": "https://www.investing.com/news/company-news/snowflake-and-openai-ink-200-million-partnership-for-enterprise-ai-93CH-4479192",
+      "title": "Snowflake and OpenAI ink $200 million partnership for enterprise AI By Investing.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "BOZEMAN - Snowflake Inc. (NYSE:SNOW) and OpenAI announced Monday a $200 million multi-year partnership agreement to integrate OpenAI\u2019s models directly into Snowflake\u2019s platform for enterprise customers. The deal comes as Snowflake, with a market capitalization of approximately $65.7 billion, continues to focus on growth despite not being profitable over the last twelve months according to\u2026",
+      "text": "Snowflake and OpenAI ink $200 million partnership for enterprise AI By Investing.com\nBOZEMAN - Snowflake Inc. (NYSE:SNOW) and OpenAI announced Monday a $200 million multi-year partnership agreement to integrate OpenAI\u2019s models directly into Snowflake\u2019s platform for enterprise customers. The deal comes as Snowflake, with a market capitalization of approximately $65.7 billion, continues to focus on growth despite not being profitable over the last twelve months according to InvestingPro data. [...] In terms of analyst activity, DA Davidson has reiterated its Buy rating for Snowflake with a $300 price target, emphasizing the company\u2019s ability to navigate current market challenges. Morgan Stanley also maintained an Overweight rating, citing strong demand trends despite investor concerns about future revenue projections. Conversely, Barclays downgraded Snowflake to Equalweight, adjusting its price target to $250 due to perceived limited upside."
+    },
+    {
+      "source_id": "S42",
+      "url": "https://matrixbcg.com/blogs/target-market/snowflake",
+      "title": "What is Customer Demographics and Target Market of Snowflake Company? \u2013 GrowthShareMatrix.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# What is Customer Demographics and Target Market of Snowflake Company? ## Who uses Snowflake and why does it matter? What is Customer Demographics and Target Market of Snowflake Company? Snowflake\u2019s customers range from technical engineering teams to C-suite decision-makers across finance, healthcare, retail, and adtech; over 10,000 customers incl. nearly 750 Forbes Global 2000 firms. Learn\u2026",
+      "text": "What is Customer Demographics and Target Market of Snowflake Company? \u2013 GrowthShareMatrix.com\n# What is Customer Demographics and Target Market of Snowflake Company?\n## Who uses Snowflake and why does it matter?\nWhat is Customer Demographics and Target Market of Snowflake Company?\n\nSnowflake\u2019s customers range from technical engineering teams to C-suite decision-makers across finance, healthcare, retail, and adtech; over 10,000 customers incl. nearly 750 Forbes Global 2000 firms. Learn more via Snowflake Porter's Five Forces Analysis. [...] \n## Who Are Snowflake\u2019s Main Customers?\nIcon Financial Services & Healthcare\n\nFastest-growing verticals using Snowflake for real-time fraud detection, regulatory reporting, clinical data analytics, and population health management.\n\nIcon Retail & C-Store Chains\n\nRetail giants use Snowflake to optimize supply chains and personalization across thousands of global nodes, improving inventory turns and demand forecasting.\n\nIcon Mid-market & High-growth Tech [...] Digital natives\u2014software, fintech, e-commerce\u2014favor instant scalability and OPEX pricing; key drivers of the Snowflake Data Marketplace ecosystem.\n\nSnowflake\u2019s typical user profile centers on technical leadership\u2014CDOs, CIOs, Data Architects\u2014and spans average company sizes from mid-market firms to the largest enterprises, with increasing adoption in public sector and education due to cloud modernization programs.\n\nIcon"
+    },
+    {
+      "source_id": "S43",
+      "url": "https://help.qlik.com/en-US/replicate/November2025/Content/Replicate/Main/Snowflake-Target/Snowflake-target-landing.htm",
+      "title": "Using Snowflake as a target | Qlik Replicate Help",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Using Snowflake as a target Last updated: 2026-12-08 This section describes how to set up and use Snowflake as a target in a replication task. When configuring a task with a Snowflake target endpoint, note the following: - If the Apply Changes task option is enabled and the change processing mode is set to Batch optimized apply, it is recommended to enable the Apply batched changes to multiple\u2026",
+      "text": "Using Snowflake as a target | Qlik Replicate Help\n# Using Snowflake as a target\nLast updated: 2026-12-08\n\nThis section describes how to set up and use Snowflake as a target in a replication task.\n\nWhen configuring a task with a Snowflake target endpoint, note the following:\n- If the\nApply Changes task option is enabled and the change processing mode is set to Batch optimized apply, it is recommended to enable the Apply batched changes to multiple tables concurrently option in the Change Processing Tuning tab.\n\n<!--THE END-->"
+    },
+    {
+      "source_id": "S44",
+      "url": "https://help.qlik.com/en-US/replicate/May2026/Content/Replicate/Main/Snowflake-Target/Snowflake-target-landing.htm",
+      "title": "Using Snowflake as a target | Qlik Replicate Help",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Using Snowflake as a target Last updated: 2026-12-02 This section describes how to set up and use Snowflake as a target in a replication task. When configuring a task with a Snowflake target endpoint, note the following: - If the Apply Changes task option is enabled and the change processing mode is set to Batch optimized apply, it is recommended to enable the Apply batched changes to multiple\u2026",
+      "text": "Using Snowflake as a target | Qlik Replicate Help\n# Using Snowflake as a target\nLast updated: 2026-12-02\n\nThis section describes how to set up and use Snowflake as a target in a replication task.\n\nWhen configuring a task with a Snowflake target endpoint, note the following:\n- If the\nApply Changes task option is enabled and the change processing mode is set to Batch optimized apply, it is recommended to enable the Apply batched changes to multiple tables concurrently option in the Change Processing Tuning tab.\n\n<!--THE END-->"
+    },
+    {
+      "source_id": "S45",
+      "url": "https://github.com/MeltanoLabs/target-snowflake",
+      "title": "GitHub - MeltanoLabs/target-snowflake: Singer Target for the Snowflake cloud Data Warehouse \u00b7 GitHub",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "- `target-schema` | Setting | Required | Default | Description | |---|---|---|---| authentication are supported in this mode, and `hard_delete` is not supported. Requires the `snowpipe` extra: `pip install 'meltanolabs-target-snowflake[snowpipe]'` (Python 3.9-3.13 only). `batch_size_rows` has no effect on a streamed stream: the target waits for Snowflake to acknowledge the rows only before it\u2026",
+      "text": "GitHub - MeltanoLabs/target-snowflake: Singer Target for the Snowflake cloud Data Warehouse \u00b7 GitHub\n- `target-schema`\n| Setting | Required | Default | Description |\n|---|---|---|---|\nauthentication are supported in this mode, and `hard_delete` is not supported. Requires the `snowpipe` extra: `pip install 'meltanolabs-target-snowflake[snowpipe]'` (Python 3.9-3.13 only). `batch_size_rows` has no effect on a streamed stream: the target waits for Snowflake to acknowledge the rows only before it emits a `STATE` message. Snowflake makes acknowledged rows queryable some seconds later, and a row can [...] \nA full list of supported settings and capabilities is available by running: `target-snowflake --about`\n\nThis target has an interactive feature that will help you get a Snowflake account initialized with everything needed to get started loading data.\n- User\n- Role\n- Warehouse\n- Database\n- Proper grants [...] \nRun the following command to get started with the interactive CLI. Note - the CLI will print the SQL queries it is planning to run and confirm with you before it makes any changes.\n\n`uv run target-snowflake --initialize # Alternatively using Meltano CLI meltano invoke target-snowflake --initialize`\n\nThe CLI also has a \"dry run\" mode that will print the queries without executing them.\n\nCheck out the demo of this on YouTube."
+    },
+    {
+      "source_id": "S46",
+      "url": "https://www.casestudies.com/company/uberflip/case-study/how-snowflake-increased-their-deal-size-by-3x-with-abm",
+      "title": "Case Study: Snowflake achieves 3x larger deal sizes with Uberflip | CaseStudies.com",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Case Study: Snowflake achieves 3x larger deal sizes with Uberflip ## How Snowflake increased their deal size by 3x with ABM Snowflake, the cloud data platform, wanted to create more personalized account-based marketing experiences and better educate target buyers, but needed a way to scale tailored content for specific accounts, groups, and decision-makers. By using Uberflip\u2019s sales enablement\u2026",
+      "text": "Case Study: Snowflake achieves 3x larger deal sizes with Uberflip | CaseStudies.com\n# Case Study: Snowflake achieves 3x larger deal sizes with Uberflip\n## How Snowflake increased their deal size by 3x with ABM\nSnowflake, the cloud data platform, wanted to create more personalized account-based marketing experiences and better educate target buyers, but needed a way to scale tailored content for specific accounts, groups, and decision-makers. By using Uberflip\u2019s sales enablement tools and personalized content streams, Snowflake aimed to improve engagement, increase content consumption, and support its ABM efforts. [...] Uberflip helped Snowflake quickly build customized content experiences and integrate audience signals like intent and behavioral data. The results were strong: Snowflake engaged 100% of its 1,500 target accounts, identified 300 accounts driving over half of content consumption, and saw higher engagement and click-through rates, with conversion rates improving across the funnel. Snowflake also increased deal size by 3x and successfully won a top target account that had shown no prior traction."
+    },
+    {
+      "source_id": "S47",
+      "url": "http://www.opensense.com/case-studies/how-snowflake-scaled-its-complex-abm-program-with-opensense-rollworks",
+      "title": "Snowflake | Case Study | Opensense",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# How Snowflake Scaled its Complex ABM Program with Opensense + RollWorks ## Problem The marketing team at Snowflake was heavily invested in a complex ABM strategy with a goal to drive high-impact, multi-touch marketing initiatives into top-tier accounts. The team responsible for developing and launching thousands of personalized campaigns across their target accounts do so in a hyper-relevant\u2026",
+      "text": "Snowflake | Case Study | Opensense\n# How Snowflake Scaled its Complex ABM Program with Opensense + RollWorks\n## Problem\nThe marketing team at Snowflake was heavily invested in a complex ABM strategy with a goal to drive high-impact, multi-touch marketing initiatives into top-tier accounts. The team responsible for developing and launching thousands of personalized campaigns across their target accounts do so in a hyper-relevant approach, \u201cdelivering the most impactful message to the right people at the right time,\u201c says Hillary Carpio, Director of Account-Based Marketing. [...] \n## Results\nGoal: Post-event engagement and interest  \nTarget: Department and customers   \nTotal delivered: 66,296 Banners  \nTotal Impressions: 141,054 CTR: 6.9%\n\n\u200dGoal: Snowflake Data Cloud World Tour Event Registrations Target: Department + Regional Targeting   \nTotal delivered: 142,744  \nTotal Impressions: 287,713  \nCTR: 4.82%\n\nAccording to Rosa, \"Opensense can be as successful as you are willing to make it. The sky is the limit. You can achieve much more than you imagine if you are creative and agile. [...] By targeting specific accounts and using custom banners, you can deliver a more personalized and effective message that speaks directly to the needs of each decision-maker.  \n  \nScale your ABM program by leveraging employee email as an ABM channel and take your account-based marketing strategy to new levels. And with Opensense and RollWorks, marketing teams can orchestrate unified messaging with targeted prospects across digital display advertising and employee email campaigns."
+    },
+    {
+      "source_id": "S48",
+      "url": "https://augmentedsystems.com.au/case-studies/data-migration-from-technologyone-to-snowflake-for-NDIS-client",
+      "title": "TechnologyOne to Snowflake Data Migration Case Study | Augmented Systems",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Historical Data Migration from TechnologyOne to Snowflake for an Australian Disability Services Provider ## About This Project To achieve this,they engaged Augmented Systems to design and deliver an automated migration solution that securely transferred historical data into Snowflake while maintaining data integrity and document accessibility. ### Project Snapshot Industry Healthcare Legacy\u2026",
+      "text": "TechnologyOne to Snowflake Data Migration Case Study | Augmented Systems\n# Historical Data Migration from TechnologyOne to Snowflake for an Australian Disability Services Provider\n## About This Project\nTo achieve this,they engaged Augmented Systems to design and deliver an automated migration solution that securely transferred historical data into Snowflake while maintaining data integrity and document accessibility.\n\n### Project Snapshot\n\nIndustry\n\nHealthcare\n\nLegacy Platform\n\nTechnologyOne\n\nTarget Platform\n\nSnowflake\n\nCore Stack\n\nSnowflake, Python - Selenium, Azure Blob Storage, TechnologyOne [...] \n## Technology Stack\n### Snowflake \u2014 TARGET REPOSITORY\n  \n  Snowflake served as the central repository for historical business information, providing secure, scalable and long-term access to structured data, metadata, and supporting documents afterthe legacy platform was retired.\n- 02"
+    },
+    {
+      "source_id": "S49",
+      "url": "https://www.anlagedigital.com/case-studies/enterprise-snowflake-data-platform",
+      "title": "Enterprise Snowflake Data Warehouse and Lakehouse Case Study | Case Studies | Anlage Digital",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Data was spread across systems, teams and reporting environments, making enterprise analytics difficult to scale. ## What the business needed ## We designed and implemented an enterprise Snowflake platform around governed data products, reusable models and scalable workloads. The program combined data engineering, architecture, migration and governance to create a common platform instead of\u2026",
+      "text": "Enterprise Snowflake Data Warehouse and Lakehouse Case Study | Case Studies | Anlage Digital\n# Data was spread across systems, teams and reporting environments, making enterprise analytics difficult to scale.\n## What the business needed\n## We designed and implemented an enterprise Snowflake platform around governed data products, reusable models and scalable workloads.\n\nThe program combined data engineering, architecture, migration and governance to create a common platform instead of adding another isolated data environment.\n\n### Enterprise Snowflake implementation approach\n\nThe target platform was designed to support both structured warehouse workloads and broader lakehouse style data use cases. [...] The target platform was designed to support both structured warehouse workloads and broader lakehouse style data use cases.\n- Created reusable data products for finance, operations, customer and management analytics.\n- Introduced role based access, masking, data classification, lineage and quality controls.\n- Established monitoring for pipeline health, query performance and platform consumption. [...] \nSource and workload assessmentProfiled data sources, volumes, refresh patterns, dependencies and business criticality before platform design.\n\nTarget data architectureDefined ingestion, storage, transformation, data product and consumption patterns for enterprise scale.\n\nData engineering foundationBuilt reusable ingestion and transformation frameworks to reduce repeated development across domains."
+    },
+    {
+      "source_id": "S50",
+      "url": "https://docs.aws.amazon.com/glue/latest/dg/creating-snowflake-target-node.html",
+      "title": "Creating a Snowflake target node - AWS Glue",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Creating a Snowflake target node ## Adding a Snowflake data target ###### To create a Snowflake target node: 1. Choose an existing Snowflake table as the target, or enter a new table name. 2. When you use the Data target - Snowflake target node, you can choose from the following options: [...] - APPEND \u2013 If a table already exists, dump all the new data into the table as an insert. If the table\u2026",
+      "text": "Creating a Snowflake target node - AWS Glue\n# Creating a Snowflake target node\n## Adding a Snowflake data target\n###### To create a Snowflake target node:\n1. Choose an existing Snowflake table as the target, or enter a new table name.\n2. When you use the\nData target - Snowflake target node, you can choose from the following options: [...] - APPEND \u2013 If a table already exists, dump all the new data into the table as an insert. If the table doesn't exist, create it and then insert all new data.\n   - MERGE \u2013 AWS Glue will update or append data to your target table based on the conditions you specify.\nChoose options:\n     - Choose keys and simple actions \u2013 choose the columns to be used as matching keys between the source data and your target data set.\nSpecify the following options when matched: [...] - Update record in your target data set with data from source.\n       - Delete record in your target data set.\nSpecify the following options when not matched:\n       - Insert source data as a new row into your target data set.\n       - Do nothing.\n     - Enter custom MERGE statement \u2013 You can then choose Validate Merge statement to verify that the statement is valid or invalid."
+    },
+    {
+      "source_id": "S51",
+      "url": "https://docs.aws.amazon.com/glue/latest/webapi/API_SnowflakeTarget.html",
+      "title": "SnowflakeTarget - AWS Glue",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# SnowflakeTarget Specifies a Snowflake target. ## Contents Data Specifies the data of the Snowflake target node. Type: SnowflakeNodeData object Required: Yes Name The name of the Snowflake target. Type: String Pattern: `([^\\r\\n])*` Required: Yes Inputs The nodes that are inputs to the data target. Type: Array of strings Array Members: Fixed number of 1 item. Pattern: `[A-Za-z0-9_-]*` Required: No",
+      "text": "SnowflakeTarget - AWS Glue\n# SnowflakeTarget\nSpecifies a Snowflake target.\n\n## Contents\n\nData\n\nSpecifies the data of the Snowflake target node.\n\nType:\n\nSnowflakeNodeData object\n\nRequired: Yes\n\nName\n\nThe name of the Snowflake target.\n\nType: String\n\nPattern:\n\n`([^\\r\\n])*`\n\nRequired: Yes\n\nInputs\n\nThe nodes that are inputs to the data target.\n\nType: Array of strings\n\nArray Members: Fixed number of 1 item.\n\nPattern:\n\n`[A-Za-z0-9_-]*`\n\nRequired: No"
+    },
+    {
+      "source_id": "S52",
+      "url": "https://docs.informatica.com/integration-cloud/data-integration-connectors/current-version/snowflake-data-cloud-connector/part-2--data-integration-with-snowflake-data-cloud-connector/targets-for-snowflake-data-cloud/target-properties-for-snowflake-data-cloud.html",
+      "title": "Target properties for Snowflake Data Cloud",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "option. When the task runs, it uses the parameters from the file that you specify in the task advanced session properties. Object The target object for the task. Select the target object. You can either select an existing table or create a new table. You can write data by selecting an existing table or creating a new table in the target by using the Create New at Runtime option. Ensure that the\u2026",
+      "text": "Target properties for Snowflake Data Cloud\noption. When the task runs, it uses the parameters from the file that you specify in the task advanced session properties.\n\nObject\n\nThe target object for the task. Select the target object.\n\nYou can either select an existing table or create a new table. You can write data by selecting an existing table or creating a new table in the target by using the\n\nCreate New at Runtime\n\noption.\n\nEnsure that the maximum length of the target table name doesn't exceed 248 characters.\n\nCreate New at Runtime [...] Creates a target table at run time based on the object name, table type, and path you specify.\n\nFor more information about the properties you can configure when you create target at run time, see Specify a target.\n\nYou can edit the metadata of the source fields before you create the target.\n\nOperation\n\nThe target operation.\n\nSelect Insert, Update, Upsert, Delete, or Data Driven.\n\nTo perform an upsert operation, you need to set the target advanced property\n\nUpdate Mode\n\nto\n\nUpdate Else Insert [...] After the agent uploads the specified number of local staging files to the Snowflake user stage, Snowflake unloads the data to the target table.\n\nFor more information on configuring the number of local staging files, see Configuring the batch size and the number of local staging files.\n\nTruncate Target Table\n\nTruncates the database target table before inserting new rows. Select one of the following options:\n\nDefault is false.\n\nAdditional Write Runtime Parameters"
+    },
+    {
+      "source_id": "S53",
+      "url": "https://github.com/meltanolabs/target-snowflake",
+      "title": "GitHub - MeltanoLabs/target-snowflake: Singer Target for the Snowflake cloud Data Warehouse \u00b7 GitHub",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "- `target-schema` | Setting | Required | Default | Description | |---|---|---|---| | ingestion\\_method | False | file\\_staging | How records are loaded into Snowflake. 'file\\_staging' (default) stages local batch files and loads them with COPY INTO/MERGE INTO, per `load_method`; this requires a running warehouse. 'snowpipe\\_streaming' ingests rows directly via the Snowpipe Streaming API, with no\u2026",
+      "text": "GitHub - MeltanoLabs/target-snowflake: Singer Target for the Snowflake cloud Data Warehouse \u00b7 GitHub\n- `target-schema`\n| Setting | Required | Default | Description |\n|---|---|---|---|\n| ingestion\\_method | False | file\\_staging | How records are loaded into Snowflake. 'file\\_staging' (default) stages local batch files and loads them with COPY INTO/MERGE INTO, per `load_method`; this requires a running warehouse. 'snowpipe\\_streaming' ingests rows directly via the Snowpipe Streaming API, with no warehouse required and billing based on data ingested. Only `load_method: append-only` and key-pair [...] \nauthentication are supported in this mode, and `hard_delete` is not supported. Requires the `snowpipe` extra: `pip install 'meltanolabs-target-snowflake[snowpipe]'` (Python 3.9-3.13 only). `batch_size_rows` has no effect on a streamed stream: the target waits for Snowflake to acknowledge the rows only before it emits a `STATE` message. Snowflake makes acknowledged rows queryable some seconds later, and a row can [...] \nA full list of supported settings and capabilities is available by running: `target-snowflake --about`\n\nThis target has an interactive feature that will help you get a Snowflake account initialized with everything needed to get started loading data.\n- User\n- Role\n- Warehouse\n- Database\n- Proper grants"
+    },
+    {
+      "source_id": "S54",
+      "url": "https://github.com/Monad-Inc/target-snowflake",
+      "title": "GitHub - monad-inc/target-snowflake: Singer.io Target for Snowflake - PipelineWise compatible \u00b7 GitHub",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Singer target that loads data into Snowflake following the Singer spec. This is a PipelineWise compatible target connector. The recommended method of running this target is to use it from PipelineWise. When running it from PipelineWise you don't need to configure this tap with JSON files and most of things are automated. Please check the related documentation at Target Snowflake If you want to\u2026",
+      "text": "GitHub - monad-inc/target-snowflake: Singer.io Target for Snowflake - PipelineWise compatible \u00b7 GitHub\nSinger target that loads data into Snowflake following the Singer spec.\n\nThis is a PipelineWise compatible target connector.\n\nThe recommended method of running this target is to use it from PipelineWise. When running it from PipelineWise you don't need to configure this tap with JSON files and most of things are automated. Please check the related documentation at Target Snowflake\n\nIf you want to run this Singer Target independently please read further. [...] It's reading incoming messages from STDIN and using the properites in `config.json` to upload data into Snowflake.\n\nNote: To avoid version conflicts run `tap` and `targets` in separate virtual environments.\n\nYou need to create a few objects in snowflake in one schema before start using this target.\n1. Create a named file format. This will be used by the MERGE/COPY commands to parse the files correctly from S3. You can use CSV or Parquet file formats. [...] \nFurther details below in the Configuration settings section.\n\nRunning the the target connector requires a `config.json` file. Example with the minimal settings:\n\n`{ \"account\": \"rtxxxxx.eu-central-1\", \"dbname\": \"database_name\", \"user\": \"my_user\", \"password\": \"password\", \"warehouse\": \"my_virtual_warehouse\", \"file_format\": \"snowflake_file_format_object_name\", \"default_target_schema\": \"my_target_schema\" }`\n\nFull list of options in `config.json`:\n\nPropertyTypeRequired?Description"
+    },
+    {
+      "source_id": "S55",
+      "url": "https://researchdossiertargetcompany.com/corporation-leadership",
+      "title": "Target Corporation Leadership Team: Key Best Executives 7",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Corporation Leadership Team: Key Executives and Their Roles Toggle ## Introduction Target Corporation leadership team oversees one of the largest retail businesses in the United States, guiding areas such as merchandising, stores, supply chain, finance, human resources, technology, operations, and customer experience. As of September 2026, Michael Fiddelke serves as Target Corporation\u2019s\u2026",
+      "text": "Target Corporation Leadership Team: Key Best Executives 7\n# Target Corporation Leadership Team: Key Executives and Their Roles\nToggle\n\n## Introduction\n\nTarget Corporation leadership team oversees one of the largest retail businesses in the United States, guiding areas such as merchandising, stores, supply chain, finance, human resources, technology, operations, and customer experience. As of September 2026, Michael Fiddelke serves as Target Corporation\u2019s Chief Executive Officer, while Brian Cornell serves as Executive Chair of the Board. [...] \n## Who Leads Target Corporation?\nThis makes the CEO a central figure when evaluating the direction of the Target Corporation leadership team.\n\n## Target Corporation Leadership Team in 2026\n\nTarget\u2019s official leadership page identifies the company\u2019s senior executives and their current responsibilities. The major members of the executive leadership group include Michael Fiddelke, Adrienne Costanzo, Jeff England, Kiera Fernandez, Melissa Kremer, Jim Lee, Grant McGee, Lisa Roath, Cara Sylvester, Sarah Travis, and Prat Vemana. [...] \n### Jim Lee \u2014 Chief Financial Officer\nHis responsibilities include helping manage financial planning, reporting, capital decisions, and the financial side of Target\u2019s overall strategy.\n\n### Grant McGee \u2014 Chief Legal and Compliance Officer\n\nGrant McGee serves as Executive Vice President and Chief Legal and Compliance Officer.\n\nLegal and compliance leadership helps Target navigate regulatory obligations, corporate governance, contracts, risk, and other legal matters associated with operating a major retailer."
+    },
+    {
+      "source_id": "S56",
+      "url": "https://targetleadership.org",
+      "title": "Leadership Team & Executive Officers | Target Corporation",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Leadership & Team ## Michael Fiddelke Read more about Michael Fiddelke Photo of Adrienne Costanzo ### Adrienne Costanzo Executive Vice President and Chief Stores Officer Go to bio Photo of Jeff England ### Jeff England Executive Vice President and Chief Supply Chain Officer Go to bio Photo of Kiera Fernandez ### Kiera Fernandez Executive Vice President, Chief Community and Stakeholder\u2026",
+      "text": "Leadership Team & Executive Officers | Target Corporation\n# Leadership & Team\n## Michael Fiddelke\nRead more about Michael Fiddelke\n\nPhoto of Adrienne Costanzo\n\n### Adrienne Costanzo\n\nExecutive Vice President and Chief Stores Officer\n\n Go to bio\n\nPhoto of Jeff England\n\n### Jeff England\n\nExecutive Vice President and Chief Supply Chain Officer\n\n Go to bio\n\nPhoto of Kiera Fernandez\n\n### Kiera Fernandez\n\nExecutive Vice President, Chief Community and Stakeholder Engagement Officer, and Target Foundation President\n\n Go to bio\n\nPhoto of Melissa Kremer [...] \n\n### Melissa Kremer\nExecutive Vice President and Chief Human Resources Officer\\\n\n Go to bio\n\nPhoto of Jim Lee\n\n### Jim Lee\n\nExecutive Vice President and Chief Financial Officer\\\n\n Go to bio\n\nPhoto of Grant McGee\n\n### Grant McGee\n\nExecutive Vice President and Chief Legal and Compliance Officer\\\n\n Go to bio\n\nPhoto of Lisa Roath\n\n### Lisa Roath\n\nExecutive Vice President and Chief Operating Officer\\\n\n Go to bio\n\nPhoto of Cara Sylvester [...] \n\n### Cara Sylvester\nExecutive Vice President and Chief Merchandising Officer\\\n\n Go to bio\n\nPhoto of Sarah Travis\n\n### Sarah Travis\n\nExecutive Vice President and Chief Digital and Revenue Officer\n\n Go to bio\n\nPhoto of Prat Vemana\n\n### Prat Vemana\n\nExecutive Vice President and Chief Information and Product Officer\\\n\n Go to bio\n\nPhoto of Mark Weinstein\n\n### Mark Weinstein\n\nExecutive Vice President and Chief Marketing and Guest Experience Officer\\\n\n Go to bio"
+    },
+    {
+      "source_id": "S57",
+      "url": "https://massmarketretailers.com/target-makes-updates-to-its-leadership-team",
+      "title": "Target makes updates to its leadership team",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Target also promoted Brett Craig to executive vice president and chief information officer and Matt Zabel to executive vice president and general counsel. Arthur Valdez, Target\u2019s executive vice president and chief supply chain and logistics officer, also will join Target\u2019s leadership team, and Christina Hennington, Target\u2019s executive vice president and chief growth officer, will assume\u2026",
+      "text": "Target makes updates to its leadership team\nTarget also promoted Brett Craig to executive vice president and chief information officer and Matt Zabel to executive vice president and general counsel. Arthur Valdez, Target\u2019s executive vice president and chief supply chain and logistics officer, also will join Target\u2019s leadership team, and Christina Hennington, Target\u2019s executive vice president and chief growth officer, will assume responsibility for Target in India."
+    },
+    {
+      "source_id": "S58",
+      "url": "https://theproducenews.com/headlines/target-updates-leadership-team",
+      "title": "Target updates leadership team | Produce News",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target updates leadership team Target Corp. named Christina Hennington, currently chief growth officer, as chief strategy and growth officer and Rick Gomez, currently chief food, essentials and beauty officer, as chief commercial officer, overseeing Target's merchandising business, both effective July 7. Lisa Roath, Target's chief marketing officer, will take on the role of chief merchandising\u2026",
+      "text": "Target updates leadership team | Produce News\n# Target updates leadership team\nTarget Corp. named Christina Hennington, currently chief growth officer, as chief strategy and growth officer and Rick Gomez, currently chief food, essentials and beauty officer, as chief commercial officer, overseeing Target's merchandising business, both effective July 7. Lisa Roath, Target's chief marketing officer, will take on the role of chief merchandising officer of food, essentials and beauty in early 2025."
+    },
+    {
+      "source_id": "S59",
+      "url": "https://www.stocktitan.net/news/TGT/target-announces-updates-to-leadership-c49ykf8mtsij.html",
+      "title": "Target Announces Updates to Leadership Team | TGT Stock News",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target Announces Updates to Leadership Team ## Summary Christina Hennington, currently chief growth officer, will become chief strategy and growth officer, and Rick Gomez, currently chief food, essentials and beauty officer, will become chief commercial officer. Lisa Roath, Target's chief marketing officer, will transition to chief merchandising officer of food, essentials, and beauty in early\u2026",
+      "text": "Target Announces Updates to Leadership Team | TGT Stock News\n# Target Announces Updates to Leadership Team\n## Summary\nChristina Hennington, currently chief growth officer, will become chief strategy and growth officer, and Rick Gomez, currently chief food, essentials and beauty officer, will become chief commercial officer. Lisa Roath, Target's chief marketing officer, will transition to chief merchandising officer of food, essentials, and beauty in early 2025. An external search for the next chief marketing officer is underway. [...] These changes aim to sustain profitable growth and leverage technology and generative AI to enhance operations. Hennington has a proven track record, contributing over $30 billion in growth. Gomez will oversee Target's merchandising business, focusing on speed and agility. Roath will continue to lead marketing campaigns until her transition.\n\nBalance of points\n\nPositive Negative [...] \n\n### Positive\n- Christina Hennington's leadership contributed over $30 billion in growth.\n- Rick Gomez to have full oversight of Target's diverse merchandising business.\n- Hennington and Gomez bring extensive experience and proven success.\n- Focus on leveraging technology and generative AI for modernization.\n### Negative\n- Potential disruption during the transition period until new roles are fully assumed."
+    },
+    {
+      "source_id": "S60",
+      "url": "https://derrick-app.com/company/target/executives",
+      "title": "Target executive team & leadership",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Target executive team & leadership Visit target.com Target's executive team includes 10 tracked leaders as of 2026-10-05, led by Michael Fiddelke (Chief Executive Officer). The org chart, per-leader profiles and full leadership list are below. ## Target executive team overview Target has 10 tracked executives leading key functions including company strategy and operations, financial strategy,\u2026",
+      "text": "Target executive team & leadership\n# Target executive team & leadership\nVisit target.com\n\nTarget's executive team includes 10 tracked leaders as of 2026-10-05, led by Michael Fiddelke (Chief Executive Officer). The org chart, per-leader profiles and full leadership list are below.\n\n## Target executive team overview\n\nTarget has 10 tracked executives leading key functions including company strategy and operations, financial strategy, day-to-day operations, marketing (as of 2026-10-05). [...] \n## Leadership team\n| Leader | Location |  | Profile |\n|---|---|---|---|\n| MFMichael FiddelkeChief Executive Officer | \u2022\u2022\u2022\u2022@target.com | Profile \u2192 |  |\n| JLJim LeeExecutive Vice President and Chief Financial Officer | \u2022\u2022\u2022\u2022@target.com | Profile \u2192 |  |\n| LRLisa RoathExecutive Vice President and Chief Operating Officer | \u2022\u2022\u2022\u2022@target.com | Profile \u2192 |  | [...] \n| MKMelissa KremerChief Human Resources Officer | \u2022\u2022\u2022\u2022@target.com | Profile \u2192 |  |\n| GMGrant McGeeChief Legal and Compliance Officer | \u2022\u2022\u2022\u2022@target.com | Profile \u2192 |  |\n| STSarah TravisChief Digital and Revenue Officer | \u2022\u2022\u2022\u2022@target.com | Profile \u2192 |  |\n| JEJeff EnglandChief Supply Chain Officer | \u2022\u2022\u2022\u2022@target.com | Profile \u2192 |  |"
+    },
+    {
+      "source_id": "S61",
+      "url": "https://corporate.target.com/about/leadership-team",
+      "title": "Leadership Team & Executive Officers | Target Corporation",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Leadership & Team ## Michael Fiddelke Chief Executive Officer As Chief Executive Officer, Michael Fiddelke leads more than 400,000 team members committed to helping all families discover the joy of everyday life. As part of his strategic vision for the company, he has outlined priorities designed to leverage Target\u2019s unique strengths and drive long-term growth: leading with merchandising\u2026",
+      "text": "Leadership Team & Executive Officers | Target Corporation\n# Leadership & Team\n## Michael Fiddelke\nChief Executive Officer\n\nAs Chief Executive Officer, Michael Fiddelke leads more than 400,000 team members committed to helping all families discover the joy of everyday life. As part of his strategic vision for the company, he has outlined priorities designed to leverage Target\u2019s unique strengths and drive long-term growth: leading with merchandising authority, elevating the guest experience, accelerating technology, and strengthening team and communities. [...] Read more about Michael Fiddelke\n\nPhoto of Adrienne Costanzo Photo of Jeff England Photo of Kiera Fernandez\n\n### Kiera Fernandez\n\nExecutive Vice President, Chief Community and Stakeholder Engagement Officer, and Target Foundation President\n\nGo to bio\n\nPhoto of Melissa Kremer Photo of Jim Lee Photo of Grant McGee Photo of Lisa Roath Photo of Cara Sylvester Photo of Sarah Travis Photo of Prat Vemana Photo of Mark Weinstein"
+    },
+    {
+      "source_id": "S62",
+      "url": "http://corporate.target.com/about/leadership-team",
+      "title": "Leadership Team & Executive Officers | Target Corporation",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Leadership & Team ## Michael Fiddelke Chief Executive Officer As Chief Executive Officer, Michael Fiddelke leads more than 400,000 team members committed to helping all families discover the joy of everyday life. As part of his strategic vision for the company, he has outlined priorities designed to leverage Target\u2019s unique strengths and drive long-term growth: leading with merchandising\u2026",
+      "text": "Leadership Team & Executive Officers | Target Corporation\n# Leadership & Team\n## Michael Fiddelke\nChief Executive Officer\n\nAs Chief Executive Officer, Michael Fiddelke leads more than 400,000 team members committed to helping all families discover the joy of everyday life. As part of his strategic vision for the company, he has outlined priorities designed to leverage Target\u2019s unique strengths and drive long-term growth: leading with merchandising authority, elevating the guest experience, accelerating technology, and strengthening team and communities. [...] Read more about Michael Fiddelke\n\nPhoto of Adrienne Costanzo Photo of Jeff England Photo of Kiera Fernandez\n\n### Kiera Fernandez\n\nExecutive Vice President, Chief Community and Stakeholder Engagement Officer, and Target Foundation President\n\nGo to bio\n\nPhoto of Melissa Kremer Photo of Jim Lee Photo of Grant McGee Photo of Lisa Roath Photo of Cara Sylvester Photo of Sarah Travis Photo of Prat Vemana Photo of Mark Weinstein [...] \\ Denotes an Executive Officer subject to Section 16 of the Securities Exchange Act of 1934.\n\n### Human Capital Management\n\nVisit section\n\n### Media FAQs\n\nFind answers\n\n### Corporate Governance\n\nLearn more\n\n## Get in touch\n\nWe strive to return all of our media inquiries within one business day."
+    },
+    {
+      "source_id": "S63",
+      "url": "https://corporate.target.com/about/purpose-history/leadership",
+      "title": "Leadership Team & Executive Officers | Target Corporation",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Leadership & Team ## Michael Fiddelke Chief Executive Officer As Chief Executive Officer, Michael Fiddelke leads more than 400,000 team members committed to helping all families discover the joy of everyday life. As part of his strategic vision for the company, he has outlined priorities designed to leverage Target\u2019s unique strengths and drive long-term growth: leading with merchandising\u2026",
+      "text": "Leadership Team & Executive Officers | Target Corporation\n# Leadership & Team\n## Michael Fiddelke\nChief Executive Officer\n\nAs Chief Executive Officer, Michael Fiddelke leads more than 400,000 team members committed to helping all families discover the joy of everyday life. As part of his strategic vision for the company, he has outlined priorities designed to leverage Target\u2019s unique strengths and drive long-term growth: leading with merchandising authority, elevating the guest experience, accelerating technology, and strengthening team and communities. [...] Read more about Michael Fiddelke\n\nPhoto of Adrienne Costanzo Photo of Jeff England Photo of Kiera Fernandez\n\n### Kiera Fernandez\n\nExecutive Vice President, Chief Community and Stakeholder Engagement Officer, and Target Foundation President\n\nGo to bio\n\nPhoto of Melissa Kremer Photo of Jim Lee Photo of Grant McGee Photo of Lisa Roath Photo of Cara Sylvester Photo of Sarah Travis Photo of Prat Vemana Photo of Mark Weinstein [...] \\ Denotes an Executive Officer subject to Section 16 of the Securities Exchange Act of 1934.\n\n### Human Capital Management\n\nVisit section\n\n### Media FAQs\n\nFind answers\n\n### Corporate Governance\n\nLearn more\n\n## Get in touch\n\nWe strive to return all of our media inquiries within one business day."
+    },
+    {
+      "source_id": "S64",
+      "url": "https://corporate.target.com/about/leadership-team",
+      "title": "Leadership Team & Executive Officers | Target Corporation",
+      "source_type": "web_page",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Leadership Team & Executive Officers | Target Corporation As Chief Executive Officer, Michael Fiddelke leads more than 400,000 team members committed to helping all families discover the joy of everyday life. As part of his strategic vision for the company, he has outlined priorities designed to leverage Target\u2019s unique strengths and drive long-term growth: leading with merchandising authority, el",
+      "text": "Leadership Team & Executive Officers | Target Corporation\nLeadership & Team\nAs one of the largest U.S. retailers, Target\u00a0operates more than 2,000\u00a0stores and more than 60 supply chain facilities in the country, with more than 400,000 full-time,\u00a0part-time\u00a0and seasonal team members. Together, we make Target\u00a0a great place\u00a0to work and shop \u2014 offering good jobs that make a difference, great people who lift each other up, and countless ways to grow.\nTarget is stronger thanks to our team members\u2019 talent, energy,\u00a0resilience\u00a0and commitment to delivering on our purpose \u2014 which is to help all families discover the joy of everyday life.\nWe invest in our team members by giving them opportunities to grow professionally and take care of themselves,\u00a0each other\u00a0and their families. By encouraging team members to share their unique experiences and perspectives, we build authentic, respectful relationships as we strive to\u00a0accomplish\u00a0more and drive the business.\nWhen we show up together, our collective power helps us \u2014 and our guests \u2014 discover joy,\u00a0thrive\u00a0and grow.\nMichael Fiddelke\nChief Executive Officer*\nAs Chief Executive Officer, Michael Fiddelke leads more than 400,000 team members committed to helping all families discover the joy of everyday life. As part of his strategic vision for the company, he has outlined priorities designed to leverage Target\u2019s unique strengths and drive long-term growth: leading with merchandising authority, elevating the guest experience, accelerating technology, and strengthening team and communities.\nRead more\nabout Michael Fiddelke\nAdrienne Costanzo\nExecutive Vice President and Chief Stores Officer\nGo to bio\nJeff England\nExecutive Vice President and Chief Supply Chain Officer\nGo to bio\nKiera Fernandez\nExecutive Vice President, Chief Community and Stakeholder Engagement Officer, and Target Foundation President\nGo to bio\nMelissa Kremer\nExecutive Vice President and Chief Human Resources Officer*\nGo to bio\nJim Lee\nExecutive Vice President and Chief Financial Officer*\nGo to bio\nGrant McGee\nExecutive Vice President and Chief Legal and Compliance Officer*\nGo to bio\nLisa Roath\nExecutive Vice President and Chief Operating Officer*\nGo to bio\nCara Sylvester\nExecutive Vice President and Chief Merchandising Officer*\nGo to bio\nSarah Travis\nExecutive Vice President and Chief Digital and Revenue Officer\nGo to bio\nPrat Vemana\nExecutive Vice President and Chief Information and Product Officer*\nGo to bio\nMark Weinstein\nExecutive Vice President and Chief Marketing and Guest Experience Officer*\nGo to bio\n* Denotes an Executive Officer subject to Section 16 of the Securities Exchange Act of 1934.\nHuman Capital Management\nAt Target, we drive our business by aiming to create a welcoming and respectful environment for our team, guests, partners and communities through a commitment to inclusion, belonging and opportunity for all.\nVisit section\nMedia FAQs\nFind answers\nCorporate Governance\nLearn more\nGet in touch\nWe strive to return all of our media inquiries within one business day.\nMedia hotline\nEmail us\n+1-612-696-3400\nGuest relations\nVisit Target help\n(opens in a new window)\nInvestor relations\nEmail us\n+1-800-775-3110"
+    },
+    {
+      "source_id": "S65",
+      "url": "https://corporate.target.com/investors/annual/2019-annual-report/for-investors/directors-management",
+      "title": "Directors & Management",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Directors & Management ## Other Senior Officers ### John Conlin Senior Vice President, Target Properties ### Joe Contrucci Senior Vice President, Stores Operations ### Brett Craig Senior Vice President, Merchandising Capabilities ### Paritosh Desai Chief Data and Analytics Officer ### Bill Foudy Senior Vice President and President, Owned Brand Sourcing and Development ### Gena Fox Senior Vice\u2026",
+      "text": "Directors & Management\n# Directors & Management\n## Other Senior Officers\n### John Conlin\nSenior Vice President, Target Properties\n\n### Joe Contrucci\n\nSenior Vice President, Stores Operations\n\n### Brett Craig\n\nSenior Vice President, Merchandising Capabilities\n\n### Paritosh Desai\n\nChief Data and Analytics Officer\n\n### Bill Foudy\n\nSenior Vice President and President, Owned Brand Sourcing and Development\n\n### Gena Fox\n\nSenior Vice President, Merchandising, Apparel and Accessories\n\n### Hari Govind\n\nSenior Vice President, Infrastructure and Operations"
+    },
+    {
+      "source_id": "S66",
+      "url": "https://corporate.target.com/investors/annual/2019-annual-report/for-investors",
+      "title": "Directors & Management",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "# Directors & Management ## Other Senior Officers ### Jeff Burt Senior Vice President, Merchandising, Food & Beverage ### Kelly Caruso Chief Executive Officer, Shipt ### John Conlin Senior Vice President, Target Properties ### Joe Contrucci Senior Vice President, Stores Operations ### Brett Craig Senior Vice President, Merchandising Capabilities ### Paritosh Desai Chief Data and Analytics\u2026",
+      "text": "Directors & Management\n# Directors & Management\n## Other Senior Officers\n### Jeff Burt\nSenior Vice President, Merchandising, Food & Beverage\n\n### Kelly Caruso\n\nChief Executive Officer, Shipt\n\n### John Conlin\n\nSenior Vice President, Target Properties\n\n### Joe Contrucci\n\nSenior Vice President, Stores Operations\n\n### Brett Craig\n\nSenior Vice President, Merchandising Capabilities\n\n### Paritosh Desai\n\nChief Data and Analytics Officer\n\n### Bill Foudy\n\nSenior Vice President and President, Owned Brand Sourcing and Development"
+    },
+    {
+      "source_id": "S67",
+      "url": "https://corporate.target.com/news-features/article/2022/10/prat-vemana",
+      "title": "Get to Know Prat Vemana, Target\u2019s New Chief Digital and Product Officer",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "He held his most recent role at Kaiser Permanente, where he served as senior vice president and chief digital officer and led its enterprise product management and experience teams. During his time at the company, he advanced and accelerated its digital strategy by modernizing its platforms to migrate, deploy and manage applications with greater speed and agility. Prat sat down with A Bullseye\u2026",
+      "text": "Get to Know Prat Vemana, Target\u2019s New Chief Digital and Product Officer\nHe held his most recent role at Kaiser Permanente, where he served as senior vice president and chief digital officer and led its enterprise product management and experience teams. During his time at the company, he advanced and accelerated its digital strategy by modernizing its platforms to migrate, deploy and manage applications with greater speed and agility.\n\nPrat sat down with A Bullseye View to share more about his experience and why he\u2019s excited about Target: [...] \n\n# Welcome to Target, Prat. What drew you to the opportunity of becoming Target\u2019s chief digital and product officer?\nTarget is the gold standard for consumer experience in retail, both online and in its brick-and-mortar stores. I experience this personally. Recently, after placing an online order with Target, I pulled into the parking lot. The app notified me that my order was ready and asked if I wanted to pick up my order using Drive Up. That is amazing customer service. [...] \n### You\u2019ve held leadership positions in a range of industries beyond retail. How will this breadth help you in your new role?\n\nIt has led me to develop flexibility and resilience. I believe in adaptive leadership, meaning that it\u2019s important to focus on organizational culture and what is most important for the customers and communities the company serves, creating an environment where the team can succeed and innovate."
+    },
+    {
+      "source_id": "S68",
+      "url": "https://corporate.target.com/about/purpose-history/leadership/prat-vemana",
+      "title": "Prat Vemana bio | Target Corporation",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Prat is responsible for all aspects of technology at Target, including cybersecurity, data platforms, data science, infrastructure, product engineering, enterprise product teams and user experience. Through his leadership in advancing automation, data, and artificial intelligence (AI), he plays a key role in creating innovative and inspiring experiences for Target\u2019s guests, team members, and\u2026",
+      "text": "Prat Vemana bio | Target Corporation\nPrat is responsible for all aspects of technology at Target, including cybersecurity, data platforms, data science, infrastructure, product engineering, enterprise product teams and user experience. Through his leadership in advancing automation, data, and artificial intelligence (AI), he plays a key role in creating innovative and inspiring experiences for Target\u2019s guests, team members, and vendor partners. [...] Prat joined Target in 2022 from Kaiser Permanente, where he was senior vice president and chief digital officer. In that role, he led the enterprise product management, consumer experience and technology teams, driving the company\u2019s digital strategy and implementing telehealth solutions for on-demand care. Additionally, he led the CTO office and spearheaded enterprise architecture, governance, technology vision and cloud modernization initiatives at Kaiser Permanente."
+    },
+    {
+      "source_id": "S69",
+      "url": "https://corporate.target.com/news-features/article/2022/05/cio-brett-craig",
+      "title": "Talking Shop with Brett Craig, Target\u2019s New Chief Information Officer",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Over the past 14 years, Brett Craig has led teams across Target, including in technology, digital and merchandising. Originally a self-taught programmer, his natural curiosity drives him to explore how technology connects to and shapes the future of retail commerce. In his newest role as our chief information officer (CIO), Brett is excited to use his unique background to guide Target\u2019s\u2026",
+      "text": "Talking Shop with Brett Craig, Target\u2019s New Chief Information Officer\nOver the past 14 years, Brett Craig has led teams across Target, including in technology, digital and merchandising. Originally a self-taught programmer, his natural curiosity drives him to explore how technology connects to and shapes the future of retail commerce. In his newest role as our chief information officer (CIO), Brett is excited to use his unique background to guide Target\u2019s technology strategy and team as he takes the lead from Mike McNamara, who announced his retirement last year. [...] \n# How will technology and data continue to influence the Target shopping experience?\nI believe the future of commerce depends on technology \u2014 and our success depends on the ability to innovate, but also prioritize. At Target, we need to stay focused on what matters most to our guests and business as retail continues to evolve. [...] That means things like enabling more personalized, relevant and seamless experiences for our guests, and creating new features and offerings that will bring even more guests to our stores, Target.com and the Target app. Technology and data are key to elevating our business and guest experience, and I look forward to helping Target tech partner with teams across Target, and with our suppliers, to continue bringing joy into our guest\u2019s lives."
+    },
+    {
+      "source_id": "S70",
+      "url": "https://theorg.com/org/target-rwe/org-chart/rob-sullivan",
+      "title": "Rob Sullivan - Chief Data and Analytics Officer at Target RWE | The Org",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Pricing Target RWE Unverified # Rob Sullivan ### Chief Data and Analytics Officer Contact [...] Rob Sullivan joined Target RWE in 2020 to serve as its Chief Data & Analytics Officer, bringing to the team a great deal of experience in the healthcare industry with prior executive level positions at Symphony Health Solutions, Focus Diagnostics (now part of Quest Diagnostics and Eurofins), and IMS\u2026",
+      "text": "Rob Sullivan - Chief Data and Analytics Officer at Target RWE | The Org\nPricing\n\nTarget RWE\n\nUnverified\n\n# Rob Sullivan\n\n### Chief Data and Analytics Officer\n\nContact [...] Rob Sullivan joined Target RWE in 2020 to serve as its Chief Data & Analytics Officer, bringing to the team a great deal of experience in the healthcare industry with prior executive level positions at Symphony Health Solutions, Focus Diagnostics (now part of Quest Diagnostics and Eurofins), and IMS Health. In addition, Rob has worked in technical and statistical roles with various pharmaceutical companies in the drug development and commercial phases.\n\nLocation\n\nPhiladelphia, United States [...] \n\n## Org chart\nView org chart\n\nView position\n\nNathan Nussbaum\n\nHead Of Data Innovation\n\nAnthony Daniel Perez\n\nSenior Director, Data Science\n\n## Teams\n\nView all teams\n\n### Leadership Team\n\n6 people, 0 jobs\n\n### Research and Development\n\n3 people, 0 jobs\n\n## Offices\n\nView all offices\n\nThis person is not in any offices\n\n## Related people\n\n### Nir Kaldero\n\nNeoris\n\n### Adam Savitz\n\nEnliven\n\n### G. Marc Turner\n\nTexas State University\n\n### Alexandra Castillo\n\nUC Health\n\n### Ian Berke\n\nHarmonyCares"
+    },
+    {
+      "source_id": "S71",
+      "url": "https://www.targetnxt.com/decision-makers-email-list/chief-data-officers-email-list",
+      "title": "CDO Email List | 18K+ Chief Data Officers",
+      "source_type": "search_result",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "04-DEC-2026 # Chief Data Officers Email List Looking to buy a CDO mailing list for your B2B campaigns? TargetNXT helps you reach Chief Data Officers and data leadership professionals involved in AI, analytics, governance, and data-platform decisions. Build a relevant CDO email database using company industry, revenue, employee size, geography, and technology criteria. 18K+TOTAL CONTACTS 11K+USA\u2026",
+      "text": "CDO Email List | 18K+ Chief Data Officers\n04-DEC-2026\n\n# Chief Data Officers Email List\n\nLooking to buy a CDO mailing list for your B2B campaigns? TargetNXT helps you reach Chief Data Officers and data leadership professionals involved in AI, analytics, governance, and data-platform decisions. Build a relevant CDO email database using company industry, revenue, employee size, geography, and technology criteria.\n\n18K+TOTAL CONTACTS\n\n11K+USA CONTACTS\n\n14K+COMPANIES\n\n80+DATA FIELDS [...] \n## CDO, Chief Analytics Officer, and Data Leadership Titles\nTargetNXT accounts for title variations and organizational hierarchies when compiling our Chief Data Officer mailing directory, ensuring no qualified buyer is missed.\n\n### Chief Data Officer (CDO)\n\nTop executive with overall corporate authority for data management, governance, quality, and monetization. [...] \n\n### Chief Data & Analytics Officer (CDAO)\nDual-mandate executive leading both backend data engineering and frontend business intelligence / predictive AI.\n\n### Chief Analytics Officer (CAO)\n\nData leader focused on algorithmic modeling, quantitative intelligence, and machine learning deployments.\n\n### VP Enterprise Data Governance\n\nSenior executive directing data stewardship, regulatory compliance (GDPR/CCPA/BCBS 239), and metadata policy."
+    },
+    {
+      "source_id": "S72",
+      "url": "https://corporate.target.com/about/leadership-team/prat-vemana",
+      "title": "Prat Vemana bio | Target Corporation",
+      "source_type": "web_page",
+      "retrieved_at": "2026-12-10",
+      "published": null,
+      "excerpt": "Prat Vemana is executive vice president, chief information and product officer for Target and a member of its leadership team. He sets the vision for the company\u2019s product and engineering teams, focusing on harnessing technology to drive growth and deliver competitive advantages. Prat is responsible for all aspects of technology at Target, including cybersecurity, data platforms, data science, inf",
+      "text": "Prat Vemana bio | Target Corporation\nPrat Vemana\nExecutive Vice President and Chief Information and Product Officer*\nDownload headshot image\n(opens in a new window)\nPrat's LinkedIn profile\n(opens in a new window)\nPrat Vemana is executive vice president, chief information and product officer for Target and a member of its leadership team. He sets the vision for the company\u2019s product and engineering teams, focusing on harnessing technology to drive growth and deliver competitive advantages. Prat is responsible for all aspects of technology at Target, including cybersecurity, data platforms, data science, infrastructure, product engineering, enterprise product teams and user experience. Through his leadership in advancing automation, data, and artificial intelligence (AI), he plays a key role in creating innovative and inspiring experiences for Target\u2019s guests, team members, and vendor partners.\nIn his prior role as chief digital and product officer, Prat oversaw digital business growth by revamping digital guest experiences, expanding Target\u2019s digital marketplace, Target Plus, and bringing more speed and ease to the company\u2019s digital fulfillment experiences. Additionally, he established industry-leading enterprise product operating model and user experience practices at Target.\nPrat joined Target in 2022 from Kaiser Permanente, where he was senior vice president and chief digital officer. In that role, he led the enterprise product management, consumer experience and technology teams, driving the company\u2019s digital strategy and implementing telehealth solutions for on-demand care. Additionally, he led the CTO office and spearheaded enterprise architecture, governance, technology vision and cloud modernization initiatives at Kaiser Permanente. Prior to joining Kaiser Permanente, Prat held digital leadership positions at The Home Depot and Staples.\nPrat holds a bachelor\u2019s degree in computer science and engineering from the University of Madras and a Master of Business Administration from MIT\u2019s Sloan School of Management. He has served on the board of directors for Frontier Communications.\n* Denotes an Executive Officer subject to Section 16 of the Securities Exchange Act of 1934."
+    }
+  ],
+  "claims": [
+    {
+      "section": "strategy",
+      "text": "Target\u2019s 2026 growth plan lists \"Accelerate technology to help teams move faster and create more personalized, joyful\" experiences as a core priority.",
+      "source_ids": [
+        "S13"
+      ],
+      "status": "confirmed",
+      "quote": "Accelerate technology to help teams move faster and create more personalized, joyful\u2026",
+      "verification": "accepted",
+      "verification_reason": "Quote found in S13 (search snippet only - weaker evidence)."
+    },
+    {
+      "section": "strategy",
+      "text": "Target chose Teradata Vantage on AWS to modernize data analytics and transform supply\u2011chain management, indicating a push for cloud\u2011based data platforms.",
+      "source_ids": [
+        "S07"
+      ],
+      "status": "confirmed",
+      "quote": "Target Chooses Teradata Vantage on AWS to Modernise Data Analytics and Transform Supply Chain Management",
+      "verification": "accepted",
+      "verification_reason": "Quote found in S07 (search snippet only - weaker evidence)."
+    },
+    {
+      "section": "strategy",
+      "text": "Target\u2019s corporate page emphasizes four clear priorities guiding strategic choices aimed at profitable growth through 2026 and beyond.",
+      "source_ids": [
+        "S12"
+      ],
+      "status": "confirmed",
+      "quote": "four clear priorities are guiding strategic choices aimed at delighting guests and driving profitable growth in 2026 and beyond",
+      "verification": "accepted",
+      "verification_reason": "Quote found in S12 (search snippet only - weaker evidence)."
+    },
+    {
+      "section": "signals",
+      "text": "Target is actively hiring Data Engineers in its Tech and AI organization to build and optimize scalable data pipelines and integrate multiple data sources.",
+      "source_ids": [
+        "S24"
+      ],
+      "status": "inferred",
+      "quote": "Data Engineer - Target Tech and AI ... building and optimizing data pipelines, integrating data from multiple sources",
+      "verification": "needs_review",
+      "verification_reason": "Only 43% of key terms found in S24."
+    },
+    {
+      "section": "signals",
+      "text": "Target\u2019s recent press releases highlight a focus on modernizing analytics and supply\u2011chain data, a likely need for unified, governed cloud data platforms.",
+      "source_ids": [
+        "S07",
+        "S13"
+      ],
+      "status": "inferred",
+      "quote": "modernise data analytics and transform supply chain management; accelerate technology\u2026",
+      "verification": "needs_review",
+      "verification_reason": "Only 35% of key terms found in S07."
+    },
+    {
+      "section": "leadership",
+      "text": "Prat Vemana is executive vice president, chief information and product officer for Target and a member of its leadership team. He is responsible for data platforms, data science, infrastructure, and AI.",
+      "source_ids": [
+        "S72"
+      ],
+      "status": "confirmed",
+      "quote": "He is responsible for all aspects of technology at Target, including ... data platforms, data science, infrastructure, ...",
+      "verification": "accepted",
+      "verification_reason": "100% of key terms found in S72."
+    }
+  ],
+  "tool_log": [
+    {
+      "agent": "strategy_agent",
+      "tool": "web_search",
+      "input": "Target corporate about mission strategy",
+      "result": "5 results"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "fetch_page",
+      "input": "https://corporate.target.com",
+      "result": "S06: 1903 chars"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "web_search",
+      "input": "Target data platform cloud analytics 2024 press release",
+      "result": "5 results"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "fetch_page",
+      "input": "https://corporate.target.com/our-story/strategic-priorities",
+      "result": "error: HTTPStatusError"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "web_search",
+      "input": "Target strategic priorities 2026",
+      "result": "5 results"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "sec_filings",
+      "input": "Target Corporation",
+      "result": "not a SEC filer"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "web_search",
+      "input": "Target chief data officer",
+      "result": "5 results"
+    },
+    {
+      "agent": "strategy_agent",
+      "tool": "web_search",
+      "input": "Target data engineer job posting",
+      "result": "5 results"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "web_search",
+      "input": "Target Snowflake",
+      "result": "5 results"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "web_search",
+      "input": "Target corporation Snowflake case study",
+      "result": "5 results"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "web_search",
+      "input": "Target corporation Snowflake partnership",
+      "result": "5 results"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "web_search",
+      "input": "Target uses Snowflake",
+      "result": "5 results"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "web_search",
+      "input": "Target corporation Snowflake partnership",
+      "result": "5 results"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "web_search",
+      "input": "Target corporation Snowflake partnership",
+      "result": "5 results"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "web_search",
+      "input": "\"Target\" \"Snowflake\" case study",
+      "result": "5 results"
+    },
+    {
+      "agent": "competitor_agent",
+      "tool": "web_search",
+      "input": "\"Target\" \"Snowflake\" \"data\"",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Target leadership team",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Target Chief Data Officer",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Target corporate leadership team",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "fetch_page",
+      "input": "https://corporate.target.com/about/leadership-team",
+      "result": "S64: 3166 chars"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "fetch_page",
+      "input": "https://corporate.target.com/about/leadership-team",
+      "result": "S64: 3166 chars"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Target Chief Data Officer site:corporate.target.com",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "web_search",
+      "input": "Target \"Chief Data\"",
+      "result": "5 results"
+    },
+    {
+      "agent": "leadership_agent",
+      "tool": "fetch_page",
+      "input": "https://corporate.target.com/about/purpose-history/leadership/prat-vemana",
+      "result": "S72: 2213 chars"
+    }
+  ],
+  "timings": {
+    "strategy_agent": 147.9,
+    "competitor_agent": 217.6,
+    "leadership_agent": 205.8,
+    "verify": 0.004,
+    "writer": 12.6
+  },
+  "tokens": {
+    "input_tokens": 91485,
+    "output_tokens": 4520,
+    "total_tokens": 96005
+  },
+  "warnings": []
+}

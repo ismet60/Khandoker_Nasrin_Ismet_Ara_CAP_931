@@ -105,7 +105,25 @@ Run: `uv run python -m nasrin_ismet_capstone.evaluate compare outputs/evidence_<
 | 2 | gpt-oss-20b | constrained | Target (full live run, after fixes) | 6/6 | 5 of 5 claims verified | — | strategy 115 s, writer 7 s | 29,606 | Good strategy section; other agents hit the daily limit |
 | 3 | gpt-oss-120b | constrained | Target (full live run) | 6/6 | 3 of 3 claims verified, 64 sources | — | strategy 168 s, writer 2 s | 32,252 | Best evidence (annual report, Teradata release); 2 agents hit the "json" tool error |
 
-**Same-evidence writer comparison (Dec 10):** see `outputs/experiments_*.md` for the table produced by `evaluate compare` on `outputs/target_120b.json` (20b vs 120b with the constrained prompt, and the baseline prompt).
+### Same-evidence writer experiment (Dec 10, 2026)
+
+Inputs and evidence fixed (`outputs/target_120b.json`); only the model or the writer prompt changes.
+Full table: `outputs/experiments_20261210_1323.md`; the three reports: `outputs/experiment_20261210_1323_*.md`.
+
+| # | Model | Prompt | Sections | Citations | Citation validity | Uncited bullets | Tokens | Latency (s) | Words |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | gpt-oss-20b | constrained | 6/6 | 4 | 100% | 4 | 2,369 | 2.6 | 310 |
+| 2 | gpt-oss-120b | constrained | 6/6 | 4 | 100% | 3 | 1,590 | 1.8 | 294 |
+| 3 | gpt-oss-20b | baseline "Tell me about this company" | 0/6 | 0 | n/a | 12 | 1,780 | 1.6 | 551 |
+
+**Observations**
+- **Accuracy:** both constrained reports cited only real source IDs (100% validity). The baseline report had no citations and added facts that are in none of the sources (for example "$100B+ annual revenue", "data silos" and a list of "pain points").
+- **Relevance:** the constrained reports kept the required sales sections; the baseline produced a long generic table (551 words) that a sales representative could not verify.
+- **Latency and tokens:** gpt-oss-120b was faster (1.8 s vs 2.6 s) and used 33% fewer tokens (1,590 vs 2,369) for the same task.
+- **Cost:** on the free tier the cost was $0; at paid rates, cost scales with tokens, so 120b's shorter output offsets its higher per-token price for this task (check current prices at console.groq.com).
+- **Limitation found:** both constrained reports repeated "data-driven growth" from a claim that had passed the automated verifier but overstated its source. Key-term verification is not proof; human review corrected this in the final one-page brief.
+
+**Selection:** gpt-oss-120b with the constrained writer prompt: equal citation quality, fewer uncited bullets, fewer tokens and lower latency than 20b, and far more reliable than the baseline prompt.
 
 ### Prompt design
 

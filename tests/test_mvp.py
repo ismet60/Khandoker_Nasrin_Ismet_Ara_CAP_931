@@ -171,6 +171,42 @@ class VerifierTests(unittest.TestCase):
         self.assertIn("not mentioned", lines[0])
 
 
+class ReviewFixTests(unittest.TestCase):
+    """Regression tests for problems found by human review of the Dec 10 Target run."""
+
+    def test_fullwidth_citations_are_recognised(self):
+        from nasrin_ismet_capstone.report import cited_ids, normalize_citations
+        text = "Plan\u3010S13\u3011 and \u3010S07\u2020L1-L4\u3011 and \u3010S12, S13\u3011."
+        self.assertEqual(normalize_citations(text), "Plan[S13] and [S07] and [S12, S13].")
+        self.assertEqual(cited_ids(text), ["S13", "S07", "S12"])
+        fixed, removed = check_report_citations("A\u3010S01\u3011 B\u3010S09\u3011", {"S01"})
+        self.assertEqual((fixed, removed), ("A[S01] B[unverified]", ["S09"]))
+
+    def test_leader_from_third_party_site_is_removed(self):
+        store = EvidenceStore()
+        store.add(url="https://theorg.com/org/target-rwe/rob", title="Org chart", source_type="search_result",
+                  excerpt="Rob Sullivan, Chief Data and Analytics Officer at Target RWE")
+        store.add(url="https://corporate.target.com/about/leadership-team/prat-vemana", title="Bio",
+                  source_type="web_page", excerpt="Prat Vemana is executive vice president and chief information officer")
+        out = parse_specialist_json(json.dumps({"leaders": [
+            {"name": "Rob Sullivan", "role": "CDAO", "source_ids": ["S01"]},
+            {"name": "Prat Vemana", "role": "EVP, CIPO", "source_ids": ["S02"]}]}), "leadership_agent")
+        verified = verify_outputs([out], store, "https://corporate.target.com")
+        self.assertEqual([l.name for l in verified["leaders"]], ["Prat Vemana"])
+        self.assertTrue(any("third-party" in n for n in verified["not_found"]))
+
+    def test_publication_date_from_url(self):
+        from nasrin_ismet_capstone.tools import date_from_url
+        self.assertEqual(date_from_url("https://www.businesswire.com/news/home/20211206005145/en/x"),
+                         "2021-12-06 (from URL)")
+        self.assertEqual(date_from_url("https://corporate.target.com/news/article/2026/03/growth"),
+                         "2026-03 (from URL)")
+        self.assertIsNone(date_from_url("https://corporate.target.com/about"))
+        store = EvidenceStore()
+        self.assertEqual(store.add(url="https://x.com/2026/03/a", title="t", source_type="web_page",
+                                   excerpt="e").published, "2026-03 (from URL)")
+
+
 class ReportTests(unittest.TestCase):
     def test_missing_sections_are_added(self):
         report, missing = ensure_sections("# Brief\n## 1. Company strategy\n- x")
@@ -382,6 +418,27 @@ class LiveWorkflowIntegrationTests(unittest.TestCase):
         self.assertIn("migrate analytics to a cloud data platform. [S01]", result.report)
         self.assertIn("| S01 |", result.report)
         self.assertTrue(any("Writer unavailable" in w for w in result.warnings))
+
+    @patch("nasrin_ismet_capstone.tools.fetch_document")
+    def test_bad_json_is_salvaged_with_json_mode(self, fetch):
+        """Dec 10 Capital One run: leadership_agent 'did not return JSON'. Evidence must be kept."""
+        from nasrin_ismet_capstone.agents import create_specialist
+        from nasrin_ismet_capstone.workflow import run_specialist
+        fetch.return_value = (PROSPECT + "/news", *extract_text(PAGE_HTML))
+        agent_script = [AIMessage(content="", tool_calls=[{"name": "fetch_page", "id": "l1",
+                                  "args": {"url": PROSPECT + "/news", "focus": "leaders"}}]),
+                        AIMessage(content="Here are the leaders I found (no JSON).")]
+        salvage = json.dumps({"leaders": [{"name": "Maria Gomez", "role": "Chief Data Officer", "source_ids": ["S01"]}]})
+
+        class JsonModeModel(ToolCallingFakeModel):
+            def bind(self, **kwargs):
+                return self
+
+        store, warnings = EvidenceStore(), []
+        out = run_specialist("leadership_agent", JsonModeModel(messages=iter([AIMessage(content=salvage)])),
+                             store, valid_form(), {}, warnings=warnings,
+                             agent_factory=lambda n, m, s: create_specialist(n, _script(*agent_script), s))
+        self.assertEqual(out.leaders[0].name, "Maria Gomez")
 
     def test_specialist_without_tool_call_fails_and_no_fake_report(self):
         from nasrin_ismet_capstone.agents import create_specialist

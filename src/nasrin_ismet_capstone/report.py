@@ -28,7 +28,19 @@ def ensure_sections(report: str) -> tuple[str, list[str]]:
     return report, missing
 
 
+_ALT_CITE = re.compile(r"[\u3010\[]\s*(S\d{2,3}(?:\s*[,\uff0c;]\s*S\d{2,3})*)\s*(?:\u2020[^\u3011\]]*)?[\u3011\]]")
+
+
+def normalize_citations(report: str) -> str:
+    """Convert model citation styles such as \u3010S13\u3011 or \u3010S13\u2020L1-L4\u3011 to [S13]."""
+    def _fix(match):
+        ids = re.findall(r"S\d{2,3}", match.group(1))
+        return "[" + ", ".join(ids) + "]"
+    return _ALT_CITE.sub(_fix, report)
+
+
 def cited_ids(report: str) -> list[str]:
+    report = normalize_citations(report)
     ids = []
     for group in re.findall(r"\[(S\d{2,3}(?:\s*,\s*S\d{2,3})*)\]", report):
         ids += [i.strip() for i in group.split(",")]

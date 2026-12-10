@@ -61,7 +61,7 @@ class EvidenceStore:
             source_id = f"S{len(self._items) + 1:02d}"
             item = Evidence(source_id=source_id, url=url, title=(title or url)[:200],
                             source_type=source_type, retrieved_at=date.today().isoformat(),
-                            published=published, excerpt=_clip(excerpt, 400),
+                            published=published or date_from_url(url), excerpt=_clip(excerpt, 400),
                             text=(text or excerpt)[:MAX_STORED_TEXT])
             self._items[source_id] = item
             self._by_url[key] = source_id
@@ -105,6 +105,17 @@ class EvidenceStore:
 # ---------------------------------------------------------------------------
 # Low-level helpers (plain Python, unit-testable without an LLM)
 # ---------------------------------------------------------------------------
+def date_from_url(url: str) -> str | None:
+    """Best-effort publication date from URLs like /20211206/ or /2026/03/ (marked as from URL)."""
+    m = re.search(r"(?<!\d)((?:19|20)\d{2})([01]\d)([0-3]\d)(?:\d{6})?(?!\d)", url)
+    if m and 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(3)) <= 31:
+        return f"{m.group(1)}-{m.group(2)}-{m.group(3)} (from URL)"
+    m = re.search(r"/((?:19|20)\d{2})/([01]\d)/", url)
+    if m and 1 <= int(m.group(2)) <= 12:
+        return f"{m.group(1)}-{m.group(2)} (from URL)"
+    return None
+
+
 def _clip(text: str, limit: int) -> str:
     text = re.sub(r"\s+", " ", text or "").strip()
     return text if len(text) <= limit else text[: limit - 1].rsplit(" ", 1)[0] + "…"
