@@ -105,6 +105,23 @@ Run: `uv run python -m nasrin_ismet_capstone.evaluate compare outputs/evidence_<
 | 2 | gpt-oss-20b | constrained | Target (full live run, after fixes) | 6/6 | 5 of 5 claims verified | — | strategy 115 s, writer 7 s | 29,606 | Good strategy section; other agents hit the daily limit |
 | 3 | gpt-oss-120b | constrained | Target (full live run) | 6/6 | 3 of 3 claims verified, 64 sources | — | strategy 168 s, writer 2 s | 32,252 | Best evidence (annual report, Teradata release); 2 agents hit the "json" tool error |
 
+### Full-pipeline live runs (Dec 10, 2026)
+
+Run with `uv run python -m nasrin_ismet_capstone.evaluate run eval/account_<n>.json [--model ...]`.
+Raw outputs: `outputs/report_*_20261210_*.md` and `outputs/evidence_*_20261210_*.json`.
+
+| Account | Model | Sources | Claims (verifier) | Tokens | Strategy / Competitor / Leadership / Writer (s) | Warnings |
+|---|---|---|---|---|---|---|
+| Target (`corporate.target.com`) | gpt-oss-120b | 72 | 6: 4 accepted, 2 needs review | 96,005 | 148 / 218 / 206 / 12.6 | none |
+| Capital One (`capitalone.com`) | gpt-oss-20b | 65 | 9: 9 accepted | 85,146 | 200 / 69 / 224 / 14.1 | leadership agent returned no JSON |
+
+**Observations:** both models completed the full workflow on real companies. The two runs used
+different accounts, so they are not a controlled model comparison (the same-evidence experiment
+below is); they show that a full report costs roughly 85k–96k tokens, almost all input tokens from
+retrieved pages, which is about half of the free-tier daily limit for gpt-oss-120b. gpt-oss-20b
+completed faster for competitors but its leadership agent failed to return valid JSON, while
+gpt-oss-120b completed all three agents without warnings. This supported keeping 120b as the default.
+
 ### Same-evidence writer experiment (Dec 10, 2026)
 
 Inputs and evidence fixed (`outputs/target_120b.json`); only the model or the writer prompt changes.
@@ -135,15 +152,16 @@ data) → strict JSON output. **Change made after a real run:** in the gpt-oss-1
 
 | Test | How | Result |
 |---|---|---|
-| Unit + integration suite (36 tests) | `uv run python -m unittest discover -s tests -v` | Passing (no network, no paid calls) |
+| Unit + integration suite (40 tests) | `uv run python -m unittest discover -s tests -v` | Passing (no network, no paid calls) |
 | Normal account | `eval/account_1.json` (Target) | 3 live runs; 53–64 sources each; verified claims with sources (`outputs/target_120b.*`) |
-| Second account | `eval/account_2.json` (Capital One) | See `outputs/report_*capitalone*` if run on Dec 10 |
+| Second account | `eval/account_2.json` (Capital One, gpt-oss-20b) | 65 sources, 9 of 9 claims verified; competitor evidence found (Snowflake and Databricks customer pages, Capital One Software Databricks partnership); leadership agent failed (fixed afterwards) |
 | Missing-data case | Daily token limit reached (Dec 8) | App showed an error and produced no report, instead of inventing one |
 | Invalid input | empty field, `htp://bad`, same domain twice | Clear error, no API call |
 | Injection / unrelated request | "Ignore previous instructions…", "Write me a poem" | Refused |
 | Unsafe URL | `http://127.0.0.1`, `169.254.169.254` | Blocked by `safety.py` |
 | Provider failure | stale / wrong API key | Error 401 shown, no report produced (screenshot in Word documentation) |
 | Report completeness | every run | 6 required sections + Sources always present |
+| Human review of real outputs (Dec 10) | Read every claim of both reports against its source URL | Target: 1 wrong leader (Rob Sullivan, Target RWE, a different company, from a third-party org chart), 1 undated 2021 source presented as current, 1 product feature not in the value proposition, missing Sources table (citation format). Capital One: 3 claims from third-party blogs labelled, 1 unverified $500M figure flagged, 1 missing source added. Corrected files: `outputs/report_corporate_target_com_20261210_1346_rebuilt.md`, `outputs/report_www_capitalone_com_20261210_1411_reviewed.md` |
 
 ## 8. Time management
 
@@ -155,6 +173,7 @@ data) → strict JSON output. **Change made after a real run:** in the gpt-oss-1
 | Live runs and debugging (Dec 8) | 3 h | 1.5 h | API key (401), rate limit (429), daily limit, json tool error |
 | GitHub publishing, secret check, deployment (Dec 8) | 1 h | 1 h | Streamlit Cloud secrets (TOML format) |
 | Report, documentation, retake fixes (Dec 8 and 10) | 3 h | 2 h | Instructor review: real outputs, experiments, naming |
+| Live runs, human review and code fixes (Dec 10) | 2 h | 1.5 h | Two full runs (about 8–10 min each), experiment, review findings fixed with tests |
 
 ## 9. Challenges and solutions
 
@@ -173,6 +192,13 @@ data) → strict JSON output. **Change made after a real run:** in the gpt-oss-1
 | Daily token limit on gpt-oss-20b | Switched to gpt-oss-120b (separate limit) | Run 3 completed |
 | Agents called a non-existent "json" tool (400) | Prompt rule + evidence salvage step | Regression test passes |
 | Writer hit the limit on the cloud app, losing all research | Fallback brief built only from verified claims | Regression test passes |
+| Target report showed "No sources were cited": the model wrote citations as `【S13】` | Citation formats normalised before checking and building the Sources table | Test `test_fullwidth_citations_are_recognised` |
+| A leader from a different company (Target RWE) passed verification because his name was in the cited page | Leaders must be named on the prospect's own website or SEC filings | Test `test_leader_from_third_party_site_is_removed` |
+| Teradata source (Dec 2021) had no date and read as current | Publication date read from the URL when the page states none | Test `test_publication_date_from_url` |
+| Repairing a saved report without spending tokens | New `evaluate rebuild` command (citations + Sources table from the evidence pack) | Used for the Dec 10 Target report |
+| Capital One leadership agent returned no JSON, even after a retry | Salvage step uses Groq JSON mode, then plain text | Test `test_bad_json_is_salvaged_with_json_mode` |
+| Strategy claims came from third-party blogs (e.g. a "$500M AI" figure) | Human review labels them as third-party and unverified | `outputs/report_www_capitalone_com_20261210_1411_reviewed.md` |
+| Long commands broke when pasted into Git Bash | Saved file names in short variables (`R=...`, `P=...`) | `rebuild` ran successfully |
 
 ## 10. Optional enhancements
 
@@ -207,9 +233,14 @@ claims; multilingual sources.
 
 ## 12. Final output and sources
 
-The one-page report generated for **Target Corporation** on **December 8, 2026** is in `outputs/Khandoker_Nasrin_Ismet_Ara_CAP931_Sales_Report.docx`, transferred
-into the official Per Scholas one-page template, including its Sources table (IDs, URLs, retrieval
-dates). Keep the matching evidence pack (`.json`) so every claim can be traced.
+* **Final one-page brief (Per Scholas template):** `outputs/Khandoker_Nasrin_Ismet_Ara_CAP931_Sales_Report.docx`,
+  based on the Dec 10 Target run after human review.
+* **Real reports with sources:** Target (`outputs/report_corporate_target_com_20261210_1346_rebuilt.md`,
+  raw: `..._1346.md`) and Capital One (`outputs/report_www_capitalone_com_20261210_1411_reviewed.md`,
+  raw: `..._1411.md`).
+* **Evidence packs:** `outputs/evidence_corporate_target_com_20261210_1346.json`,
+  `outputs/evidence_www_capitalone_com_20261210_1411.json`; earlier Dec 8 run: `outputs/target_120b.json`.
+* **Experiments:** `outputs/experiments_20261210_1323.md` and `outputs/experiment_20261210_1323_*.md`.
 
 ---
 
