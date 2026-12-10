@@ -2,6 +2,8 @@
 
 **Live demo:** https://nasrin-sales-research.streamlit.app
 
+**Real outputs (Target Corporation, live run Dec 8, 2026):** [report](outputs/target_120b.docx) · [evidence pack, 64 sources](outputs/target_120b.json) · [one-page brief](outputs/Khandoker_Nasrin_Ismet_Ara_CAP931_Sales_Report.docx) · [technical documentation](outputs/Khandoker_Nasrin_Ismet_Ara_CAP931_Technical_Documentation.docx)
+
 
 A Streamlit prototype that helps a new sales representative prepare for a meeting. It takes six
 inputs about the product being sold and the prospect, researches **real public sources** (company
@@ -161,7 +163,7 @@ git check-ignore .env          # must print .env
 git add .
 git diff --cached --name-only  # confirm .env is NOT listed
 git commit -m "CAP 931 capstone: multi-agent sales research assistant"
-git remote add origin https://github.com/ismet60/cap-931-multi-agent-sales-research-assistant.git
+git remote add origin https://github.com/ismet60/Khandoker_Nasrin_Ismet_Ara_CAP_931.git
 git push -u origin main
 ```
 

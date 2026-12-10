@@ -12,3 +12,9 @@ dist/
 *.egg-info/
 outputs/*
 !outputs/demo_report.md
+!outputs/target_*.docx
+!outputs/target_*.json
+!outputs/report_*.md
+!outputs/evidence_*.json
+!outputs/experiment*.md
+!outputs/Khandoker_*.docx

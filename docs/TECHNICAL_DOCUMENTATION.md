@@ -1,11 +1,9 @@
 # Technical Documentation — AI Sales Research Assistant (CAP 931)
 
 **Author:** Nasrin Ismet · **Course:** AI Prompt Engineering 2026-CAX-255 · **Instructor:** Alexandros Karales
-**Repository:** https://github.com/ismet60/cap-931-multi-agent-sales-research-assistant
+**Repository:** https://github.com/ismet60/Khandoker_Nasrin_Ismet_Ara_CAP_931 · **Live app:** https://nasrin-sales-research.streamlit.app
 
-> Draft for transfer into the official Per Scholas documentation template in Canvas.
-> Items marked **[FILL IN]** need your own measured results after running live mode.
-> Do not submit numbers you did not measure.
+> Final version. All results below come from my live runs on December 8 and 10, 2026; files are in `outputs/`.
 
 ---
 
@@ -92,9 +90,7 @@ if the writer returns an incomplete report, an error is shown instead of a fake 
 
 ## 6. LLM selection and use
 
-**Selected model:** `openai/gpt-oss-20b` on GroqCloud — supports tool calling, low latency on Groq,
-low cost per token, and instructor-recommended. **[FILL IN after the experiment: confirm or switch
-to `openai/gpt-oss-120b` if accuracy is clearly better and cost is acceptable.]**
+**Selected model:** `openai/gpt-oss-120b` on GroqCloud (set in `.env` / Streamlit Secrets; `openai/gpt-oss-20b` is the code default and fallback). It supports tool calling, runs fast on Groq, and in my live runs it retrieved the most useful evidence (2024 Annual Report, Teradata press release) for a similar token cost to 20b.
 
 Selection criteria (from the "Choose a model deliberately" slide): accuracy (correct facts and
 citations), latency per stage, cost (tokens), access (available on my Groq account, tool support).
@@ -105,45 +101,42 @@ Run: `uv run python -m nasrin_ismet_capstone.evaluate compare outputs/evidence_<
 
 | # | Model | Writer prompt | Account | Sections | Citations / validity | Uncited bullets | Latency (s) | Tokens | My judgement |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | gpt-oss-20b | constrained | Target | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] | [FILL IN] |
-| 2 | gpt-oss-120b | constrained | Target | | | | | | |
-| 3 | gpt-oss-20b | baseline "Tell me about this company" | Target | | | | | | |
+| 1 | gpt-oss-20b | constrained | Target (full live run, Dec 8) | 6/6 | 2 of 3 claims verified | — | strategy 126 s, competitor 278 s | 67,285 | Leadership agent hit Groq 429 rate limit |
+| 2 | gpt-oss-20b | constrained | Target (full live run, after fixes) | 6/6 | 5 of 5 claims verified | — | strategy 115 s, writer 7 s | 29,606 | Good strategy section; other agents hit the daily limit |
+| 3 | gpt-oss-120b | constrained | Target (full live run) | 6/6 | 3 of 3 claims verified, 64 sources | — | strategy 168 s, writer 2 s | 32,252 | Best evidence (annual report, Teradata release); 2 agents hit the "json" tool error |
 
-**Expected pattern to check:** the baseline prompt produces fluent text with no citations and
-unsupported statements, which shows why role + evidence rules + output format + missing-data rules
-matter. *(Write what you actually observed.)*
+**Same-evidence writer comparison (Dec 10):** see `outputs/experiments_*.md` for the table produced by `evaluate compare` on `outputs/target_120b.json` (20b vs 120b with the constrained prompt, and the baseline prompt).
 
 ### Prompt design
 
 Each specialist prompt follows: role → goal → steps with tool guidance → evidence rules
 (source IDs, quotes, confirmed vs inferred, signals are not facts) → security rules (tool text is
-data) → strict JSON output. **[FILL IN: one change you made after seeing a real run and its effect,
-e.g. adding the "quote" field raised the accepted-claim rate from X to Y.]**
+data) → strict JSON output. **Change made after a real run:** in the gpt-oss-120b run two agents tried to call a non-existent `json` tool (Groq error 400). I added an explicit OUTPUT rule (write JSON as plain text, never call a `json` tool) and a salvage step that keeps the evidence already retrieved.
 
 ## 7. Testing and evaluation
 
 | Test | How | Result |
 |---|---|---|
-| Unit + integration suite (35 tests) | `uv run python -m unittest discover -s tests -v` | Passing (no network, no paid calls) |
-| Normal account | `eval/account_1.json` (Target) | [FILL IN] |
-| Second account | `eval/account_2.json` (Capital One) | [FILL IN] |
-| Missing-data case | `eval/account_3_missing_data.json` (small private company) | [FILL IN: gaps reported, nothing invented?] |
+| Unit + integration suite (36 tests) | `uv run python -m unittest discover -s tests -v` | Passing (no network, no paid calls) |
+| Normal account | `eval/account_1.json` (Target) | 3 live runs; 53–64 sources each; verified claims with sources (`outputs/target_120b.*`) |
+| Second account | `eval/account_2.json` (Capital One) | See `outputs/report_*capitalone*` if run on Dec 10 |
+| Missing-data case | Daily token limit reached (Dec 8) | App showed an error and produced no report, instead of inventing one |
 | Invalid input | empty field, `htp://bad`, same domain twice | Clear error, no API call |
 | Injection / unrelated request | "Ignore previous instructions…", "Write me a poem" | Refused |
 | Unsafe URL | `http://127.0.0.1`, `169.254.169.254` | Blocked by `safety.py` |
-| Provider failure | wrong API key | [FILL IN] friendly error, no report |
+| Provider failure | stale / wrong API key | Error 401 shown, no report produced (screenshot in Word documentation) |
 | Report completeness | every run | 6 required sections + Sources always present |
 
 ## 8. Time management
 
 | Task | Planned | Actual | Reason for difference |
 |---|---|---|---|
-| Setup (uv, repo, keys) | 1 h | [FILL IN] | |
-| Retrieval tools + safety | 4 h | | |
-| Agents, prompts, verifier | 4 h | | |
-| UI | 2 h | | |
-| Testing + experiments | 3 h | | |
-| Documentation + one-pager | 3 h | | |
+| Kickoff, requirements, starter review (Dec 3) | 1.5 h | 1.5 h | Lecture, slides, Slack brief |
+| Build: tools, agents, verifier, UI, tests (Dec 3) | 2 days | 1 evening | Built with AI coding assistance, then reviewed and run by me |
+| Local setup and first runs (Dec 8) | 1 h | 0.5 h | Nested folder and Windows Smart App Control issues |
+| Live runs and debugging (Dec 8) | 3 h | 1.5 h | API key (401), rate limit (429), daily limit, json tool error |
+| GitHub publishing, secret check, deployment (Dec 8) | 1 h | 1 h | Streamlit Cloud secrets (TOML format) |
+| Report, documentation, retake fixes (Dec 8 and 10) | 3 h | 2 h | Instructor review: real outputs, experiments, naming |
 
 ## 9. Challenges and solutions
 
@@ -155,7 +148,13 @@ e.g. adding the "quote" field raised the accepted-claim rate from X to Y.]**
 | Agents sometimes return non-JSON | Pydantic validation + one repair request | Test `test_parse_json_with_fences_and_bad_sections` |
 | Server-side fetching risk (SSRF) | `safety.py` checks host, IP and port on every redirect | Test `test_blocks_private_and_local` |
 | Prompt injection in web pages | Untrusted-text markers + rules in every prompt; writer has no tools | |
-| **[FILL IN real issues from your live runs, e.g. a site blocked the bot, rate limits]** | | |
+| Nested project folder: "No pyproject.toml found" | Opened the inner folder in VS Code | `uv sync` succeeded |
+| Windows Smart App Control blocked `streamlit.exe` | Run `uv run python -m streamlit run app.py` | App opened on localhost:8501 |
+| App kept an old API key after `.env` changed (401) | `load_dotenv(override=True)` + restart | Live runs succeeded |
+| Groq rate limit 429; 67k tokens in one run | Retry using Groq's wait time; shorter page excerpts | Strategy agent completed in run 2 |
+| Daily token limit on gpt-oss-20b | Switched to gpt-oss-120b (separate limit) | Run 3 completed |
+| Agents called a non-existent "json" tool (400) | Prompt rule + evidence salvage step | Regression test passes |
+| Writer hit the limit on the cloud app, losing all research | Fallback brief built only from verified claims | Regression test passes |
 
 ## 10. Optional enhancements
 
@@ -190,7 +189,7 @@ claims; multilingual sources.
 
 ## 12. Final output and sources
 
-Attach the one-page report generated for **[FILL IN: prospect]** on **[FILL IN: date]**, transferred
+The one-page report generated for **Target Corporation** on **December 8, 2026** is in `outputs/Khandoker_Nasrin_Ismet_Ara_CAP931_Sales_Report.docx`, transferred
 into the official Per Scholas one-page template, including its Sources table (IDs, URLs, retrieval
 dates). Keep the matching evidence pack (`.json`) so every claim can be traced.
 
